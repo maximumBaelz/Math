@@ -1,0 +1,1001 @@
+% Compile with pdfLaTeX. Two runs resolve the internal cross-references.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{booktabs,enumitem}
+\usepackage{array}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\usepackage{bookmark}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\hypersetup{pdftitle={Counterexamples to a structural rank conjecture for p-adic abelian logarithms},
+  pdfauthor={Minfeng Wu},
+  pdfsubject={Structural rank of logarithm matrices on abelian varieties},
+  pdfkeywords={abelian varieties, p-adic logarithm, structural rank, Galois action, Lean}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Qa}{\overline{\Q}}
+\newcommand{\Qpa}{\overline{\Q}_p}
+\newcommand{\Qt}{\overline{\Q}_2}
+\newcommand{\w}{\boldsymbol{\omega}}
+\newcommand{\xx}{\mathbf{x}}
+\newcommand{\Lw}{L_{\w}}
+\newcommand{\sQ}{\operatorname{srank}_{\Q}}
+\newcommand{\sA}{\operatorname{srank}_{\Qa}}
+\newcommand{\sF}{\operatorname{srank}_{F}}
+\newcommand{\code}[1]{\textnormal{\ttfamily\detokenize{#1}}}
+\newcommand{\ler}[1]{Lemma~\ref{#1}}
+\newcommand{\crefpaper}[1]{Corollary~\ref{#1}}
+\newcommand{\logeta}{\log_{\eta}}
+\newcommand{\tref}[1]{Theorem~\ref{#1}}
+\newcommand{\sref}[1]{Section~\ref{#1}}
+\DeclareMathOperator{\rk}{rank}
+\DeclareMathOperator{\Lie}{Lie}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Jac}{Jac}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\diag}{diag}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\setlength{\emergencystretch}{1.3em}
+\title{Counterexamples to a structural rank conjecture\\
+for \(p\)-adic abelian logarithms}
+\author{Minfeng Wu\thanks{The Hong Kong Polytechnic University, Hong Kong.}}
+\date{December 16, 2026}
+\begin{document}
+\raggedbottom
+\maketitle
+\vspace{-1.1\baselineskip}
+
+\begin{abstract}
+We disprove Conjecture~5.2 of Burungale, Skinner and Wan on the rank
+of \(p\)-adic abelian logarithms. On the square of the elliptic curve
+\(y^2=x^3+3x\), two independent algebraic points give a \(2\)-adic
+logarithm matrix of rank one and rational structural rank two.
+Products realize every positive rank gap. Lean~4 verifies point
+independence and both ranks for matrices defined by doubling limits.
+The classical normalization at the origin identifies these limits with
+elliptic logarithms.
+
+We also give counterexamples on absolutely simple Jacobians. For
+\(\ell\ge5\) prime, consider the order-\(\ell\) automorphism of
+\(\Jac(y^\ell=x^3-1)\) induced by scaling \(y\). Take \(k<\ell\) distinct
+points in the orbit of a non-torsion point. At every prime and in every
+algebraic basis of invariant differentials, the ordinary rank is
+\(\min\{k,\ell-1-\lfloor\ell/3\rfloor\}\) and the rational structural
+rank is \(k\).
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+Fix a prime \(p\) and an embedding \(\Qa\hookrightarrow\Qpa\).
+Let \(A/\Qa\) be an abelian variety of dimension \(d\).
+Choose a basis \(\w=(\omega_1,\ldots,\omega_d)^{\mathsf T}\) of invariant
+differentials over \(\Qa\) and \(\Z\)-linearly independent points
+\(\xx=(x_1,\ldots,x_k)\) in \(A(\Qa)\). Write \(\log_A\) for the \(p\)-adic
+logarithm with values in \(\Lie(A)\otimes_{\Qa}\Qpa\). The logarithm
+matrix of these points is
+\[
+   M=\Lw(\xx)=\big(\omega_i(\log_A x_j)\big)_{i,j}
+       \in M_{d\times k}(\Qpa).
+\]
+Burungale, Skinner and Wan \cite[Conjecture~5.2]{BSW} predict that
+\begin{equation}\label{eq:bsw}
+     \rk_{\Qpa} M=\sQ(M).
+\end{equation}
+To define the right side, choose a \(\Q\)-basis \(\beta_1,\ldots,\beta_s\)
+of the span of the entries of \(M\). Write \(M=\sum_a\beta_aM_a\) with
+\(M_a\) rational. Replace the \(\beta_a\) by independent indeterminates
+\(T_a\). The \emph{rational structural rank} \cite[Definition~5.1]{BSW} is
+\begin{equation}\label{eq:generic}
+    \sQ(M)=\rk_{\Q(T_1,\ldots,T_s)}\left(\sum_{a=1}^s T_a M_a\right).
+\end{equation}
+Specializing \(T_a=\beta_a\) gives \(\rk M\le\sQ(M)\).
+Why can this inequality be strict? Two columns can be proportional
+by a scalar outside \(\Q\). The substitution in \eqref{eq:generic}
+preserves rational linear relations among entries but can destroy
+this proportionality.
+
+Our examples have extra endomorphisms. The conjecture in
+\cite[\S5.1]{BSW} allows them. The additional hypothesis
+\(\End^0(A)=\Q\), where \(\End^0(A)=\End(A)\otimes_{\Z}\Q\), is
+imposed in the subsequent discussion \cite[\S5.2]{BSW}.
+Our results leave that case open.
+
+\newpage
+\subsection{Two families of counterexamples}
+
+Let \(i\in\Qa\) satisfy \(i^2=-1\). On the elliptic curve \(E\) take
+\[
+ E\colon y^2=x^3+3x,\qquad P=(1/4,7/8),\qquad Q=(-1/4,7i/8).
+\]
+Put \(\eta=dx/(2y)\) and \(X=(P,Q),\ Y=(Q,-P)\) on \(E^2\).
+For \(m\ge1\), embed \(X,Y\) in the \(b\)-th pair of factors of
+\(E^{2m}\), with the origin elsewhere, and call the images \(X_b,Y_b\).
+
+\begin{theorem}[Products]\label{thm:product}
+The \(2m\) points \(X_b,Y_b\) are \(\Z\)-linearly independent.
+Select any \(k\) of them and let \(s\) count the pairs represented.
+At \(p=2\), for every embedding and the product basis of pullbacks of
+\(\eta\), the logarithm matrix \(M\) satisfies
+\[
+          \rk M=s,\qquad \sQ(M)=k.
+\]
+Equality holds exactly when each pair contributes at most one point.
+Selecting all \(2m\) points gives a gap of \(m\).
+\end{theorem}
+
+For \(X,Y\), write \(u=\eta(\log_E P)\). As we show in \sref{sec:two},
+\(u\ne0\) and the logarithm matrix and its generic form are
+\[
+  M=\begin{pmatrix}u&iu\\iu&-u\end{pmatrix},\qquad
+  M_{\rm gen}=\begin{pmatrix}T_1&T_2\\T_2&-T_1\end{pmatrix}.
+\]
+Column two of \(M\) is \(i\) times column one. Since \(u,iu\) are
+independent over \(\Q\), the generic matrix has two variables and
+\(\det M_{\rm gen}=-T_1^2-T_2^2\ne0\).
+
+The points \(X,Y\) lie on the graph of \((x,y)\mapsto(-x,iy)\).
+On the absolutely simple Jacobians below, whenever a gap occurs
+it persists in every algebraic differential basis.
+
+\begin{theorem}[Catalan Jacobians]\label{thm:cat}
+For a prime \(\ell\ge5\), let \(C_\ell\) be the smooth projective model of
+\(y^\ell=x^3-1\) and \(A=\Jac(C_\ell)\). Let \(\delta\) act on divisor classes
+by sending \((x,y)\) to \((x,\zeta_\ell y)\), with \(\zeta_\ell\) of order \(\ell\).
+For any non-torsion \(P\in A(\Qa)\) and \(k\) distinct residues
+\(j_1,\ldots,j_k\bmod\ell\), \(1\le k<\ell\), the points
+\(\delta^{j_a}P\) are \(\Z\)-linearly independent. For every \(p\),
+embedding and algebraic differential basis, their matrix satisfies
+\begin{equation}\label{eq:cat}
+   \rk M=\min\{k,h_\ell\},\qquad \sQ(M)=k,\qquad
+   h_\ell=\ell-1-\lfloor\ell/3\rfloor.
+\end{equation}
+Thus \eqref{eq:bsw} holds if and only if \(k\le h_\ell\).
+\end{theorem}
+
+\begin{example}\label{ex:eleven}
+For \(\ell=11\), the first seven points in any ordering give rank seven.
+Each of the next three increases only the structural rank.
+\end{example}
+\begin{center}
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}l*{10}{c}@{}}
+\toprule
+Number of points \(k\) & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10\\
+\midrule
+Ordinary rank   & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 7 & 7 & 7\\
+Rational structural rank & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10\\
+Gap             & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 & 2 & 3\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Sections~\ref{sec:spectral}--\ref{sec:catalan} explain the threshold.
+For general independent tuples, \crefpaper{cor:basis} characterizes
+when \eqref{eq:bsw} holds in \emph{every} algebraic basis.
+\sref{sec:lean} describes the partial Lean formalization.
+
+\newpage
+\section{How to compute structural rank}\label{sec:witness}
+
+There are two choices of basis in \sref{sec:intro}. Replacing the
+\(\beta_a\) in \eqref{eq:generic} makes an invertible rational change of
+variables and leaves the generic rank unchanged. Replacing the
+differentials \(\w\) by \(B\w\) replaces \(M\) by \(BM\), where
+\(B\in\GL_d(\Qa)\). This preserves ordinary rank but can change the
+rational linear relations among the entries.
+
+\paragraph{A test for a lower bound.}
+Let \(K,H\) be fields of characteristic zero. For a matrix
+\(M\in M_{d\times k}(K)\) and \(C=(c_{ij})\in M_{d\times k}(\Q)\), put
+\(\langle C,M\rangle=\sum_{i,j}c_{ij}M_{ij}\).
+A matrix \(N\in M_{d\times k}(H)\) is \emph{admissible for \(M\)} if
+\[
+  \langle C,M\rangle=0\quad\Longrightarrow\quad\langle C,N\rangle=0
+       \qquad\text{for every rational }C.
+\]
+Write \(f[M]=(f(M_{ij}))_{i,j}\) for the entrywise action of a map
+\(f\colon K\to H\). Ranks without subscripts are over the entry field.
+
+\begin{lemma}\label{lem:witness}
+Suppose \(M=\sum_{a=1}^s\beta_a M_a\), where the \(M_a\) are rational and the
+\(\beta_a\in K\) are \(\Q\)-linearly independent. The following three sets coincide.
+\begin{enumerate}[label=\textup{(\roman*)},nosep]
+\item Matrices over \(H\) admissible for \(M\).
+\item The matrices \(f[M]\) for \(\Q\)-linear maps \(f\colon K\to H\).
+\item All \(\sum_a t_aM_a\) with \(t_a\in H\).
+\end{enumerate}
+Their maximum rank is the generic rank in \eqref{eq:generic}. It is
+attained with all \(t_a\in\Q\).
+\end{lemma}
+
+\begin{proof}
+Admissibility means that the kernel of \(C\mapsto\langle C,M\rangle\)
+is contained in the kernel of \(C\mapsto\langle C,N\rangle\). Hence the rule
+\(\langle C,M\rangle\mapsto\langle C,N\rangle\) is well defined and
+\(\Q\)-linear. Extend it to a linear map \(f\colon K\to H\). Testing on the matrix
+units gives \(N=f[M]\). Conversely, \(\langle C,f[M]\rangle=f(\langle C,M\rangle)\).
+Since the \(\beta_a\) are independent, the values \(f(\beta_a)\) can be
+prescribed arbitrarily. This proves the three descriptions agree.
+
+Let \(b\) be the rank over \(\Q(T_1,\ldots,T_s)\). All larger minors
+vanish identically, so every specialization has rank at most \(b\).
+A minor of order \(b\) is a nonzero polynomial for some choice of rows
+and columns. Since \(\Q\) is infinite, that minor is nonzero at some
+rational tuple. This argument also works if some \(M_a\) become
+zero or linearly dependent after deleting columns.
+\end{proof}
+
+\paragraph{How the test works.}
+For the matrix of \(X,Y\), we can prescribe \(f(u)=1\) and \(f(iu)=0\).
+The map is only required to be \(\Q\)-linear. It sends \(M\) to
+\(\diag(1,-1)\), an admissible matrix of rank two.
+More generally, whenever an admissible matrix has full column rank,
+the columns of \(M\) are independent over \(\Q\). Any rational relation
+among them would hold row by row in every admissible matrix.
+
+\paragraph{Allowing more coefficients.}
+For \(\Q\subseteq F\subseteq K\), define \(\sF(M)\) by using \(F\)
+in place of \(\Q\) throughout \eqref{eq:generic}. Applying
+\ler{lem:witness} over \(F\) with \(H=K\) gives
+\begin{equation}\label{eq:coeff}
+  \rk M\ \le\ \sF(M)
+       =\max_{f\in\operatorname{End}_F(K)}\rk f[M]
+       \ \le\ \sQ(M).
+\end{equation}
+Here \(f\) ranges over linear endomorphisms of the \(F\)-vector space
+\(K\). The identity map gives the lower bound. Each \(F\)-linear map is
+also \(\Q\)-linear, giving the upper bound. If \(i\in F\), then
+\(f(iu)=i f(u)\) and the two columns in our example stay proportional.
+In that case \(\sF(M)=1\), whereas \(\sQ(M)=2\).
+
+\newpage
+\section{An explicit computation at the prime two}\label{sec:two}
+
+Fix \(\Qa\hookrightarrow\Qt\) and let \(\C_2\) be the completion of
+\(\Qt\) for \(|2|_2=1/2\). The curve \(E\) has discriminant \(-1728\),
+and \(P,Q\) lie on \(E\) by substitution. We compute
+\(\log_\eta A=\eta(\log_E A)\) by repeated doubling.
+
+\subsection{Computing the logarithm from doubles}
+
+Near the origin \(O\), put \(r=1/x\) and \(t=-x/y\), both zero at \(O\).
+The chart \(Y\ne0\) has coordinates \(X/Y=-t,\ Z/Y=-rt\).
+Here \(t\) is a local parameter and \(\eta=(1+O(t))\,dt\). Write
+\[
+ R_n(A)=r(2^nA),\qquad T_n(A)=t(2^nA),\qquad U_n(A)=2^{-n}T_n(A).
+\]
+Assume that these sequences are defined, \(R_n(A)\to0\) and \(U_n(A)\)
+converges in \(\C_2\). Under these hypotheses the logarithm is given by
+\begin{equation}\label{eq:log}
+       \log_\eta A=\lim_{n\to\infty} U_n(A).
+\end{equation}
+Indeed, \(T_n(A)=2^n U_n(A)\to0\), so the chart shows \(2^n A\to O\).
+The classical logarithm \(f=\log_\eta\) is additive, with
+\(f(B)/t(B)\to1\) as \(B\to O\) by its linear term
+\cite[Ch.~IV, \S\S1, 4--6]{Sil}. If some \(2^n A=O\), both sides
+of \eqref{eq:log} vanish. Otherwise, for all large \(n\),
+\[
+    f(A)=U_n(A)\,\frac{f(2^n A)}{T_n(A)}
+             \longrightarrow\lim_{n\to\infty} U_n(A).
+\]
+
+\begin{lemma}\label{lem:limit}
+The point \(P\) has infinite order. Formula \eqref{eq:log} gives
+\[
+    \log_\eta P=u\in\Q_2^\times,\qquad
+    \log_\eta Q=iu,\qquad \log_\eta(-P)=-u.
+\]
+\end{lemma}
+
+\begin{proof}
+For \(A=(x,y)\), the tangent slope \((3x^2+3)/(2y)\) gives \(2A=(x',y')\) with
+\[
+ x'=\frac{(x^2-3)^2}{4y^2},\qquad
+ y'=\frac{(x^2-3)(x^4+18x^2+9)}{8y^3}.
+\]
+Substituting \(r=1/x\) and \(t=-x/y\) gives the recurrences
+\begin{align}
+ R_{n+1}&=D(R_n), & D(z)&=\frac{4z(1+3z^2)}{(1-3z^2)^2},\label{eq:dup}\\
+ U_{n+1}&=U_n C(R_n), & C(z)&=\frac{1-9z^4}{1+18z^2+9z^4}.\label{eq:corr}
+\end{align}
+For \(0<|z|_2<1\), all factors with constant term one are units. Hence
+\begin{equation}\label{eq:est}
+   |D(z)|_2=\tfrac14|z|_2,\qquad |C(z)|_2=1,\qquad
+   |1-C(z)|_2\le |z|_2 .
+\end{equation}
+The numerator of \(1-C(z)\) is \(18z^2+18z^4\). In this range \(z=r\)
+implies \(|x|_2>1\), so \(y\ne0\), and \(D\) preserves the range.
+Thus the recurrences apply at every step.
+
+Starting at \(R_0(P)=4,\ U_0(P)=-2/7\), induction gives
+\[
+ |R_n(P)|_2=4^{-(n+1)},\qquad |U_n(P)|_2=\tfrac12,\qquad
+ |U_{n+1}(P)-U_n(P)|_2\le\tfrac12\,4^{-(n+1)}.
+\]
+The distinct norms of \(R_n(P)\) show that \(P\) has infinite order.
+The last bound makes \(U_n(P)\) Cauchy by the ultrametric inequality.
+Its terms are rational, so its limit \(u\) lies in \(\Q_2\) and has norm \(1/2\).
+
+Initially \(r(Q)=-r(P)\) and \(t(Q)=i\,t(P)\).
+Since \(D\) is odd and \(C\) is even, \(R_n(Q)=-R_n(P)\) and \(U_n(Q)=iU_n(P)\). Negation fixes \(r\)
+and reverses the sign of \(t\). Now apply \eqref{eq:log}.
+\end{proof}
+
+\newpage
+\subsection{The role of a repeated pair}
+
+\begin{proof}[Proof of \tref{thm:product}]
+Suppose \(aX+bY=0\) for \(a,b\in\Z\). The coordinates give
+\(aP+bQ=0\) and \(aQ-bP=0\). Multiplying the first by \(a\) and
+subtracting \(b\) times the second gives \((a^2+b^2)P=0\).
+By \ler{lem:limit}, \(a=b=0\). Projecting onto each pair of factors
+proves independence of the entire family.
+
+In one pair the logarithm matrix factors as
+\begin{equation}\label{eq:graph}
+  \begin{pmatrix}u&iu\\iu&-u\end{pmatrix}
+     =\begin{pmatrix}1\\i\end{pmatrix}\begin{pmatrix}u&iu\end{pmatrix}.
+\end{equation}
+Both columns are nonzero. Each occupied pair contributes one direction,
+and directions supported on different pairs are independent. Hence
+\(\rk M=s\).
+
+The two numbers \(u,iu\) are independent over \(\Q\). Indeed, if
+\((a+bi)u=0\) for \(a,b\in\Q\), then \(a^2+b^2=0\).
+Use this one pair of numbers for the entire matrix. In every block the
+specialization \(u\mapsto1,\ iu\mapsto0\) gives the corresponding columns
+of \(\diag(1,-1)\). The resulting \(k\) signed coordinate vectors have
+distinct supports. \ler{lem:witness} gives \(\sQ(M)=k\).
+Finally \(s=k\) holds exactly when no pair contributes twice.
+\end{proof}
+
+For the pair in \eqref{eq:graph}, replacing \(\omega_2\) by
+\(\omega_2-i\omega_1\) subtracts \(i\) times the first row from the second.
+The second row vanishes, so both ranks are now one. In the original
+basis \(\sA(M)\) was already one by \eqref{eq:coeff}.
+
+\section{Rank in every algebraic basis}\label{sec:spectral}
+
+In the next family we will compare two matrices. The rows of \(W\)
+record polynomial values at all conjugate roots. The rows of \(D\) use
+only those roots occurring on the tangent space, with multiplicity.
+
+Take \(F=\Qa\) and \(K=\Qpa\), or any extension \(K/F\) of characteristic
+zero. Let \(W\) be an \(r\times k\) matrix over \(F\), with rows \(w_a\)
+indexed by a set \(I\) of size \(r\). Let \(G\) be the group of permutations
+\(\pi\) of \(I\) for which a single \(g\in\operatorname{Aut}(F)\) satisfies
+\[
+                      g(w_a)=w_{\pi(a)}\qquad(a\in I).
+\]
+We call the rows \emph{transitive} if \(G\) acts transitively on the labels
+in \(I\). Different labels may give identical rows.
+
+Choose \(d\ge r>0\), a map \(e\colon\{1,\ldots,d\}\to I\), and
+write \(D\) for the matrix with rows \(w_{e(i)}\). This map may repeat
+some rows and omit others. Let \(B\in\GL_d(F)\) have columns \(B_i\).
+For \(u_1,\ldots,u_d\in K\), set
+\begin{equation}\label{eq:spectral}
+         M=B\diag(u_1,\ldots,u_d)D
+           =\sum_{i=1}^d u_i B_i w_{e(i)}.
+\end{equation}
+
+\begin{theorem}\label{thm:spectral}
+Suppose \(W\) has transitive rows and rank \(k\). If \(u_1,\ldots,u_d\)
+are linearly independent over \(F\), then for every \(B\) and \(e\) as above,
+\[
+       \rk M=\sF(M)=\rk_F D,\qquad \sQ(M)=k.
+\]
+In particular the columns of \(M\) are independent over \(\Q\).
+\end{theorem}
+
+The first equality in the theorem comes from the factorization
+\eqref{eq:spectral}. For the structural rank over \(\Q\), we will build
+an admissible matrix \(VW\) with \(V\) injective. This recovers even the
+rows omitted from \(D\). The next lemma lets us choose the columns of \(V\).
+
+\newpage
+\begin{lemma}[Rado {\cite{R}}]\label{lem:rado}
+Let \(S_a\), \(a\in I\), be subsets of a finite-dimensional vector space
+over a field \(F\), with \(I\) finite. Put
+\(U_J=\operatorname{span}_F\bigcup_{a\in J}S_a\).
+One can choose independent \(v_a\in S_a\) if and only if
+\(\dim U_J\ge |J|\) for every \(J\subseteq I\).
+\end{lemma}
+
+\begin{proof}
+Necessity follows by restricting the choice to \(J\).
+For sufficiency, fix a subspace \(V\). We will choose vectors
+independent modulo \(V\) under the hypothesis
+\[
+           \dim(V+U_J)\ge\dim V+|J|.
+\]
+Taking \(V=0\) gives the lemma. Induct on \(|I|\). The empty case is immediate.
+If equality holds for a nonempty proper \(J\), use induction on \(J\)
+first. The selected vectors span \(V+U_J\) modulo \(V\). Put
+\(V'=V+U_J\). For \(T\subseteq I\setminus J\), applying the hypothesis
+to \(J\cup T\) gives \(\dim(V'+U_T)\ge\dim V'+|T|\).
+Choose the rest by induction modulo \(V'\).
+
+Otherwise choose any \(a\in I\) and \(v_a\in S_a\setminus V\), using the
+singleton inequality. Enlarge \(V\) by the line of \(v_a\). For each nonempty remaining \(T\), we had
+\(\dim(V+U_T)\ge\dim V+|T|+1\), so the inequalities still hold. Induction finishes the selection. In both cases,
+projecting a relation modulo the enlarged space first shows that all
+coefficients in the second selection vanish.
+\end{proof}
+
+
+\begin{proof}[Proof of \tref{thm:spectral}]
+\emph{Ordinary rank and coefficients in \(F\).}
+The first two factors of \eqref{eq:spectral} are invertible, so
+\(\rk M=\rk_F D\). Applying an \(F\)-linear map to the entries merely
+replaces the \(u_i\) by their images. Thus every matrix in the maximum
+in \eqref{eq:coeff} has rank at most \(\rk_F D\), with equality for the
+identity map. This proves the assertion about \(\sF\).
+
+\smallskip\noindent
+\emph{Recovering missing rows.}
+Suppose \(C\) is rational and \(\langle C,M\rangle=0\). Expanding gives
+\[
+        0=\sum_{i=1}^d u_i\langle C,B_i w_{e(i)}\rangle .
+\]
+The \(u_i\) are independent over \(F\), so their coefficients in \(F\)
+vanish separately. Every \(g\in\operatorname{Aut}(F)\) fixes the rational
+entries of \(C\). Applying \(g\) to the \(i\)-th coefficient therefore
+gives \(\langle C,g(B_i)g(w_{e(i)})\rangle=0\). This step requires no
+action on the \(p\)-adic numbers \(u_i\).
+
+For each label \(a\in I\) define
+\[
+ S_a=\{g(B_i):1\le i\le d,\ g\in\operatorname{Aut}(F),\
+                        g(w_{e(i)})=w_a\}.
+\]
+We have proved that \(v w_a\) is admissible for \(M\) whenever \(v\in S_a\).
+Transitivity ensures that every label is reached, even if \(e\) is constant.
+
+\smallskip\noindent
+\emph{Choosing independent columns.}
+For \(J\subseteq I\), let \(U_J\) be as in \ler{lem:rado}. For each
+\(\pi\in G\), choose an automorphism \(g\) realizing \(\pi\).
+The columns of \(g(B)\) form a basis. Those with \(\pi(e(i))\in J\)
+belong to \(U_J\), so their number is at most \(\dim_F U_J\).
+Averaging over the finite group \(G\) gives
+\begin{equation}\label{eq:average}
+   \dim_F U_J
+      \ \ge\ \frac1{|G|}\sum_{\pi\in G}\#\{i:\pi(e(i))\in J\}
+      \ =\ \frac{d}{r}|J|\ \ge\ |J|.
+\end{equation}
+Indeed, for fixed \(i\) each target occurs equally often by transitivity.
+Thus a fraction \(|J|/r\) of the permutations send \(e(i)\) into \(J\).
+
+By \ler{lem:rado} choose independent \(v_a\in S_a\) and form the
+matrix \(V\) with these columns. The choices may use different
+automorphisms. Admissible matrices are closed under addition, so
+\(VW=\sum_a v_aw_a\) is admissible. Since \(V\) is injective,
+\(\rk(VW)=\rk W=k\). By \ler{lem:witness} we obtain \(\sQ(M)=k\)
+and rational independence of the columns of \(M\).
+\end{proof}
+
+\newpage
+\section{Polynomial images of a point}\label{sec:poly}
+
+Return to \(F=\Qa\) and \(K=\Qpa\). Let \(A/\Qa\) be simple
+of dimension \(d\). Suppose \(\delta\in\End(A)\) generates a field
+\(\Q[\delta]\) of degree \(r\le d\) in \(\End^0(A)\). Write \(f\)
+for its minimal polynomial and \(\Lambda\) for the set of all roots of
+\(f\). Let \(\Sigma\subseteq\Lambda\) consist of the distinct eigenvalues
+of \(d\delta\) on \(\Lie A\). For polynomials \(q_1,\ldots,q_k\) put
+\[
+     W_J=\big(q_j(\lambda)\big)_{\lambda\in J,\ 1\le j\le k}
+                  \qquad (J\subseteq\Lambda).
+\]
+
+\begin{theorem}\label{thm:poly}
+Let \(P\in A(\Qa)\) be non-torsion and let \(q_j\in\Z[T]\) have
+\(\Q\)-linearly independent classes in \(\Q[T]/(f)\).
+Then \(x_j=q_j(\delta)P\) are \(\Z\)-linearly independent.
+For every algebraic differential basis, \(M=\Lw(\xx)\) satisfies
+\begin{equation}\label{eq:poly}
+       \rk M=\sA(M)=\rk_{\Qa} W_\Sigma,\qquad \sQ(M)=k .
+\end{equation}
+In particular, \eqref{eq:bsw} holds exactly when evaluation on \(\Sigma\)
+is injective on the \(\Qa\)-span of the classes of the \(q_j\) in
+\(\Qa[T]/(f)\).
+\end{theorem}
+
+\begin{proof}
+\emph{The logarithm coordinates.}
+Since \(f\) is separable and \(f(d\delta)=0\), choose a tangent eigenbasis
+\(v_1,\ldots,v_d\) over \(\Qa\). Write \(\lambda_i\) for its eigenvalues,
+with repetitions. Let \(L_i(x)\) denote the coordinates of \(\log_A x\)
+in this basis and put \(u_i=L_i(P)\).
+
+We use the following consequence of the \(p\)-adic analytic subgroup
+theorem \cite[Theorem~3.1]{BSW}. For any \(x\in A(\Qa)\),
+\begin{equation}\label{eq:simple}
+  c\in\Qa^d\setminus\{0\},\qquad \sum_i c_i L_i(x)=0
+       \quad\Longrightarrow\quad x\ \text{is torsion}.
+\end{equation}
+Indeed the relation places \(\log_A x\) in a hyperplane defined over
+\(\Qa\). The theorem places \(x\) in an algebraic subgroup whose tangent
+space lies in this hyperplane. Its identity component is a proper
+abelian subvariety, hence zero by simplicity. The subgroup is finite,
+proving \eqref{eq:simple}. Since \(P\) is non-torsion, the \(u_i\)
+are linearly independent over \(\Qa\).
+
+\smallskip\noindent
+\emph{The rows seen by the logarithm.}
+Functoriality gives \(L_i(\delta x)=\lambda_i L_i(x)\). By additivity,
+\[
+    L_i(x_j)=u_i q_j(\lambda_i),\qquad
+    M=B\diag(u_1,\ldots,u_d)D,\qquad
+    D_{ij}=q_j(\lambda_i),
+\]
+where \(B_{ai}=\omega_a(v_i)\). Keeping one row for each distinct
+eigenvalue gives \(W_\Sigma\), so \(\rk D=\rk W_\Sigma\).
+
+\smallskip\noindent
+\emph{The full set of conjugates.}
+Reduce the \(q_j\) modulo \(f\). Their coefficient matrix in the power
+basis has rank \(k\) over \(\Q\). Left multiplication by the invertible
+Vandermonde matrix of all \(r\) roots gives \(W_\Lambda\). Thus
+\(\rk W_\Lambda=k\), and the rows are transitive by irreducibility of \(f\).
+Apply \tref{thm:spectral} with \(W=W_\Lambda\) and \(e(i)=\lambda_i\)
+to obtain \eqref{eq:poly}. The columns of \(M\) are independent over
+\(\Q\), so applying \(\log_A\) to any integral relation on the points
+forces all coefficients to vanish. Finally, \(W_\Sigma\) represents
+evaluation on the indicated span.
+\end{proof}
+
+\begin{corollary}\label{cor:powers}
+For \(P,\delta P,\ldots,\delta^{k-1}P\) with \(1\le k\le r\), the
+ordinary rank is \(\min\{k,|\Sigma|\}\) and the rational structural rank
+is \(k\). Equality holds for every tuple in \tref{thm:poly} if and only
+if every root of \(f\) occurs on the tangent space.
+\end{corollary}
+
+\begin{proof}
+For consecutive powers, \(W_\Sigma\) is a rectangular Vandermonde matrix
+and a square submatrix of the smaller size is invertible. If a root is
+absent, take \(k=r\). If all roots occur, \(W_\Sigma=W_\Lambda\) has
+full column rank for every allowed list.
+\end{proof}
+
+\newpage
+\section{The spectrum of a Catalan Jacobian}\label{sec:catalan}
+
+For consecutive powers of \(\delta\), \crefpaper{cor:powers} uses a
+Vandermonde matrix. Here the \emph{eigenvalues} have consecutive
+exponents. This gives a Vandermonde matrix even for a nonconsecutive
+choice of orbit points.
+
+\begin{proof}[Proof of \tref{thm:cat}]
+\emph{Dimension and simplicity.}
+Our curve is the Catalan curve \(C_{3,\ell}\) of
+\cite[Proposition~2.2]{G}, so its Jacobian is absolutely simple.
+The degree-\(\ell\) map \(x\colon C_\ell\to\mathbf P^1\) is totally
+ramified at the three cube roots of unity and at infinity, and unramified
+elsewhere. Indeed, the orders of \(x^3-1\) there are \(1,1,1,-3\),
+all prime to \(\ell\). Riemann--Hurwitz gives
+\(2g-2=-2\ell+4(\ell-1)\), hence \(d=g=\ell-1\).
+
+The points over rational \(x\) have degree at most \(\ell\) over \(\Q\).
+The Abel--Jacobi embedding based at the unique point at infinity gives
+infinitely many such points on \(A\). Only finitely many are torsion by
+Northcott's theorem, since torsion points have canonical height zero
+for a symmetric ample line bundle. For any non-torsion \(P\), the Zariski
+closure of \(\Z P\) has positive-dimensional identity component, hence
+equals \(A\) by simplicity.
+
+\smallskip\noindent
+\emph{Which eigenvalues occur?}
+The automorphism fixes infinity. The Abel--Jacobi map therefore
+identifies \(\delta^*\) on invariant differentials with pullback on
+curve differentials. Consider
+\begin{equation}\label{eq:forms}
+   \omega_{a,b}=\frac{x^{a-1}\,dx}{y^b},\qquad a\in\{1,2\},\quad
+       1\le b\le\ell-1,\quad a\ell<3b .
+\end{equation}
+At a zero of \(y\), the parameter \(y\) gives \(\operatorname{ord}(dx)=\ell-1\),
+so the form has order \(\ell-1-b\). At infinity the pole orders of
+\(x,y,dx\) are \(\ell,3,\ell+1\), giving order \(3b-a\ell-1\) for the form.
+Thus it is regular everywhere. We have
+\(\delta^*\omega_{a,b}=\zeta_\ell^{-b}\omega_{a,b}\).
+Distinct \(b\) give distinct eigenvalues. For a fixed \(b\) the two forms,
+when both present, are independent since their ratio is \(x\).
+
+Write \(m=\lfloor\ell/3\rfloor\), so \(h_\ell=d-m\). Putting \(c=\ell-b\)
+in \eqref{eq:forms} gives the exponents of \(\zeta_\ell^c\).
+\begin{center}
+\begin{tabular}{@{}ccc@{}}
+\toprule
+\(a\)& Condition on \(c\) & Exponents \(c\)\\
+\midrule
+\(1\)& \(3c<2\ell\) & \(1,\ldots,h_\ell\)\\
+\(2\)& \(3c<\ell\)  & \(1,\ldots,m\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+The \(h_\ell+m=d\) forms constitute a basis. Since pullback is the
+transpose of the tangent map, the dual tangent basis has the same
+eigenvalues. Thus the first \(m\) exponents occur twice, the next
+\(h_\ell-m\) occur once, and the last \(m\) are absent.
+
+\smallskip\noindent
+\emph{Computing both ranks.}
+Let \(z_s=\zeta_\ell^{j_s}\) for the selected residues. Iterating \(\delta\)
+multiplies each logarithm coordinate by the corresponding power of its
+eigenvalue. Thus in \eqref{eq:spectral} we have
+\[
+ W_h=(z_s^c)_{1\le c\le h,\,1\le s\le k},\qquad
+ W=W_d,\qquad D=\begin{pmatrix}W_{h_\ell}\\ W_m\end{pmatrix}.
+\]
+The automorphisms \(\zeta_\ell\mapsto\zeta_\ell^t\) permute the labels
+\(c\mapsto tc\bmod\ell\) transitively. Dividing column \(s\) of \(W_h\)
+by \(z_s\) gives a Vandermonde matrix with distinct nodes. Its leading
+square minor of order \(\min\{h,k\}\) is nonzero. Hence \(\rk W=k\)
+and \(\rk D=\min\{h_\ell,k\}\), since repeating the first \(m\) rows
+does not change the rank.
+
+The logarithm coordinates of \(P\) are independent by \eqref{eq:simple}.
+As in \sref{sec:poly}, evaluating the chosen differentials on the tangent
+eigenbasis supplies \(B\) in \eqref{eq:spectral}. Now \tref{thm:spectral}
+gives \eqref{eq:cat} and rational independence of the columns, which
+implies integral independence of the points.
+\end{proof}
+
+\newpage
+\subsection{Orbit points and differences of orbit points}
+
+For \(k=\ell-1\), the gap in \eqref{eq:cat} is \(\lfloor\ell/3\rfloor\).
+The first example shows how it arises in the smallest case.
+The second shows that the same threshold need not hold for differences
+of orbit points.
+
+\begin{example}[Four orbit points for \(\ell=5\)]\label{ex:five}
+Write \(\zeta=\zeta_5\). Order the basis of differentials as
+\[
+  \omega_1=\frac{dx}{y^4},\qquad \omega_2=\frac{dx}{y^3},\qquad
+  \omega_3=\frac{dx}{y^2},\qquad \omega_4=\frac{x\,dx}{y^4}.
+\]
+The eigenvalue exponents are \(1,2,3,1\). Put \(u_i=\omega_i(\log_A P)\).
+For \(P,\delta P,\delta^2P,\delta^3P\) we get
+\[
+ M=\diag(u_1,u_2,u_3,u_4)
+ \begin{pmatrix}
+ 1&\zeta   &\zeta^2&\zeta^3\\
+ 1&\zeta^2 &\zeta^4&\zeta\\
+ 1&\zeta^3 &\zeta  &\zeta^4\\
+ 1&\zeta   &\zeta^2&\zeta^3
+ \end{pmatrix}.
+\]
+The first three rows are independent by the Vandermonde determinant.
+The last is \(u_4/u_1\) times the first, so \(\rk M=3\).
+
+In this basis all sixteen entries are independent over \(\Q\).
+Indeed, a rational relation would have the form
+\[
+        \sum_{i=1}^4 u_i\,b_i=0,\qquad
+        b_i=\sum_{j=0}^3 c_{ij}\lambda_i^j,\qquad c_{ij}\in\Q,
+\]
+where \(\lambda_i\) is the \(i\)-th eigenvalue. By \eqref{eq:simple}
+each \(b_i\) vanishes. Each \(\lambda_i\) has degree four, forcing
+all \(c_{ij}=0\). Every matrix is therefore admissible, so \(\sQ(M)=4\).
+The two ranks persist in every algebraic basis by \tref{thm:spectral}.
+\end{example}
+
+\begin{example}[Two choices of four points for \(\ell=7\)]\label{ex:seven}
+Here \(h_7=4\), so any four distinct orbit points give both ranks four.
+On the same Jacobian, consider the four differences \(q_j(\delta)P\) with
+\[
+ (q_1,q_2,q_3,q_4)=(T-T^2,\ T^2-T^4,\ T^3-T^6,\ T^6-T^5).
+\]
+The minimal polynomial of \(\delta\) is the cyclotomic polynomial
+\(\Phi_7\). Indeed \(\delta^7=1\),
+and \(\delta-1\) is nonzero by the computed eigenvalues. By simplicity it
+is an isogeny, so it is invertible in \(\End^0(A)\). This gives
+\(\Phi_7(\delta)=0\), and \(\Phi_7\) is irreducible.
+
+Since \(T^7=1\) modulo \(\Phi_7\), multiplication by \(T\) carries
+the power basis to another basis \(T,\ldots,T^6\). The coefficients of
+\(T,T^4,T^3,T^5\) in this basis each detect just one \(q_j\). Thus the
+classes are independent and \(\rk W_\Lambda=4\).
+
+Denote the six rows of \(W_\Lambda\) by \(w_c\),
+indexed by the roots \(\zeta_7^c\). Each column is a difference of powers
+with exponents \(j,2j\bmod 7\). Doubling permutes each of the two triples
+\(\{1,2,4\}\) and \(\{3,6,5\}\), so summing on each triple gives
+\[
+       w_1+w_2+w_4=0,\qquad w_3+w_6+w_5=0 .
+\]
+These two independent relations span the relation space of dimension
+\(6-4=2\). Only multiples of the first are supported on the tangent
+exponents \(1,2,3,4\). Thus \(\rk W_\Sigma=4-1=3\). By
+\tref{thm:poly} the four differences are independent points with
+ordinary rank three and rational structural rank four.
+\end{example}
+
+\begin{center}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Four points on \(\Jac(C_7)\) & Ordinary rank & Rational structural rank\\
+\midrule
+Any four distinct orbit points & \(4\) & \(4\)\\
+The four differences in Example~\ref{ex:seven} & \(3\) & \(4\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\section{Changing the differential basis}\label{sec:basis}
+
+Both ranks in \tref{thm:cat} are independent of the differential
+basis. For general tuples a basis change can raise the structural rank
+while preserving the ordinary rank.
+
+\begin{theorem}\label{thm:basis}
+Let \(M\in M_{d\times k}(\Qpa)\) have \(\Q\)-linearly independent
+columns. For every integer \(s\) satisfying
+\[
+           \sQ(M)\le s\le\min\{d,k\},
+\]
+there is a \(B\in\GL_d(\Qa)\) such that \(\sQ(BM)=s\). At the upper
+endpoint \(s=\min\{d,k\}\), one can make all \(dk\) entries of \(BM\)
+independent over \(\Q\).
+\end{theorem}
+
+\begin{proof}
+We change one row at a time to make all entries independent.
+Let \(K/\Q_p\) be the finite extension generated by the entries of \(M\).
+Choose a prime \(q>\max\{d^2,[K:\Q_p]\}\) and an algebraic number
+\(\alpha\) with \(\alpha^q=p\). Then \(p\) has no \(q\)-th root in \(K\).
+Indeed such a root \(b\) would give
+\[
+     q\,v_p\big(N_{K/\Q_p}(b)\big)=[K:\Q_p],
+\]
+impossible since \(v_p\) is integer-valued on \(\Q_p^\times\) and
+\(q>[K:\Q_p]\). Hence \(T^q-p\) is irreducible over \(K\). To see
+this directly, if a root had degree \(a<q\), its norm \(c\) down to
+\(K\) would satisfy \(c^q=p^a\). Integers \(m,n\) with \(am+qn=1\)
+would give the forbidden root \(c^mp^n\). In particular
+\(1,\alpha,\ldots,\alpha^{d^2}\) are independent over \(K\).
+
+In this proof index rows and columns of square matrices from zero.
+For \(0\le t\le d\) set
+\[
+    B_t=I_d+u_tv^{\mathsf T},\qquad
+    (u_t)_i=\begin{cases}\alpha^{di}&i<t,\\0&i\ge t,\end{cases}
+    \qquad v_a=\alpha^{a+1}.
+\]
+By the determinant lemma,
+\(\det B_t=1+v^{\mathsf T}u_t=1+\sum_{i<t}\alpha^{di+i+1}\),
+nonzero by independence. Also \(B_0=I_d\).
+
+Suppose \(\sum_{i,j}c_{ij}(B_dM)_{ij}=0\) with rational coefficients.
+Expanding produces
+\[
+     \sum_{i,j}c_{ij}M_{ij}
+        +\sum_{i,a}\left(\sum_j c_{ij}M_{aj}\right)\alpha^{di+a+1}=0 .
+\]
+The \(d^2\) positive exponents are distinct. For each \(i\) we obtain
+\(\sum_j c_{ij}M_{aj}=0\) for every \(a\). Independence of the columns
+gives \(c_{ij}=0\) for all \(i,j\). Every matrix is now admissible for
+\(B_dM\), so \(\sQ(B_dM)=\min\{d,k\}\).
+
+Finally \(B_tM\) and \(B_{t+1}M\) agree outside one row. Their images
+under any common rational linear map agree outside that row as well,
+so the image ranks differ by at most one. Taking maxima as in
+Lemma~\ref{lem:witness} shows that the structural ranks differ by at most
+one. The sequence from \(t=0\) to \(d\) must therefore attain \(s\).
+\end{proof}
+
+\begin{corollary}\label{cor:basis}
+For any independent tuple as in \sref{sec:intro}, the possible rational
+structural ranks over all algebraic bases form an interval of integers
+ending at \(\min\{d,k\}\). Equality in \eqref{eq:bsw} holds for every
+basis if and only if the ordinary rank is \(\min\{d,k\}\).
+\end{corollary}
+
+\begin{proof}
+The kernel of the logarithm on algebraic points is torsion, by
+\cite[Theorem~3.1]{BSW} applied to the zero subspace. Clearing denominators
+in a rational column relation therefore gives a torsion combination of
+the points. A further nonzero multiple and independence show that the
+relation was trivial. Apply \tref{thm:basis} starting with a basis of
+minimum structural rank. If \(\rk M=\min\{d,k\}\), then \eqref{eq:coeff}
+forces equality in every basis. Otherwise the basis giving maximum
+structural rank violates \eqref{eq:bsw}.
+\end{proof}
+
+\newpage
+\begin{example}\label{ex:noncm}
+All values from one to \(n\) can occur on a single tuple even if the
+elliptic curve in a product has no complex multiplication. Take
+\(E_0\colon y^2=x^3+x-2\), with \(j(E_0)=432/7\). This is not an algebraic integer,
+so \(E_0\) has no complex multiplication by \cite[Corollary~20.13]{S}.
+For each odd prime \(b\) put
+\[
+     a_b=1+b,\quad D_b=a_b^3+a_b-2=b(b^2+3b+4),\quad
+     R_b=(a_b,\sqrt{D_b}).
+\]
+Only finitely many \(R_b\) are torsion by the bounded-degree argument
+in \sref{sec:catalan}. Choose \(n\) non-torsion points successively so
+that each new prime divides none of the earlier \(D_b\). Since
+\(v_b(D_b)=1\), the last prime in any nonempty subcollection occurs
+to odd order in its product. Thus the square classes are independent.
+The resulting multiquadratic extension admits every independent
+choice of signs. In any relation \(\sum_b m_bR_b=0\), changing the
+sign of just \(\sqrt{D_b}\) replaces \(R_b\) by \(-R_b\). Subtraction
+gives \(2m_bR_b=0\), hence \(m_b=0\) for each \(b\).
+
+Place these points in the first factor of \(E_0^n\), with origin in all
+other factors. In the product basis only the first row of the logarithm
+matrix is nonzero. Both ranks are one, and \tref{thm:basis} gives the
+whole interval. For \(n>1\), the product still has extra endomorphisms.
+\end{example}
+
+
+\section{Scope and formal verification}\label{sec:lean}
+
+\paragraph{Which assertion fails?}
+The failure concerns \cite[Conjecture~5.2]{BSW} with rational structural
+rank. In \tref{thm:poly}, algebraic coefficients retain exactly the
+relations needed to recover the ordinary rank. This conclusion is
+specific to the tuples treated there. The examples leave open the
+prediction under \(\End^0(A)=\Q\).
+
+The variant in \cite[\S5.2.1]{BSW} begins with points independent over
+the endomorphism field and studies the span generated by that field.
+Our tuples in \tref{thm:poly} come from a single point. In particular
+when \(k>1\) they are dependent over \(\Q[\delta]\). If this field equals
+\(\End^0(A)\), the prediction in \cite[(5.3)]{BSW} for one generator is
+\(\sum_\sigma\min\{1,d_\sigma\}=|\Sigma|\), where \(d_\sigma\) denotes
+the multiplicity of the embedding \(\sigma\) on differentials. This
+agrees with Corollary~\ref{cor:powers} at \(k=r\). The expanded list has rational
+structural rank \(r\), exceeding \(|\Sigma|\) exactly when a root is absent.
+
+Dasgupta's conjecture \cite[Conjecture~4.4]{D} concerns entries in
+\(\log_p(\Qa^\times)+\Q\). It remains outside the scope of this paper.
+
+\paragraph{Scope of the Lean proofs.}
+The Lean~4 project formalizes selected parts of the argument.
+In \code{structuralRank H M}, \(H\) is the field of admissible matrices.
+The constraints have rational coefficients. Lemma~\ref{lem:witness}
+identifies this rank with \code{genericRank} over the rational function
+field in \eqref{eq:generic}, independently of \(H\).
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.13}
+\begin{tabular}{@{}l@{\hspace{1.7em}}l@{}}
+\toprule
+Mathematical step & Lean declarations\\
+\midrule
+Lemma~\ref{lem:witness} & \code{admissible_iff_map}, \code{bsw_equivalence}\\
+Doubling and the limit & \code{duplicate}, \code{rational_limit}, \code{HasLog.unique}\\
+One pair and arbitrary selections &
+\code{function_field_counterexample}\\
+& \code{product_logarithms}\\
+Selection and \tref{thm:spectral} &
+\code{rado}, \code{transversal}, \code{spectral_theorem}\\
+Polynomial images and orbits &
+\code{polynomial_points}, \code{catalan_orbit}\\
+\tref{thm:basis} and Corollary~\ref{cor:basis} &
+\code{padic_interval}, \code{all_bases_iff}, \code{independent_logs}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{The explicit counterexample.}
+For \tref{thm:product}, Lean proves independence in the elliptic curve
+group, convergence in \eqref{eq:log} with values in \(\Qt\), and both
+rank formulas. For one pair, \code{function_field_counterexample}
+gives ordinary rank one and generic rank two
+for the limit matrix. This proof requires no assumption about a global
+logarithm.
+
+\newpage
+\noindent
+Lean also proves that the limits agree on the selected points with
+every additive map \(f\) satisfying \(f(A)/t(A)\to1\) at the origin.
+The remaining step in \tref{thm:product} is to identify these limits
+with the entries of \eqref{eq:bsw}. In \sref{sec:two} we use the
+classical elliptic logarithm for \(\eta=dx/(2y)\) and its normalization
+\cite[Ch.~IV, \S\S1, 4--6]{Sil}. The construction and normalization
+of this logarithm lie outside the Lean project.
+
+\paragraph{Polynomial images and Jacobians.}
+For \tref{thm:poly} and \tref{thm:cat}, the Lean statements take as
+hypotheses the hyperplane implication \eqref{eq:simple}
+(\code{SimpleLog}) and the action of the endomorphism on logarithm
+coordinates. From these inputs Lean derives point independence,
+the two ranks and the equality criteria. The paper obtains
+\eqref{eq:simple} from simplicity and the analytic subgroup theorem
+\cite[Theorem~3.1]{BSW}. For the Catalan curves it uses absolute
+simplicity \cite[Proposition~2.2]{G} and computes the differential basis
+and its eigenvalues in \sref{sec:catalan}. These geometric and analytic
+steps lie outside the formalization.
+
+The formal polynomial statement uses integral representatives of degree
+less than \(r\). Reducing modulo \(f\) and clearing a common denominator
+scales all points by the same nonzero integer, preserving independence
+and both ranks.
+
+\paragraph{Changes of basis.}
+Lean proves \tref{thm:basis} for matrices over \(\Qpa\) with rationally
+independent columns. For Corollary~\ref{cor:basis}, it also proves that
+an additive map with torsion kernel sends independent points to
+rationally independent columns. The paper verifies this kernel condition
+by applying \cite[Theorem~3.1]{BSW} to the zero subspace.
+The worked examples in Sections~\ref{sec:catalan} and~\ref{sec:basis}
+are given only in the text.
+
+\paragraph{Reproducibility.}
+The project uses Lean~4.33.1 and pins Mathlib to revision
+\href{https://github.com/leanprover-community/mathlib4/commit/0df444a360eaa60ab8c11dca51a86af692955474}{\code{0df444a360ea}}.
+The file \code{Audit.lean} lists the axioms used by 117 public theorems
+and lemmas. Only propositional extensionality, classical choice and
+quotient soundness occur. The kernel checks each proof under its stated
+hypotheses. The paper establishes why those hypotheses hold in the
+applications. The accompanying \code{PROOF_MAP.md} lists the relevant
+declarations and their inputs.
+
+\paragraph{Use of AI.}
+The author reports using GPT-6.3 Astra in Codex to develop the
+arguments, write and test the Lean proofs, and draft and revise the
+manuscript.
+
+
+\pdfbookmark[1]{References}{references}
+\begin{thebibliography}{BSW}
+\small
+
+\bibitem[BSW]{BSW}
+A.~Burungale, C.~Skinner and X.~Wan,
+\href{https://doi.org/10.1007/s40316-026-00278-x}{A refined non-vanishing of
+the \(p\)-adic logarithm of a rational point on an abelian variety}.
+\emph{Ann. Math. Qu\'e.} (2026).
+\href{https://arxiv.org/abs/2603.20886}{arXiv:2603.20886}.
+
+\bibitem[D]{D}
+S.~Dasgupta,
+\href{https://doi.org/10.2140/ent.2023.2.93}{Ranks of matrices of logarithms
+of algebraic numbers, I: The theorems of Baker and Waldschmidt--Masser}.
+\emph{Essent. Number Theory} \textbf{2} (2023), 93--138.
+
+\bibitem[G]{G}
+H.~Goodson,
+\href{https://doi.org/10.5802/jtnb.1238}{Sato--Tate distributions of Catalan curves}.
+\emph{J. Th\'eor. Nombres Bordeaux} \textbf{35} (2023), 87--113.
+
+\bibitem[R]{R}
+R.~Rado,
+\href{https://doi.org/10.1093/qmath/os-13.1.83}{A theorem on independence relations}.
+\emph{Quart. J. Math. Oxford Ser.} \textbf{13} (1942), 83--89.
+
+\bibitem[Sil]{Sil}
+J.~H.~Silverman,
+\href{https://doi.org/10.1007/978-0-387-09494-6}{\emph{The Arithmetic of
+Elliptic Curves}}, second edition. Graduate Texts in Mathematics
+\textbf{106}, Springer, New York, 2009.
+
+\bibitem[S]{S}
+A.~V.~Sutherland,
+\href{https://math.mit.edu/classes/18.783/2023/LectureNotes20.pdf}{The Hilbert
+class polynomial}. MIT 18.783, Lecture~20, 2023.
+
+\end{thebibliography}
+\end{document}

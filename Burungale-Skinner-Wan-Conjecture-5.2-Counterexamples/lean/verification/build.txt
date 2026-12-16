@@ -1,0 +1,9 @@
+✔ [2894/2902] Built OrbitRanks (87s)
+✔ [2895/2902] Built Transversal (16s)
+✔ [2896/2902] Built BasisChange (21s)
+✔ [2897/2902] Built DyadicCurve (21s)
+✔ [2898/2902] Built Evaluation (14s)
+✔ [2899/2902] Built Products (15s)
+✔ [2900/2902] Built PointOrbits (14s)
+✔ [2901/2902] Built Logarithms (14s)
+Build completed successfully (2902 jobs).
