@@ -1,5 +1,7 @@
 # Selberg surfaces in every prime genus
 
+Minfeng Wu · The Hong Kong Polytechnic University · 30 December 2026
+
 **Theorem.** For every prime $p$ there exists a connected, closed, oriented hyperbolic surface $X_p$ of curvature $-1$ with
 $$
 g(X_p)=p,\qquad \lambda_1(X_p)>\tfrac14.

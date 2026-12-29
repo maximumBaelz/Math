@@ -1,6 +1,6 @@
 # Selberg surfaces of prime genus and a quantitative bound for filling modular cusps
 
-Research note · 30 December 2026
+Minfeng Wu · The Hong Kong Polytechnic University · 30 December 2026
 
 [Read the paper](pdf/Selberg-AB.pdf) · [LaTeX source](main.tex) · [Lean proofs](lean/README.md) · [Proof map](lean/PROOF_MAP.md) · [Verification report](VERIFICATION.md)
 

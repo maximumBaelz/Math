@@ -10,7 +10,7 @@
 \definecolor{teal}{HTML}{006E68}
 \definecolor{mist}{HTML}{ECF5F3}
 \definecolor{slate}{HTML}{42596B}
-\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Selberg surfaces of prime genus and a quantitative cusp-filling bound},pdfauthor={Research note}]{hyperref}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Selberg surfaces of prime genus and a quantitative cusp-filling bound},pdfauthor={Minfeng Wu}]{hyperref}
 \newcommand{\current}{9924a353b78b2920c20fdf585ae0e302d6206451}
 \newcommand{\git}[3]{\href{https://github.com/constantterm/gln/blob/\current/#1\#L#2}{#3}}
 \newcommand{\src}[2]{\git{Challenge.lean}{#1}{#2}}
@@ -44,6 +44,9 @@
 \setlength{\emergencystretch}{1em}
 \raggedbottom
 \ifdefined\presscopy\pagestyle{empty}\else\pagestyle{plain}\fi
+\newcommand{\papername}{Minfeng Wu}
+\newcommand{\institution}{The Hong Kong Polytechnic University, Hong Kong}
+\author{\papername\\\institution}
 \begin{document}
 \setlength{\abovedisplayskip}{6.5pt}
 \setlength{\belowdisplayskip}{6.5pt}
@@ -54,7 +57,9 @@
 
 {\fontsize{29}{31}\selectfont\bfseries\color{navy}Selberg surfaces of prime genus\par}
 {\sffamily\fontsize{15}{19}\selectfont\color{slate}and a quantitative bound for filling modular cusps\par}
-\vspace{4pt}
+\vspace{1pt}
+{\sffamily\fontsize{11.5}{14}\selectfont\bfseries\color{navy}\papername\hspace{8pt}\normalfont\sffamily\fontsize{10.5}{14}\selectfont\color{slate}\institution\par}
+\vspace{3pt}
 Hide, Macera and Thomas ask whether closed hyperbolic surfaces with $\lambda_1\ge1/4$ exist in arbitrarily large genus \refe{HMT}, Problem 1.3. We prove that such surfaces exist in every prime genus with $\lambda_1>1/4$. The proof uses the Maass theorem in \refe{G}. We use curvature $-1$ and the nonnegative Laplacian $-y^2(\partial_x^2+\partial_y^2)$.
 
 \callout{\textbf{Theorem A.} For every prime $p$ there exists a connected closed orientable hyperbolic surface $S_p$ with
@@ -265,6 +270,9 @@ The variational argument also gives $\lambda_1(X_N)\ge1/4$ at each level satisfy
 \[
            \gap(Y_N)\ge \frac14\,\sinc\left(\frac{\sqrt{135L}}{N}\right)^{-2}.
 \]
+
+\lead{Use of AI.}
+The author used OpenAI Codex to develop the arguments, write and test the Lean proofs, and draft and revise the manuscript.
 
 \vspace{4pt}
 {\sffamily\bfseries\large\color{navy}Sources and precise locations\par}

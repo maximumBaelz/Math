@@ -1,5 +1,7 @@
 # Checking the Selberg surface proofs
 
+Minfeng Wu · The Hong Kong Polytechnic University · 30 December 2026
+
 [Main statements](SelbergResults.lean) · [Paper and theorem map](PROOF_MAP.md) · [Audit](Audit.lean) · [Recorded checks](../VERIFICATION.md)
 
 ## Prerequisites
