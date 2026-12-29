@@ -1,0 +1,26 @@
+{
+  "checked": "Source provenance and static imports only. No Lean invocation.",
+  "compared_with_upstream_commits": {
+    "ZIB-IOL/lemmata": "a2dd430f283febd755a6ee6932d0b0fdabfb330c",
+    "harfe/fixed-point-theorems-lean4": "770940ddf9878cf61952ed53d910b92bca841838",
+    "openai/math": "3344da59991ed94f9ba711217b29c1d760badfa6"
+  },
+  "downloaded_openai_math": "0364b3e06d1c3b91010358658966a9ae79491f15",
+  "entry": "OAI.Combinatorics.Sunflower.FixedBase",
+  "exact_original_blob_matches_after_reverting_patches": 7314,
+  "external_import_namespaces": [
+    "Lean",
+    "Mathlib",
+    "Std"
+  ],
+  "lean_files_changed_by_official_compatibility_patches": 26,
+  "longest_included_import_chain_modules": 142,
+  "reachable_modules": 7314,
+  "source_bytes": 46422104,
+  "source_counts": {
+    "ZIB-IOL/lemmata": 37,
+    "harfe/fixed-point-theorems-lean4": 5,
+    "openai/math": 7272
+  },
+  "source_tree_sha256": "b161c9691d6c002e53e022a6be507f6a0dc6db895ac74ed97882c6a0e3006226"
+}

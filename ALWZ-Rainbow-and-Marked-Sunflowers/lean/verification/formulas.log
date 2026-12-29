@@ -1,0 +1,14 @@
+PASS ALWZ.via_upstream  required direct references [ALWZ.both_of_exact]  transitive axioms [propext,
+ Classical.choice,
+ Quot.sound]
+PASS ALWZ.both_of_exact  required direct references [ALWZ.bound_of_exact,
+ ALWZ.thresholds]  transitive axioms [propext, Classical.choice, Quot.sound]
+PASS ALWZ.thresholds  required direct references [ALWZ.count51,
+ ALWZ.count52]  transitive axioms [propext, Classical.choice, Quot.sound]
+PASS ALWZ.iff51  required direct references [ALWZ.both_of_exact]  transitive axioms [propext,
+ Classical.choice,
+ Quot.sound]
+PASS ALWZ.iff52  required direct references [ALWZ.both_of_exact]  transitive axioms [propext,
+ Classical.choice,
+ Quot.sound]
+PASS both event and probability formulas by definitional equality

@@ -1,0 +1,15 @@
+Lean 4.34.1   lake env leanchecker --verbose ALWZ
+replaying ALWZ
+replaying ALWZ.Results
+replaying ALWZ.Restrict
+replaying ALWZ.Patterns
+replaying ALWZ.Literal
+replaying ALWZ.Limits
+replaying ALWZ.Interface
+replaying ALWZ.Fibres
+replaying ALWZ.Equivalence
+replaying ALWZ.Counting
+replaying ALWZ.Compression
+replaying ALWZ.Classical
+replaying ALWZ.Basic
+PASS

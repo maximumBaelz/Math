@@ -1,0 +1,216 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=27mm,right=27mm,top=26mm,bottom=25mm,headheight=18pt,headsep=11pt,footskip=28pt]{geometry}
+\usepackage[no-math]{fontspec}
+\usepackage[UTF8,scheme=plain,fontset=fandol]{ctex}
+\setmainfont{TeX Gyre Termes}
+\setmonofont{Latin Modern Mono}[Scale=0.91]
+\usepackage{amsmath,amsthm}
+\usepackage{unicode-math}
+\setmathfont{texgyretermes-math.otf}
+\renewcommand{\proofname}{\normalfont\bfseries 证明}
+\renewcommand{\refname}{参考文献}
+\theoremstyle{definition}
+\usepackage{booktabs,fancyhdr,titlesec,xcolor}
+\definecolor{ink}{HTML}{162F44}
+\definecolor{sea}{HTML}{00685E}
+\definecolor{muted}{HTML}{475A68}
+\usepackage[unicode,colorlinks=true,linkcolor=sea,urlcolor=sea,citecolor=sea,bookmarksnumbered=true]{hyperref}
+\newcommand{\papername}{Minfeng Wu}
+\newcommand{\institution}{The Hong Kong Polytechnic University, Hong Kong}
+\author{\papername\\\institution}
+\hypersetup{pdfauthor={Minfeng Wu},pdftitle={三瓣向日葵定理的两个随机染色推论},
+pdfsubject={Alweiss、Lovett、Wu 和 Zhang 的猜想 5.1 与 5.2}}
+\newcommand{\F}{\mathcal{F}}
+\newcommand{\R}{\mathrm{R}}
+\newcommand{\M}{\mathrm{M}}
+\newcommand{\A}{\mathcal{A}}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\headword}[1]{\par\medskip\noindent\textbf{\color{ink}#1}\enspace}
+\newcommand{\AL}{\href{https://arxiv.org/pdf/1908.08483\#page=15}{ALWZ}}
+\newcommand{\sfproof}{https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Combinatorics/Sunflower/FixedBase.lean}
+\newcommand{\recurl}{https://github.com/isitsolved/lean-receipts/blob/c3c86377ff82b2ec0511cbc7e5803d05c7c28360/receipts/06c1289c06c9-openai-math-erdosradosunflower/receipt.json}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{corollary}[theorem]{推论}
+\titleformat{\section}{\color{ink}\large\bfseries}{\thesection}{.65em}{}
+\titlespacing*{\section}{0pt}{13pt plus 2pt minus 2pt}{5pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{.3pt}
+\fancyhead[L]{\color{muted}\small 三瓣向日葵定理的两个随机染色推论}
+\fancyhead[R]{\color{sea}\small\thepage}
+\fancyfoot[C]{}
+\fancypagestyle{firstpage}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\color{muted}\small\thepage}}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{3pt plus 1pt minus 1pt}
+\linespread{1.20}
+\setlength{\emergencystretch}{1.8em}
+\raggedbottom
+\clubpenalty=10000 \widowpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+
+\begin{center}
+{\fontsize{22}{29}\selectfont\bfseries\color{ink}
+三瓣向日葵定理的两个随机染色推论\par}
+\vspace{5pt}
+{\fontsize{12.5}{15}\selectfont\bfseries\color{ink}\papername\hspace{9pt}\normalfont\fontsize{11}{14}\selectfont\color{muted}\institution\par}
+\vspace{1pt}
+{\small\color{muted}2026 年 12 月 27 日}
+\end{center}
+\begin{quotation}\small
+\noindent\textbf{摘要}\quad
+假设宽度至多为 $w$ 且不含三瓣向日葵的集合族大小至多为 $b^w$。对大小为 $N$ 的集合族，我们证明 Alweiss、Lovett、Wu 和 Zhang 所提猜想 5.1 和 5.2 中的失败概率分别至多为 $(6b)^w/N$ 和 $(2b)^w/N$。证明先比较指定颜色与单一颜色两种要求，再对改色映射的原像计数。第二个实验中，目标集合均匀随机抽取，且它的花瓣必须非空。结合 OpenAI 对经典向日葵问题给出的指数上界，两项猜想均成立。我们用 Lean 4 形式化了上述定量归约以及两个反向蕴含。
+\end{quotation}
+
+\section{两种随机实验}
+设 $X$ 为有限集，$\F\subseteq 2^X$ 含有 $N\ge1$ 个互不相同的集合。如果对所有 $A\in\F$ 都有 $\abs A\le w$，则称 $\F$ 的宽度至多为 $w$。本文的\textbf{向日葵}由三个不同的集合组成，它们的两两交相同，记这个公共交为核 $Y$。从每个集合中去掉 $Y$ 后得到花瓣。花瓣可以为空。
+
+两种实验都对 $X$ 中各点独立均匀染色。看到染色结果后，才需要选出满足条件的集合。原猜想问，是否存在绝对常数 $C$，使得只要 $N\ge C^w$，成功概率就随 $w\to\infty$ 趋于 $1$。
+
+\headword{彩虹向日葵（猜想 5.1，见 \cite{alwz}）}
+使用红、绿、蓝三色。要求存在互不相同的 $A,B,C\in\F$，令 $Y=A\cap B\cap C$，则 $A\setminus Y$ 全红，$B\setminus Y$ 全绿，$C\setminus Y$ 全蓝。记失败概率为 $p_{\R}$。
+
+\headword{随机指定集合（猜想 5.2，见 \cite{alwz}）}
+使用红、蓝两色。独立于染色，从 $\F$ 均匀抽取目标集合 $T$。要求存在不同的 $A,B\in\F$ 满足
+\[
+ A\cap T=B\cap T\subsetneq T,\qquad
+ A\setminus T\ \text{全红},\qquad B\setminus T\ \text{全蓝}.
+\]
+对 $T$ 内各点的颜色没有限制。记对染色与目标集合同时取平均的失败概率为 $p_{\M}$。
+
+\begin{theorem}\label{thm:main}
+设整数 $b\ge1$ 满足，对任意 $w$，宽度至多为 $w$ 且不含向日葵的集合族大小至多为 $b^w$。那么任意宽度至多为 $w$ 的非空集合族均满足
+\begin{equation}\label{eq:main}
+ \boxed{\quad Np_{\R}\le (6b)^w,\qquad Np_{\M}\le (2b)^w.\quad}
+\end{equation}
+\end{theorem}
+\begin{corollary}\label{cor:main}
+两项猜想均成立。取文献 \cite{oai} 中三瓣情形给出的底数 $b$。第一个实验在 $N\ge(12b)^w$ 时、第二个实验在 $N\ge(4b)^w$ 时，失败概率都至多为 $2^{-w}$。
+\end{corollary}
+
+这些界对所有底集和集合族一致成立。给定误差后，所需宽度门槛只依赖于该误差。本文不主张上述底数最优。
+
+\newpage
+\section{把指定颜色归约到单色}
+两种实验的成功条件都会迫使三个集合构成向日葵。第一个实验中，若三重交之外的一个点同时属于两个集合，这个点就必须有两种不同的颜色。第二个实验中，$A\setminus T$ 与 $B\setminus T$ 的颜色不同，故二者不交。于是
+\[
+ A\cap B=A\cap T=B\cap T.
+\]
+真包含条件还保证 $T$ 既不等于 $A$，也不等于 $B$。
+
+因此，在合并颜色要求之前，我们就把候选对象限定为有序的向日葵。第二个实验还要保留公共交严格包含于 $T$ 的条件。这个次序很重要。如果先把 $T$ 之外的颜色要求都改成红色，再去寻找 $A,B$，就可能允许它们在 $T$ 外相交。
+
+\begin{lemma}[颜色比较]\label{lem:color}
+在 $X$ 的某个子集上为每个点指定一种颜色，称为一个模式。给定任意一组模式，对 $X$ 独立均匀地进行 $q$ 色染色。如果把所有模式的指定颜色都改为红色，则没有任何模式得到满足的概率不会减小。
+\end{lemma}
+
+\begin{proof}
+每次只改动一点 $x$ 上的要求，固定其余各点的颜色。若某个不涉及 $x$ 的模式已经满足，则无论怎样给 $x$ 染色，改动前后都成功。
+
+否则，只需考察那些涉及 $x$ 且在其他各点的要求均已满足的模式。若没有这样的模式，改动前后都失败。若至少有一个，改动之前至少有一种颜色能使某个模式成立，改动后恰好只有红色能做到这一点。因此，成功的颜色选择数不会增加。对其他各点的颜色取平均，再依次处理所有点即可。
+\end{proof}
+
+该比较是 Ferber 和 Krivelevich 的定理 1.2 \cite{fk} 在每条边只含一个顶点时的特例。取 $k=\ell=1$，使用 $q$ 种颜色。无色模型和彩色模型中每条边的保留概率分别取 $1/q$ 和 $1$，前者的随机边集对应于红色点集。
+
+对每个候选向日葵，将要检查的花瓣上的颜色要求作为一个模式。第二个实验先固定 $T$，应用引理后再对 $T$ 取平均。记改动后的失败概率分别为 $p_{\R}^0,p_{\M}^0$。给各点随机染色时仍然分别使用三色和两色。由引理~\ref{lem:color}，
+\begin{equation}\label{eq:compare}
+ p_{\R}\le p_{\R}^0,\qquad p_{\M}\le p_{\M}^0 .
+\end{equation}
+
+\section{对改色映射的原像计数}
+下面使用文献 \cite{alwz} 中引理 5.4 的编码思路。令 $n=\abs X$，考虑由若干对 $(T,c)$ 组成的集合 $\mathcal B$，其中 $T\in\F$，$c$ 为一种 $q$ 色染色。把 $T$ 内所有点染红，保留 $T$ 外各点的原色，得到 $d=\pi(T,c)$。对每个输出 $d$，令
+\[
+ \A_d=\{T\in\F:\ \text{存在 }c\text{ 使得 } (T,c)\in\mathcal B,\ \pi(T,c)=d\}.
+\]
+固定 $d$ 和 $T\in\A_d$ 后，只需恢复 $T$ 内各点的原色，至多有 $q^{\abs T}\le q^w$ 种选择。对全部 $q^n$ 种输出求和即有
+\begin{equation}\label{eq:count}
+ \abs{\mathcal B}\le q^w\sum_d\abs{\A_d}\le q^{n+w}\max_d\abs{\A_d}.
+\end{equation}
+
+\newpage
+\section{两个有限上界的证明}
+\subsection*{三片花瓣分别指定颜色}
+取 $q=3$。令 $\mathcal B$ 为所有满足以下条件的 $(T,c)$ 构成的集合。要求 $T\in\F$，且在染色 $c$ 下找不到三片花瓣都为红色的向日葵。这里失败与否仅取决于 $c$，所以
+\[
+ \abs{\mathcal B}=N\,3^n p_{\R}^0.
+\]
+固定一个满足 $\A_d\ne\varnothing$ 的输出 $d$，只选取它的一个原像 $(U,c_0)\in\mathcal B$。每个 $T\in\A_d$ 在 $d$ 下都全红，而 $d$ 与 $c_0$ 在 $U$ 外相同。于是对所有 $T\in\A_d$，$T\setminus U$ 在\textbf{同一个}染色 $c_0$ 下都全红。
+
+沿用文献 \cite{alwz} 中定理 5.7 的做法，按 $T$ 在 $U$ 上的迹 $T\cap U$ 将 $\A_d$ 分类。如果同一类中存在向日葵，则它的每片花瓣都与 $U$ 不交。事实上，$U$ 中任一点只要属于三个集合之一，就同时属于三者，因而落在核中。这样一来，三片花瓣在 $c_0$ 下就都全红，与 $(U,c_0)\in\mathcal B$ 矛盾。
+
+因此每一类至多有 $b^w$ 个成员，而类数至多为 $2^{\abs U}\le 2^w$。代入式 \eqref{eq:count} 得
+\[
+ N\,3^n p_{\R}^0\le 3^{n+w}2^w b^w .
+\]
+两边除以 $3^n$，再用式 \eqref{eq:compare}，即得定理~\ref{thm:main} 的第一项估计。
+
+\subsection*{均匀随机指定一个集合}
+取 $q=2$。当且仅当不存在核为 $Y\subsetneq T$ 的向日葵 $(T,A,B)$ 使得 $A\setminus T$ 和 $B\setminus T$ 在 $c$ 下都全红时，将 $(T,c)$ 放入 $\mathcal B$。由于判定条件只涉及 $T$ 外的颜色，把 $T$ 染红后，原先失败的目标仍然失败。因此
+\begin{equation}\label{eq:at}
+ T\in\A_d\quad\Longrightarrow\quad T\text{ 在 }d\text{ 下全红，且 }(T,d)\in\mathcal B.
+\end{equation}
+
+我们证明 $\A_d$ 本身不含向日葵。反设它的三个成员构成核为 $Y$ 的向日葵。因为三个成员互不相同，至多有一个等于 $Y$。从中选出一个严格包含 $Y$ 的成员作目标 $T$，另两个记为 $A,B$。由式 \eqref{eq:at}，$A,B$ 在 $d$ 下都全红。因此它们恰好能使目标 $T$ 在单色实验中成功，与 $(T,d)\in\mathcal B$ 矛盾。即使某片花瓣为空，这个选择也始终可行。
+
+这一次无需按迹分类，直接得到 $\abs{\A_d}\le b^w$。全部 $N2^n$ 对 $(T,c)$ 等可能，所以
+\[
+ N\,2^n p_{\M}^0=\abs{\mathcal B}\le 2^{n+w} b^w .
+\]
+两边除以 $2^n$，再用式 \eqref{eq:compare}，得到第二项估计。定理~\ref{thm:main} 得证。\hfill\qedsymbol
+
+\headword{为什么要随机指定目标}
+如果 $\varnothing\in\F$，则无论 $\F$ 多大，指定 $T=\varnothing$ 时都不可能满足真包含条件。对目标取平均的估计容许这种例外。
+
+\newpage
+\linespread{1.15}\selectfont
+\section{经典定理与反向蕴含}
+文献 \cite{oai} 的 Lean 定理 \href{\sfproof}{\code{erdosRadoSunflower}} 在三瓣情形给出整数 $b\ge1$，使得任意含有超过 $b^k$ 个不同 $k$ 元集的集合族都含有向日葵。要把等大集合推广到宽度至多为 $w$ 的情形，只需另取一份与原底集不交的自然数集，令
+\[
+ A\longmapsto A^+=A\ \sqcup\ \{j\in\mathbb N:0\le j<w-\abs A\}.
+\]
+每个像集都恰有 $w$ 个元素。将像集与原底集取交可以恢复 $A$，所以这个映射是单射。由于投影保持交运算，像集中的向日葵投影后仍是向日葵。补入的点可以共用，底数 $b$ 保持不变。结合定理~\ref{thm:main}，推论~\ref{cor:main} 随之成立。
+
+反过来，正如文献 \cite{alwz} 第 5 节所指出的，任一猜想都蕴含经典三瓣向日葵界。选择底数 $C>1$ 和整数 $m$，使得当 $w\ge m$ 且 $N\ge C^w$ 时，失败概率严格小于 $1$。不含向日葵的集合族必然失败，故对这样的宽度，它的大小严格小于 $C^w$。
+
+对于任意 $w\ge1$，把宽度至多为 $w$ 的集合族看作宽度至多为 $(m+1)w$ 的集合族。上述结论给出对所有正整数宽度都适用的底数 $C^{m+1}$。宽度为零时，唯一可能的成员是空集。若原底集无限而集合族有限，只需先把底集缩小为所有成员的并集。
+
+\section{Lean 形式化}
+配套的 Lean 4.34.1 工程对所有染色及所有目标与染色的有序对分别计数。给定精度 $\varepsilon>0$ 后，先选取 $w_0$，再对 $w\ge w_0$、底集与集合族作全称量化。
+
+\begin{center}\small
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}ll@{}}
+\toprule
+数学内容 & \code{ALWZ} 命名空间中的声明\\
+\midrule
+原始成功事件 & \code{Original51}, \code{Original52}\\
+有限计数界 \eqref{eq:main} & \code{count51}, \code{count52}\\
+经典三瓣定理推出两项猜想 & \code{both\_of\_exact}\\
+各猜想与经典三瓣定理等价 & \code{iff51}, \code{iff52}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+归约与等价证明只使用 Lean 的标准公理。\code{types\_agree} 核对的是从\href{\sfproof}{上游源码}和\href{\recurl}{独立构建记录}转录的两个命题在 Lean 中是否定义相等。这一步只检查类型。另一个构建目标 \code{Main.lean} 直接导入上游证明。本次未完成这一联合构建。
+
+{\small\noindent\textbf{\color{ink}AI 使用说明}\quad 作者使用 OpenAI Codex 推导论证、编写和测试 Lean 证明，并撰写和修订本文。\par}
+
+
+\linespread{1.02}\selectfont\begin{thebibliography}{9}\small
+\setlength{\itemsep}{3pt}
+\bibitem{alwz} R. Alweiss, S. Lovett, K. Wu and J. Zhang.
+\href{https://doi.org/10.4007/annals.2021.194.3.5}{Improved bounds for the sunflower lemma}.
+\emph{Ann. of Math.} (2) \textbf{194} (2021), 795--815.
+\href{https://arxiv.org/pdf/1908.08483\#page=15}{Section 5}.
+\bibitem{fk} A. Ferber and M. Krivelevich.
+\href{https://doi.org/10.1007/978-3-319-24298-9_7}{Rainbow Hamilton cycles in random graphs and hypergraphs}.
+In \emph{Recent Trends in Combinatorics}, IMA Vol. Math. Appl. \textbf{159}, Springer, 2016, 167--189.
+\href{https://arxiv.org/pdf/1506.02929\#page=2}{Thm.~1.2}.
+\bibitem{oai} OpenAI.
+\href{https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf}{An exponential bound for sunflowers}.
+Preprint, 24 November 2026.
+\href{\sfproof}{Lean source, \code{FixedBase.lean}}.
+\end{thebibliography}
+\end{document}

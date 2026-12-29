@@ -1,0 +1,23 @@
+✔ [1029/1042] Built ALWZ.Basic (5.1s)
+✔ [1030/1042] Built ALWZ.Compression (5.1s)
+✔ [1031/1042] Built ALWZ.Limits (5.6s)
+✔ [1032/1042] Built ALWZ.Classical (5.3s)
+✔ [1033/1042] Built ALWZ.Fibres (5.5s)
+✔ [1034/1042] Built ALWZ.Literal (5.4s)
+✔ [1035/1042] Built ALWZ.Patterns (5.2s)
+✔ [1036/1042] Built ALWZ.Restrict (4.7s)
+✔ [1037/1042] Built ALWZ.Counting (4.8s)
+✔ [1038/1042] Built ALWZ.Results (5.4s)
+✔ [1039/1042] Built ALWZ.Equivalence (9.3s)
+✔ [1040/1042] Built ALWZ.Interface (8.2s)
+ℹ [1041/1042] Built ALWZ (4.9s)
+info: ALWZ.lean:5:0: 'ALWZ.count51' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ALWZ.lean:6:0: 'ALWZ.count52' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ALWZ.lean:7:0: 'ALWZ.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ALWZ.lean:8:0: 'ALWZ.both_of_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ALWZ.lean:9:0: 'ALWZ.iff51' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ALWZ.lean:10:0: 'ALWZ.iff52' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ALWZ.lean:11:0: 'ALWZ.experiments_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ALWZ.lean:12:0: 'ALWZ.types_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ALWZ.lean:13:0: 'ALWZ.via_upstream' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1042 jobs).

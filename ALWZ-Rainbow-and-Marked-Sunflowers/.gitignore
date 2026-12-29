@@ -1,0 +1,9 @@
+/lean/.lake/
+/lean/upstream/
+__pycache__/
+*.aux
+*.out
+*.synctex.gz
+*.xdv
+/*.log
+/*.pdf

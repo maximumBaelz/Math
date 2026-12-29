@@ -1,0 +1,200 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=27mm,right=27mm,top=26mm,bottom=25mm,headheight=16pt,headsep=11pt,footskip=28pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm,mathtools}
+\usepackage{newtxtext,newtxmath}
+\usepackage[scaled=.94]{inconsolata}
+\usepackage{microtype}
+\usepackage{booktabs,fancyhdr,titlesec,xcolor}
+\definecolor{ink}{HTML}{162F44}
+\definecolor{sea}{HTML}{00685E}
+\definecolor{muted}{HTML}{475A68}
+\usepackage[unicode,colorlinks=true,linkcolor=sea,urlcolor=sea,citecolor=sea,bookmarksnumbered=true]{hyperref}
+\newcommand{\papername}{Minfeng Wu}
+\newcommand{\institution}{The Hong Kong Polytechnic University, Hong Kong}
+\author{\papername\\\institution}
+\hypersetup{pdfauthor={Minfeng Wu},pdftitle={Two random coloring consequences of the three-petal sunflower theorem},
+pdfsubject={Conjectures 5.1 and 5.2 of Alweiss, Lovett, Wu and Zhang}}
+\newcommand{\F}{\mathcal{F}}
+\newcommand{\R}{\mathrm{R}}
+\newcommand{\M}{\mathrm{M}}
+\newcommand{\A}{\mathcal{A}}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\headword}[1]{\par\medskip\noindent\textbf{\color{ink}#1.}\enspace}
+\newcommand{\AL}{\href{https://arxiv.org/pdf/1908.08483\#page=15}{ALWZ}}
+\newcommand{\sfproof}{https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Combinatorics/Sunflower/FixedBase.lean}
+\newcommand{\recurl}{https://github.com/isitsolved/lean-receipts/blob/c3c86377ff82b2ec0511cbc7e5803d05c7c28360/receipts/06c1289c06c9-openai-math-erdosradosunflower/receipt.json}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\titleformat{\section}{\color{ink}\large\bfseries}{\thesection}{.65em}{}
+\titlespacing*{\section}{0pt}{13pt plus 2pt minus 2pt}{5pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{.3pt}
+\fancyhead[L]{\color{muted}\small Two random coloring consequences of the sunflower theorem}
+\fancyhead[R]{\color{sea}\small\thepage}
+\fancyfoot[C]{}
+\fancypagestyle{firstpage}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\color{muted}\small\thepage}}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{3pt plus 1pt minus 1pt}
+\linespread{1.04}
+\setlength{\emergencystretch}{1.8em}
+\raggedbottom
+\clubpenalty=10000 \widowpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+
+\begin{center}
+{\fontsize{23}{26}\selectfont\bfseries\color{ink}
+Two random coloring consequences of the\\[2pt]
+three-petal sunflower theorem\par}
+\vspace{5pt}
+{\fontsize{12.5}{15}\selectfont\bfseries\color{ink}\papername\hspace{9pt}\normalfont\fontsize{11}{14}\selectfont\color{muted}\institution\par}
+\vspace{1pt}
+{\small\color{muted}27 December 2026}
+\end{center}
+\begin{quotation}\small
+\noindent\textbf{Abstract.}
+Let $b^w$ bound the size of any family of sets of size at most $w$ with no three-petal sunflower. For a family of size $N$, we bound the failure probabilities in Conjectures 5.1 and 5.2 of Alweiss, Lovett, Wu and Zhang by $(6b)^w/N$ and $(2b)^w/N$, respectively. The proof compares prescribed colors with a single color, then counts preimages of a recoloring map. In the second experiment the target is sampled uniformly, and its petal must be nonempty. Together with OpenAI's exponential bound for the classical sunflower problem, these estimates imply both conjectures. We formalize the quantitative reductions and both converse implications in Lean 4.
+\end{quotation}
+
+\section{The two experiments}
+Let $X$ be finite and $\F\subseteq 2^X$ be a family of $N\ge1$ distinct sets. Its width is at most $w$ if $\abs{A}\le w$ for every $A\in\F$. A \emph{sunflower} here consists of three distinct members with all three pairwise intersections equal to a common core $Y$. The sets obtained by removing $Y$ are the petals. A petal may be empty.
+
+In both experiments the points receive independent uniform colors. The witnesses may depend on the coloring. Alweiss, Lovett, Wu and Zhang ask whether $N\ge C^w$ for an absolute $C$ suffices for success with probability tending to one as $w\to\infty$.
+
+\headword{Rainbow experiment \normalfont\cite[Conjecture 5.1]{alwz}}
+Use red, green and blue. Seek distinct $A,B,C\in\F$ for which, with $Y=A\cap B\cap C$, the sets $A\setminus Y$, $B\setminus Y$ and $C\setminus Y$ are red, green and blue, respectively. Write $p_{\R}$ for the failure probability.
+
+\headword{Marked-set experiment \normalfont\cite[Conjecture 5.2]{alwz}}
+Use red and blue. Choose $T$ uniformly from $\F$, independently of all colors. Seek distinct $A,B\in\F$ satisfying
+\[
+ A\cap T=B\cap T\subsetneq T,\qquad
+ A\setminus T\ \text{red},\qquad B\setminus T\ \text{blue}.
+\]
+Write $p_{\M}$ for the failure probability over \emph{both} random choices. There is no color requirement on $T$.
+
+\begin{theorem}\label{thm:main}
+Suppose that for every $w$ a sunflower-free family of width at most $w$ has at most $b^w$ members, where $b\ge1$ is an integer. Then every nonempty family of width at most $w$ satisfies
+\begin{equation}\label{eq:main}
+ \boxed{\quad Np_{\R}\le (6b)^w,\qquad Np_{\M}\le (2b)^w.\quad}
+\end{equation}
+\end{theorem}
+
+\begin{corollary}\label{cor:main}
+Both conjectures hold. The failure probability is at most $2^{-w}$ when $N\ge(12b)^w$ in the rainbow experiment or $N\ge(4b)^w$ in the marked-set experiment, with $b$ as supplied by the three-petal theorem of \cite{oai}.
+\end{corollary}
+
+The estimates are uniform in $X$ and $\F$. In particular, the width needed for a prescribed error depends only on that error. We make no claim that the bases are optimal.
+
+\newpage
+\section{Reduction to one color}
+Both success events force a sunflower. In the first experiment, a point in two sets outside the triple intersection would need two different colors. In the second, $A\setminus T$ and $B\setminus T$ must be disjoint. Hence $A\cap B=A\cap T=B\cap T$, and proper containment makes $T$ distinct from the two witnesses.
+
+We first restrict the witnesses to ordered sunflowers and retain the proper-trace condition in the marked case. This restriction matters when the colors are merged. Requiring only that two sets be red off $T$ would allow them to intersect outside $T$.
+
+\begin{lemma}[Color comparison]\label{lem:color}
+A pattern assigns a required color to each point of a subset of $X$. Given any collection of patterns and a uniform random $q$-coloring, replacing every required color by red can only increase the probability that no pattern is satisfied.
+\end{lemma}
+\begin{proof}
+Change the requirements at one point $x$ and fix the colors on $X\setminus\{x\}$. If a pattern avoiding $x$ already succeeds, every extension succeeds in both systems. Otherwise consider the patterns containing $x$ whose other requirements have all been met. If there are none, no extension succeeds. If there is at least one, the successful choices at $x$ form a nonempty set of colors before the change and the singleton $\{\text{red}\}$ afterwards. Average over the fixed colors and iterate over $X$.
+\end{proof}
+
+This is the singleton-edge case of Ferber and Krivelevich \cite[Theorem 1.2]{fk}. Take $k=\ell=1$ and use $q$ colors. The edge inclusion probabilities in the uncolored and colored models are $1/q$ and $1$, respectively. The uncolored random hypergraph then represents the red points.
+
+Apply Lemma~\ref{lem:color} to the prescribed petals, separately for each fixed $T$ in the second experiment. Let $p_{\R}^0$ and $p_{\M}^0$ be the failure probabilities after this change. The palettes still have three and two colors, respectively. We have
+\begin{equation}\label{eq:compare}
+ p_{\R}\le p_{\R}^0,\qquad p_{\M}\le p_{\M}^0 .
+\end{equation}
+
+\section{Counting preimages}
+We use a finite counting form of the encoding argument of \cite[Lemma 5.4]{alwz}. Put $n=\abs{X}$. Consider a set $\mathcal B$ of pairs $(T,c)$ with $T\in\F$ and $c$ a $q$-coloring. Let $d=\pi(T,c)$ agree with $c$ off $T$ and be red everywhere on $T$. For each output $d$ define
+\[
+ \A_d=\{T\in\F:\ \pi(T,c)=d\text{ for some }c\text{ with }(T,c)\in\mathcal B\}.
+\]
+For fixed $d$ and $T\in\A_d$, only the original colors on $T$ are lost. These have at most $q^{\abs T}\le q^w$ possibilities. Summing over the $q^n$ outputs gives
+\begin{equation}\label{eq:count}
+  \abs{\mathcal B}\le q^w\sum_d\abs{\A_d}\le q^{n+w}\max_d\abs{\A_d}.
+\end{equation}
+In the rainbow experiment we bound $\abs{\A_d}$ by splitting it into trace classes. In the marked-set experiment, a change of target gives the bound directly.
+
+\newpage
+\section{Proof of the finite estimates}
+\subsection*{Three colored petals}
+Take $q=3$. Let $\mathcal B$ consist of all pairs $(T,c)$ for which $c$ admits no sunflower with three red petals. Here the failure depends only on $c$, so that
+\[
+ \abs{\mathcal B}=N\,3^n p_{\R}^0.
+\]
+Fix $d$ with $\A_d\ne\varnothing$ and choose just one preimage $(U,c_0)\in\mathcal B$. Every $T\in\A_d$ is red in $d$, and $d$ agrees with $c_0$ outside $U$. Thus $T\setminus U$ is red in the \emph{same} coloring $c_0$ for all $T\in\A_d$.
+
+Partition $\A_d$ by the trace $T\cap U$, as in the proof of \cite[Theorem 5.7]{alwz}. In one trace class a sunflower would have every petal disjoint from $U$. Indeed, a point of $U$ in any of its three members belongs to all three and lies in the core. The petals would therefore all be red in $c_0$, a contradiction. Each class has at most $b^w$ members. There are at most $2^{\abs U}\le 2^w$ classes. It follows from \eqref{eq:count} that
+\[
+ N\,3^n p_{\R}^0\le 3^{n+w}2^w b^w.
+\]
+Division by $3^n$ and \eqref{eq:compare} give the first estimate of Theorem~\ref{thm:main}.
+
+\subsection*{A uniformly chosen target}
+Take $q=2$. A pair $(T,c)$ belongs to $\mathcal B$ if no sunflower $(T,A,B)$ with core $Y\subsetneq T$ has both $A\setminus T$ and $B\setminus T$ red in $c$. Since the color of a point in $T$ plays no role, painting $T$ red preserves failure for this target. In particular,
+\begin{equation}\label{eq:at}
+ T\in\A_d\quad\Longrightarrow\quad
+ T\text{ is red in }d\ \text{ and }\ (T,d)\in\mathcal B.
+\end{equation}
+
+We claim that $\A_d$ itself is sunflower-free. Suppose that three of its members form a sunflower with core $Y$. At most one member can equal $Y$, since the members are distinct. Choose one that strictly contains $Y$ and call it $T$. Write $A,B$ for the other two. Both are red in $d$ by \eqref{eq:at}. They certify success for $T$ in the single-color experiment, contradicting \eqref{eq:at}. This choice of target covers the case of an empty petal.
+
+Consequently $\abs{\A_d}\le b^w$, with no partition by traces. The $N2^n$ pairs are equiprobable, hence
+\[
+  N\,2^n p_{\M}^0=\abs{\mathcal B}\le 2^{n+w}b^w .
+\]
+Division by $2^n$ and \eqref{eq:compare} prove the second estimate. This completes the proof of Theorem~\ref{thm:main}.\hfill$\square$
+
+\headword{Why the target is random}
+If $\varnothing\in\F$, then the choice $T=\varnothing$ always fails the strict containment test, however large $\F$ is. The estimate concerns the average over $T$ and allows such exceptions.
+
+\newpage
+\section{The classical input and the converses}
+The Lean theorem \href{\sfproof}{\code{erdosRadoSunflower}} of \cite{oai} at three petals supplies an integer $b\ge1$ such that every family of more than $b^k$ distinct $k$-sets contains a sunflower. To pass to width $w$, use a disjoint copy of the natural numbers and map
+\[
+ A\longmapsto A^+=A\ \sqcup\ \{j\in\mathbb N:0\le j<w-\abs A\}.
+\]
+Each image has size $w$. Intersecting with the original ground set recovers $A$ and commutes with pairwise intersections. Thus the map is injective, and a sunflower among the images projects to one among the original members. The base $b$ is unchanged. Theorem~\ref{thm:main} now proves Corollary~\ref{cor:main}.
+
+Conversely, as observed in \cite[\S5]{alwz}, either high-probability assertion implies the classical three-petal bound. Indeed, choose a base $C>1$ and $m$ such that the failure probability is strictly less than $1$ for all widths $w\ge m$ and $N\ge C^w$. A sunflower-free family always fails, so it has fewer than $C^w$ members for these widths. For any $w\ge1$, apply this conclusion at width $(m+1)w$ to obtain the base $C^{m+1}$. Width zero permits only the empty set. For a finite family on an arbitrary ground set, one may first restrict to its finite union.
+
+\section{Formal verification}
+The accompanying Lean 4.34.1 project represents probabilities by counts over all colorings and, in the second experiment, all targets. Its high-probability statements quantify the width threshold before the ground set and the family. The main declarations in the \code{ALWZ} namespace are listed below.
+\begin{center}\small
+\renewcommand{\arraystretch}{1.13}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}ll@{}}
+\toprule
+Statement & Lean declarations \\
+\midrule
+Original success events & \code{Original51}, \code{Original52}\\
+Finite inequalities \eqref{eq:main} & \code{count51}, \code{count52}\\
+Classical bound implies both conjectures & \code{both\_of\_exact}\\
+Equivalences with the three-petal theorem & \code{iff51}, \code{iff52}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The reduction and equivalences use only Lean's standard axioms. The theorem \code{types\_agree} checks definitional equality of two transcribed types, from the \href{\sfproof}{source} and an independent \href{\recurl}{build record}. This comparison checks the interface only. The separate target \code{Main.lean} imports the upstream proof. The combined build remains unverified.
+
+{\small\noindent\textbf{\color{ink}Use of AI.} The author used OpenAI Codex to develop the arguments, write and test the Lean proofs, and draft and revise the paper.\par}
+
+\begin{thebibliography}{9}\small
+\setlength{\itemsep}{3pt}
+\bibitem{alwz} R. Alweiss, S. Lovett, K. Wu and J. Zhang.
+\href{https://doi.org/10.4007/annals.2021.194.3.5}{Improved bounds for the sunflower lemma}.
+\emph{Ann. of Math.} (2) \textbf{194} (2021), 795--815.
+\href{https://arxiv.org/pdf/1908.08483\#page=15}{Section 5}.
+\bibitem{fk} A. Ferber and M. Krivelevich.
+\href{https://doi.org/10.1007/978-3-319-24298-9_7}{Rainbow Hamilton cycles in random graphs and hypergraphs}.
+In \emph{Recent Trends in Combinatorics}, IMA Vol. Math. Appl. \textbf{159}, Springer, 2016, 167--189.
+\href{https://arxiv.org/pdf/1506.02929\#page=2}{Theorem~1.2}.
+\bibitem{oai} OpenAI.
+\href{https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf}{An exponential bound for sunflowers}.
+Preprint, 24 November 2026.
+\href{\sfproof}{Lean source, \code{FixedBase.lean}}.
+\end{thebibliography}
+\end{document}
