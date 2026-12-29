@@ -13,7 +13,15 @@
 
 ## What was checked
 
-[Audit.lean](lean/Audit.lean) imports all proof modules, rejects locally declared axioms and checks theorem dependencies using `Lean.collectAxioms`. The allowed logical axioms are `propext`, `Classical.choice` and `Quot.sound`. The source scan found no proof placeholders. The main theorems take [explicit mathematical hypotheses](lean/PROOF_MAP.md), including projected Maass statements and classical results. The audit does not prove those hypotheses.
+[Audit.lean](lean/Audit.lean) imports all proof modules, rejects locally declared axioms and checks theorem dependencies using `Lean.collectAxioms`. The allowed logical axioms are `propext`, `Classical.choice` and `Quot.sound`. The source scan of the 192 modules and the audit file found no proof placeholders. The main theorems take [explicit mathematical hypotheses](lean/PROOF_MAP.md), including projected Maass statements and classical results. The audit does not prove those hypotheses.
+
+## Separate check of the arithmetic input
+
+The [independent comparison log](https://math.mit.edu/~drew/gln/record/check-gln/Results-con-leche-compare/log) identifies `Results.eigenvalue_one_quarter_implies_artin` as justified by the upstream solution. The [published challenge](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37647-L37648) states this result as a conjunction of eight propositions.
+
+- [SelbergLink.lean](lean/statement-check/SelbergLink.lean) proves 12 implications and equivalences using the relevant definitions. All 12 passed the standard three-axiom check.
+- [StatementCheck.lean](lean/statement-check/StatementCheck.lean) compares the complete type and checks the projection from a variable of that type. The challenge deliberately contains proof placeholders in definitions. The [comparison log](lean/statement-check/verification.log) reports `sorryAx` for the full type and its projection. This comparison cannot supply the upstream proof.
+- Both new modules passed kernel replay. [Reproduction instructions](lean/statement-check/README.md) describe the separate check. The upstream solution was not rebuilt locally.
 
 ## Reading the records
 

@@ -50,18 +50,18 @@
 \setlength{\abovedisplayshortskip}{3pt}
 \setlength{\belowdisplayshortskip}{4.5pt}
 \pdfbookmark[1]{The prime-genus construction}{main}
-\scap{SPECTRAL GEOMETRY \hspace{6pt} / \hspace{6pt} RESEARCH NOTE \hspace{6pt} / \hspace{6pt} 29 DECEMBER 2026}
+\scap{SPECTRAL GEOMETRY \hspace{6pt} / \hspace{6pt} RESEARCH NOTE \hspace{6pt} / \hspace{6pt} 30 DECEMBER 2026}
 
 {\fontsize{29}{31}\selectfont\bfseries\color{navy}Selberg surfaces of prime genus\par}
 {\sffamily\fontsize{15}{19}\selectfont\color{slate}and a quantitative bound for filling modular cusps\par}
 \vspace{4pt}
-Hide, Macera and Thomas ask whether closed hyperbolic surfaces with first positive Laplace eigenvalue at least $1/4$ exist in arbitrarily large genus \refe{HMT}, Problem 1.3. We use curvature $-1$ and the nonnegative Laplacian $-y^2(\partial_x^2+\partial_y^2)$ throughout.
+Hide, Macera and Thomas ask whether closed hyperbolic surfaces with $\lambda_1\ge1/4$ exist in arbitrarily large genus \refe{HMT}, Problem 1.3. We prove that such surfaces exist in every prime genus with $\lambda_1>1/4$. The proof uses the Maass theorem in \refe{G}. We use curvature $-1$ and the nonnegative Laplacian $-y^2(\partial_x^2+\partial_y^2)$.
 
-\callout{\textbf{Theorem A.} Assume the two Maass-form statements on page 2 from \refe{G}. For every prime $p$ there is a connected closed orientable hyperbolic surface $S_p$ with
+\callout{\textbf{Theorem A.} For every prime $p$ there exists a connected closed orientable hyperbolic surface $S_p$ with
 \[
                   g(S_p)=p,\qquad \lambda_1(S_p)>\tfrac14 .
 \]
-Under S alone the same construction gives $\lambda_1(S_p)\geq 1/4$, sufficient for Problem 1.3.}
+The bound $\lambda_1(S_p)\ge1/4$ already answers Problem 1.3 because the primes are unbounded.}
 
 \lead{1. Choose the discriminant.}
 Put $D=13p$ for $p\ne13$ and $D=5\cdot37$ for $p=13$. In either case $D$ is a product of two distinct primes. Choose the rational quaternion algebra $B$ ramified exactly at those two finite primes \refe{V}. It is a division algebra split over $\R$. Fix a real splitting and a maximal order $\OO\subset B$. Set
@@ -84,7 +84,7 @@ For $p=13$ the product is $4\cdot36=144$. Thus $g=p$ in all cases.
 \lead{4. Transfer the spectrum.}
 By \refe{BJ}, Theorem 5.1, the positive spectrum of $S_p$ equals the Maass new spectrum of $\g_0(D)$ with trivial character. The argument on page 2 excludes eigenvalues below $1/4$ and, for this squarefree new spectrum, equality. This proves Theorem A. \hfill$\square$
 
-The prime genera are unbounded, which suffices for \refe{HMT}. The statement for \emph{every integer} $g\ge2$ would require more.
+This construction prescribes prime genera. It leaves the question for all integer genera open.
 
 \lead{A subsequence with growing systole.}
 Fix an integer $T\ge3$. By Dirichlet's theorem, choose arbitrarily large primes $p>\max(13,T^2)$ with $p\equiv1\bmod {8\cdot (T^2)!}$. For $3\le t\le T$, each odd prime divisor $\ell$ of $t^2-4$ is a square modulo $p$ by reciprocity, since $p\equiv1\bmod \ell$ and $p\equiv1\bmod 4$. The factor $2$ is a square modulo $p$ as well. Hensel's lemma lifts the nonzero square discriminant to $\Q_p$. The argument at $p$ therefore excludes hyperbolic elements of absolute trace at most $T$. The translation-length formula gives
@@ -94,7 +94,7 @@ Fix an integer $T\ge3$. By Dirichlet's theorem, choose arbitrarily large primes 
 Choosing the primes successively larger as $T\to\infty$ proves the claim.
 
 \clearpage
-\hdr{01 \quad ARITHMETIC INPUT}{What the formal result must say}
+\hdr{01 \quad ARITHMETIC INPUT}{Two consequences of the Maass theorem}
 Write $\g_0(M)$ for the subgroup of $\SL(\Z)$ with $M\mid c$ in the lower left entry. We use weight-zero Maass cusp forms with $f(\gamma z)=\chi(d)f(z)$, where $\chi$ is a Dirichlet character modulo $M$, extended by zero on nonunits. For a prime $\ell$ set
 \[
  T_\ell f(z)=\frac{1}{\sqrt\ell}\left(\chi(\ell) f(\ell z)
@@ -108,12 +108,12 @@ $\mu=1/4+t^2$ for some $t\in\R$.
 \smallskip
 \textbf{U.} If $\mu=1/4$, $\ell\mid M$ and $U_\ell f=c_\ell f$ for a nonzero such cusp form, then $c_\ell=0$ or $c_\ell^m=1$ for some positive integer $m$.}
 
-\lead{Where these assertions occur.}
-We use the second conjunct of the following result in \refe{G}.
+\lead{Source of S and U.}
+We use the following theorem from \refe{G}.
 \begin{center}
 \git{Results/Main.lean}{152-L155}{\texttt{Results.eigenvalue\_one\_quarter\_implies\_artin}}
 \end{center}
-The upstream development points to 
+Its second conjunct follows from
 \git{Results/Clauses/AutomorphicForms/MaassForms/Main.lean}{17-L24}{\texttt{MaassFormsAdelic.result}}. Its \src{25007-L25009}{\texttt{forms}} field evaluated at a positive $M$ and a character $\chi$ yields two propositions. The first, \texttt{DefinitionsAgree}, yields S. The second, \texttt{Eigenvalues}, gives U.
 
 \lead{Extracting S.}
@@ -125,12 +125,12 @@ The \src{24943-L24945}{\texttt{alg}} equivalence identifies the two predicates f
 \lead{Excluding equality in Theorem A.}
 Simultaneous diagonalization on the trivial-character cuspidal eigenspace excludes $\mu<1/4$ by S. To exclude equality, take any new vector $f$ at this eigenvalue and a prime $\ell\mid D$. Write $u=f|W_\ell$ for its partial Fricke transform. Both traces to level $D/\ell$ vanish. Expanding the $\ell+1$ cosets gives $\sqrt\ell\,U_\ell f=-u$ and $\sqrt\ell\,U_\ell u=-f$. If $f+u\ne0$, it has eigenvalue $-1/\sqrt\ell$. Otherwise $f$ has eigenvalue $1/\sqrt\ell$. In both cases $0<|c_\ell|<1$, contradicting U. See also \refe{SH}.
 
-\lead{Minimal input for the original question.}
+\lead{What suffices for Problem 1.3.}
 For existence with the weak inequality, it suffices to apply S to trivial-character Hecke eigenforms at levels $13p$ for infinitely many primes $p\ne13$. No claim about Galois representations or about the other theorems in \refe{G} is required.
 
 \clearpage
 \hdr{02 \quad A SECOND CONSTRUCTION}{Filling cusps gives a strict inequality}
-Among the two Maass inputs we use only S here. For $N\ge7$ let $Y_N=\g(N)\backslash\HH$ be the principal modular surface and let $X_N$ be its conformal compactification with its own curvature $-1$ metric. These are the Platonic surfaces studied by Brooks \refe{B}.
+This proof uses only S from page 2. For $N\ge7$ let $Y_N=\g(N)\backslash\HH$ be the principal modular surface and let $X_N$ be its conformal compactification with its own curvature $-1$ metric. These are the Platonic surfaces studied by Brooks \refe{B}.
 
 \lead{Topology.}
 Reduction modulo $N$ is onto. Counting matrices in $\SL(\Z/N\Z)$ and identifying $\pm I$ gives the projective index $d_N=N^3\prod_{\ell\mid N}(1-\ell^{-2})/2$. The group is torsion free since an elliptic trace $0,\pm1$ cannot be $2\bmod N$. All cusp widths are $N$ by normality, so there are $d_N/N$ cusps. The area $d_N\pi/3$ and Gauss--Bonnet give
@@ -171,7 +171,7 @@ Let $\chi_{-3}$ be the quadratic character of conductor $3$, and set $L=\LD$. Pu
  m_N\ \ge\ \sinc\left(\frac{\sqrt{135L}}{N}\right)^2
  \ >\ 1+\frac{45L}{N^2}.
 \]
-Moreover $m_N=1+45L/N^2+O(N^{-4})$. Under S this yields
+Moreover $m_N=1+45L/N^2+O(N^{-4})$. Using $\gap(Y_N)=1/4$ gives
 $\lambda_1(X_N)>1/4+45L/(4N^2)$, where $45L/4=8.78965214\ldots$}
 
 \lead{The comparison function.}
@@ -201,7 +201,7 @@ Summing over multiples of primitive pairs gives $2\zeta(4)\Eis(z)=\sum'_{c,d\in\
    \min \Eis=\Eis(e^{i\pi/3})=\frac{9\zeta(2)L}{4\zeta(4)}
                  =\frac{135L}{4\pi^2}.
 \]
-Monotonicity and $(\sinh t/t)^2>1+t^2/3$ prove both lower bounds. Since $g_N\asymp N^3$, the explicit gain has order $g_N^{-2/3}$. At $N=101$, one has $515{,}100$ sheets, $5{,}100$ cusps, $g_N=40{,}376$, and under S, $\lambda_1(X_N)>0.25086$.
+Monotonicity and $(\sinh t/t)^2>1+t^2/3$ prove both lower bounds. Since $g_N\asymp N^3$, the explicit gain has order $g_N^{-2/3}$. At $N=101$, one has $515{,}100$ sheets, $5{,}100$ cusps, $g_N=40{,}376$, and $\lambda_1(X_N)>0.25086$.
 
 \clearpage
 \hdr{04 \quad SHARPNESS OF THE METRIC ESTIMATE}{A matching upper bound at the hexagonal point}
@@ -246,16 +246,22 @@ Here $T=\sqrt{135L}\,\varepsilon$ and $kw(T)=O(\varepsilon^4)$. Using $h(T)\le T
 \clearpage
 \hdr{05 \quad VERIFICATION AND REFERENCES}{What the Lean proofs establish}
 
-\callout{\textbf{Conditional results.} Lean checks both local arguments with explicit hypotheses. The files use two projected statements from \refe{G}. The upstream proofs were neither imported nor replayed. Each classical input below is also an explicit parameter.}
+\callout{\textbf{Scope.} The proofs on pages 1--5 cite the Maass theorem in \refe{G} and classical results. Our Lean files prove the deductions with these inputs as explicit parameters. We did not replay the upstream library or check the entire argument in one Lean build.}
+
+\lead{The upstream theorem.}
+\href{https://math.mit.edu/~drew/gln/}{Andrew V. Sutherland's independent check} compares the formal solution with the published statements. The \href{https://math.mit.edu/~drew/gln/record/check-gln/Results-con-leche-compare/log}{\texttt{con-leche} comparison log} confirms the precise theorem cited on page 2. This check covers the upstream proof. The interpretation and geometric application here require separate scrutiny.
+
+\lead{Matching the statements.}
+\texttt{StatementCheck.lean} compares the full eight-part type and checks the projection from a variable of that type. The public challenge contains proof placeholders inside definitions. We use it for comparison only. The twelve deductions in \texttt{SelbergLink.lean} pass a separate audit allowing only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
 
 \lead{Prime genera.}
-\texttt{PrimeResults.lean} proves Theorem A and constructs a sequence with both genus and systole tending to infinity. Its classical inputs are the maximal-order area formula, Gauss--Bonnet expressed using $\dim_{\Q}\operatorname{Hom}(\Gamma,(\Q,+))=2g$, discrete spectral resolution on compact quotients, and the spectral correspondence in \refe{BJ}. The code constructs the orders, proves compactness and derives the bad-prime eigenvalue alternative from trace identities.
+Our Lean proof constructs the orders, proves compactness and derives the bad-prime relation from trace identities. It uses the maximal-order area formula, Gauss--Bonnet in terms of $\dim_{\Q}\operatorname{Hom}(\Gamma,(\Q,+))=2g$, compact spectral theory and the forward spectral transfer of \refe{BJ}.
 
 \lead{Filling cusps.}
-\texttt{PrincipalResults.lean} starts with a modular compactification and a holomorphic disk covering. It proves the metric and variational inequalities using the $H^1$ graph closure of smooth functions. The equality $\gap(Y_N)=1/4$ uses S and the cuspidal and continuous spectral expansion with no nonconstant residual term. Identifying the infimum on $X_N$ with an attained least positive eigenvalue uses compact spectral resolution. Its genus calculation uses Gauss--Bonnet.
+Given a modular compactification and its disk covering, Lean proves the metric and variational inequalities. The spectral application uses S, the expansion on $Y_N$ with only constants in the residual spectrum, and compact spectral resolution on $X_N$. The genus formula uses Gauss--Bonnet.
 
-\lead{A weaker hypothesis.}
-Even without S, the variational inequality gives a gap of at least $1/4$ on the filled surfaces for arbitrarily large genera if infinitely many levels satisfy
+\lead{A sufficient bound for the second construction.}
+The variational argument also gives $\lambda_1(X_N)\ge1/4$ at each level satisfying
 \[
            \gap(Y_N)\ge \frac14\,\sinc\left(\frac{\sqrt{135L}}{N}\right)^{-2}.
 \]
@@ -277,4 +283,3 @@ Even without S, the variational inequality gives a gap of at least $1/4$ on the 
 \endgroup
 
 \end{document}
-

@@ -40,4 +40,4 @@ The spectral conclusion uses `Interface.FirstClause` and [Plancherel](Plancherel
 
 ## Page 6 · Verification boundary
 
-[Audit.lean](Audit.lean) prints the formal hypotheses. [InterfaceCore.lean](InterfaceCore.lean) records the upstream source locations. The project checks the implications from these local predicates. It does not establish their equivalence to a separately installed upstream development. The alternative sufficient hypothesis on page 6 appears in [PrincipalResults](PrincipalResults.lean) as `infinitely_often`.
+[Audit.lean](Audit.lean) prints the formal hypotheses. [InterfaceCore.lean](InterfaceCore.lean) records the upstream source locations. The project checks the implications from these local predicates. The [additional check](statement-check/README.md) compares the eight-part type and identifies the two fields with our local predicates. It uses the public challenge definitions and does not import the upstream solution. The alternative sufficient hypothesis on page 6 appears in [PrincipalResults](PrincipalResults.lean) as `infinitely_often`.

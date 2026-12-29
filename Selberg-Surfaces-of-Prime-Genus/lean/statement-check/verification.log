@@ -1,0 +1,100 @@
+> lean --version
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Challenge.lean SHA-256 7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d
+Verified local source and object hashes against replay records for 192 proof modules and the audit file.
+Using existing local statement object. Rebuild without --cached-statement to reproduce.
+Challenge.olean SHA-256 3e38535ad201e1ef0c92151ac74523c4b5a79d5b12360696ffdaa670a9a7c2c4
+SelbergLink.lean SHA-256 d1564d387909ef5b3b6137b6ec54f3453096d5d76f4678063a4183b11490c424
+> lean -DwarningAsError=true -o SelbergLink.olean SelbergLink.lean
+'SelbergLink.input_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelbergLink.maass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelbergLink.output_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelbergLink.fields_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelbergLink.weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelbergLink.s_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelbergLink.original_problem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelbergLink.filled_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelbergLink.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. All 12 transfer lemmas use only the three standard principles.
+> leanchecker --verbose SelbergLink
+replaying SelbergLink
+Kernel replay confirmed SelbergLink ae1d69209ddd849c1973f1618221932c7e7546570de88ba29b01af11e0f523d7
+StatementCheck.lean SHA-256 075acd49c5c6222240bc55f0eac3c311dd58900c23c965ccb4fddf8994234cf2
+> lean -DwarningAsError=true -o StatementCheck.olean StatementCheck.lean
+'MainClauses.ArithmeticGeometry.MaassFormsAdelic.Result' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'SelbergLink.Statement' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'SelbergLink.check_projection' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+theorem SelbergLink.check_projection : SelbergLink.Statement → SelbergLink.Fields :=
+fun h M pos ψ =>
+  ⟨fun g b => ((h.right.left.forms M pos ψ).left.eigenforms g b).left, (h.right.left.forms M pos ψ).right⟩
+Exact check passed for the full eight-part type. No proof term used in comparison.
+Direct constants in the projection body: [SelbergLink.Statement,
+ Nat,
+ GT.gt,
+ instLTNat,
+ OfNat.ofNat,
+ instOfNatNat,
+ DirichletCharacter,
+ Complex,
+ CommGroupWithZero.toCommMonoidWithZero,
+ Semifield.toCommGroupWithZero,
+ Field.toSemifield,
+ Complex.instField,
+ And.intro,
+ SelbergLink.GoodClause,
+ MainClauses.ArithmeticGeometry.MaassFormsAdelic.Eigenvalues,
+ UpperHalfPlane,
+ And.left,
+ Iff,
+ FiniteCoverTheory.Statement.IsMaassEigenform,
+ Exists,
+ Real,
+ And,
+ Eq,
+ HAdd.hAdd,
+ instHAdd,
+ Complex.instAdd,
+ HDiv.hDiv,
+ instHDiv,
+ DivInvMonoid.toDiv,
+ Complex.instDivInvMonoid,
+ One.toOfNat1,
+ Complex.instOne,
+ instOfNatAtLeastTwo,
+ Complex.instNatCast,
+ Nat.instAtLeastTwoHAddOfNat,
+ Nat.instNeZeroSucc,
+ HPow.hPow,
+ instHPow,
+ NPow.toPow,
+ Monoid.toNPow,
+ Semiring.toMonoid,
+ Complex.instSemiring,
+ Complex.ofReal,
+ GeneralLinearForms.MainStatements₂.Classical2.IsEigenform,
+ GeneralLinearForms.MainStatements₂.Classical2.Kind.maass,
+ GeneralLinearForms.MainStatements₂.Classical2.IsMaass,
+ HMul.hMul,
+ instHMul,
+ Complex.instMul,
+ Complex.I,
+ MainClauses.ArithmeticGeometry.MaassFormsAdelic.lift,
+ MainClauses.ArithmeticGeometry.MaassFormsAdelic.DefinitionsAgree.eigenforms,
+ MainClauses.ArithmeticGeometry.MaassFormsAdelic.DefinitionsAgree,
+ MainClauses.ArithmeticGeometry.MaassFormsAdelic.Result.forms,
+ MainClauses.ArithmeticGeometry.MaassFormsAdelic.Result,
+ MainClauses.ArithmeticGeometry.Newform.LocalGlobal,
+ FiniteCoverTheory.Statement.ArtinAtEveryPrime,
+ SectionsAndComplements.Close.Two.RankTwoAndConverse,
+ SectionsAndComplements.Close.Two.Existence,
+ MainClauses.ArithmeticGeometry.Congruence.EigenvalueOneQuarterClassicalForms,
+ MainClauses.ArithmeticGeometry.Congruence.Conductor,
+ And.right,
+ Quarter.EigenvaluesAreAlgebraic]
+> leanchecker --verbose StatementCheck
+replaying StatementCheck
+Kernel replay confirmed StatementCheck 26449dacb41a1cc29d97a9eebb51ce2169fc72916795011abbb1e6215745e417
+PASS for 12 transfer lemmas and exact type comparison. StatementCheck uses the challenge types with their reported placeholders. No upstream solution was executed.

@@ -6,3 +6,7 @@
 /main.log
 /main.out
 /main.pdf
+/lean/statement-check/Challenge.lean
+/lean/statement-check/tmp/
+/lean/statement-check/*.olean*
+/lean/statement-check/*.ilean

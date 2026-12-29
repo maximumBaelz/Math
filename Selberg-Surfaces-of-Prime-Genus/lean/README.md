@@ -26,3 +26,7 @@ On Windows, use `python` and quote both paths. For a quick test, add `--targets 
 The portable runner requires explicit tool paths and places generated records under `tmp/`. The original checks used machine-specific defaults. All published Lean sources retain their checked bytes, including line endings.
 
 See the [attribution notice](NOTICE.md) for the local interface definitions.
+
+## Check the upstream statement
+
+After a full run with `--replay`, follow the [statement comparison instructions](statement-check/README.md). This separate step checks the eight-part type and the projections to the inputs of the local theorems. The primary audit covers the top-level Lean modules in this directory.
