@@ -1,0 +1,2210 @@
+{
+  "ABridge": {
+    "deps": {
+      "TraceEndpoint": "ea44b52697367b562c8374149bd8603ade3639f41050e1a862c799b6c19fd539",
+      "Weyl": "b9005c69977742d04453aa29b9158e546c843fba7fa0097ee88598f0f57ec499"
+    },
+    "id": "dbd5193d7b721ef495a26e34e25d060e99abd3363d0fd7465e62ab94b2004c19",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "4fc767d06a7a28693a582a48cd43a227ff22b480a619ebd75521a5593f98cb2e",
+    "replayed": "4fc767d06a7a28693a582a48cd43a227ff22b480a619ebd75521a5593f98cb2e",
+    "sha": "bed0eb4315cc5bf922243fd97802e0f6ea3036ec58192fb83d31e5fb9ff06868"
+  },
+  "AOrder": {
+    "deps": {
+      "AOrderLocal": "4b13923c8c1a8dc3a33169c80261c17934c1cb261d0e3209610102b66d4c6b02",
+      "AOrderReal": "0c51fb12dbca19adadea4ee4d9a9ed0aa11937fbc486fdb81608327ebc28eee9",
+      "Displacement": "7fab8f986b0ddf5598a4a7a50a89606ed9cfd0735541f1f9e8d7d904563b65de"
+    },
+    "id": "6573daf9c17084285ed8e59c9ab384b964a7f7f62888bc50d36f476dab795b17",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "072671ec7d7831900bafc7b5096b2ffefe442b6c564aea474a965438434b551b",
+    "replayed": "072671ec7d7831900bafc7b5096b2ffefe442b6c564aea474a965438434b551b",
+    "sha": "760f45485a78c5e83ae92abb0c4146c6666400126b3694c65ae6af1dc5937e2c"
+  },
+  "AOrderAlgebra": {
+    "deps": {
+      "Geometry": "3d0548e580da6a1aabe3ffa943e8c8d836b3c1b13e7626782e1a0fb61e965dce"
+    },
+    "id": "1c7882e89750145946b2cad75b4012dbc92dc97428ab80ec56be2539f1bb1e65",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "9aad3ad4c8d217b39ef55303c1292c539e9432e9efdeb582f98cf2d97b88526a",
+    "replayed": "9aad3ad4c8d217b39ef55303c1292c539e9432e9efdeb582f98cf2d97b88526a",
+    "sha": "d8c9c2dd57e4b5b705318b373ec7a03cce946e319503954f83b59db5b22c2b8f"
+  },
+  "AOrderColours": {
+    "deps": {
+      "AOrderDiscrete": "c142cc4f0e29511ab55646e995f0f03a2584f772be0543dff4620cb97695db6b"
+    },
+    "id": "ade328759f8899c663b351aac61c468bc1a6e7d440b25f5f7e3ef2a0b15f158b",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "fbde39a5e8fa45dab9b548c61f0db37502de4aad89f1114502cccefd5a706bee",
+    "replayed": "fbde39a5e8fa45dab9b548c61f0db37502de4aad89f1114502cccefd5a706bee",
+    "sha": "593132f41c0b84d749df0912b3410037251d06fc4f748d9245f2db9276c17c4a"
+  },
+  "AOrderCompact": {
+    "deps": {
+      "AOrderColours": "ade328759f8899c663b351aac61c468bc1a6e7d440b25f5f7e3ef2a0b15f158b",
+      "AOrderPacking": "6aa754fa968a9826e4f71d89b3e586085494016793783885ca29dc8c216a2867"
+    },
+    "id": "fc3dd0f2686480bef68a017e48fc2ae3fb5a2a79c602fdce526c538cba9e8ce7",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "af16725f4ed00eeb4e574d1cbfa59c8f98774c25483d943f1d73d590329f0039",
+    "replayed": "af16725f4ed00eeb4e574d1cbfa59c8f98774c25483d943f1d73d590329f0039",
+    "sha": "6abd362e768cfb4d29906e98217ca6e4db6e1639fe7a70a247b9bc84f466fadc"
+  },
+  "AOrderConic": {
+    "deps": {
+      "AOrderAlgebra": "1c7882e89750145946b2cad75b4012dbc92dc97428ab80ec56be2539f1bb1e65"
+    },
+    "id": "31c0d4698a6c25284d605bf6d5347224c824c0a089cacd6e0c1378597d993ece",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "2954407073c2ebb5d6766b202550bc20236854c4df82f15cc9819a2c0b8fca98",
+    "replayed": "2954407073c2ebb5d6766b202550bc20236854c4df82f15cc9819a2c0b8fca98",
+    "sha": "8a89f9b1f2c36a442651e16b6d18d767dd8fda4103c5da33c52085dded4bd283"
+  },
+  "AOrderDeterminant": {
+    "deps": {
+      "AOrderUnits": "14b77435c0499b76f6cfe4509ad2dd1a259aef6639014427d7e15b046ae2c0f8"
+    },
+    "id": "9d75384b6b1c01d6c7bd3b532a66f1f6d729f1cc009775a22d4c929ba28515d2",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "d7ff09bb2268640ae04425bac45ff9949b516979a4a69afac7f2efb0b68d196c",
+    "replayed": "d7ff09bb2268640ae04425bac45ff9949b516979a4a69afac7f2efb0b68d196c",
+    "sha": "e1ff0c4d5cd0f588816781e44329d8eee44029d2fa045d0475b3ed3ceaf9fc81"
+  },
+  "AOrderDiscrete": {
+    "deps": {
+      "AOrder": "6573daf9c17084285ed8e59c9ab384b964a7f7f62888bc50d36f476dab795b17"
+    },
+    "id": "c142cc4f0e29511ab55646e995f0f03a2584f772be0543dff4620cb97695db6b",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "aab66c130cf3399888c789f6fd69f840bff407911136c85afe8f94eab5c5bb62",
+    "replayed": "aab66c130cf3399888c789f6fd69f840bff407911136c85afe8f94eab5c5bb62",
+    "sha": "9a558454520e7abd3450d5b3968fcd2fad85062e207b9dbed39be64af2096eca"
+  },
+  "AOrderExistence": {
+    "deps": {
+      "AOrderCompact": "fc3dd0f2686480bef68a017e48fc2ae3fb5a2a79c602fdce526c538cba9e8ce7",
+      "AOrderDeterminant": "9d75384b6b1c01d6c7bd3b532a66f1f6d729f1cc009775a22d4c929ba28515d2",
+      "AOrderHilbert": "8c539817dba6ef52d1792a5f28a35a21a3c6421900e13458ce6fb3e60ccbcecf",
+      "AOrderMaximal": "6a9a03041e4edd688c0ddd6039111b3b0db0e7e54ce22a4e81ddf76614626e0a"
+    },
+    "id": "87408efa0e618f91970c8d33ff7a165250f3f0f1660298fbbb4706f112a00be8",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "861eabda0ddccfd0e2d6871409161757dfd4af8670d8499448fd59164279acfa",
+    "replayed": "861eabda0ddccfd0e2d6871409161757dfd4af8670d8499448fd59164279acfa",
+    "sha": "8ff731fa2ddbdb37d0cb13ec7171fa229825ef968e1d9dc6aa47ba67b0e4c4aa"
+  },
+  "AOrderHilbert": {
+    "deps": {
+      "AOrderConic": "31c0d4698a6c25284d605bf6d5347224c824c0a089cacd6e0c1378597d993ece",
+      "AOrderSplitting": "6c7fce50b4dfb1cd321894af9653e6143bbb17ea693e0d23f9393d32fbb132c3"
+    },
+    "id": "8c539817dba6ef52d1792a5f28a35a21a3c6421900e13458ce6fb3e60ccbcecf",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "7728472a39397ee089ceffd0e697471ea27df8978acb73dcf1e155113d6989b9",
+    "replayed": "7728472a39397ee089ceffd0e697471ea27df8978acb73dcf1e155113d6989b9",
+    "sha": "467b76d62f2697bd27bbb17c29169f2ee7cda2708637f672caf7e137373bc4d4"
+  },
+  "AOrderIntegral": {
+    "deps": {
+      "AOrderTrace": "9414510d6aeca2ef67b6238ae52a6845e153fe84ea74cfeaa652418375e069fa"
+    },
+    "id": "9a25bbac3c9006a52e070a7034ebf673b0cd0971e4093d0fba1834b376b9f7af",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "3216829c1b2ec2a9b8eb9669cf49a7794fd6cd444419b9e409490d4cbd847447",
+    "replayed": "3216829c1b2ec2a9b8eb9669cf49a7794fd6cd444419b9e409490d4cbd847447",
+    "sha": "95e215568765fd748034dfdbc3e3ffd28c41715a1380f07c11626cd71afa9294"
+  },
+  "AOrderLocal": {
+    "deps": {
+      "AOrderAlgebra": "1c7882e89750145946b2cad75b4012dbc92dc97428ab80ec56be2539f1bb1e65"
+    },
+    "id": "4b13923c8c1a8dc3a33169c80261c17934c1cb261d0e3209610102b66d4c6b02",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "eb77bf3e35357ad4e5aefd3e5e5fb37e4d936a01992c3468bd98b393082788d9",
+    "replayed": "eb77bf3e35357ad4e5aefd3e5e5fb37e4d936a01992c3468bd98b393082788d9",
+    "sha": "7bf414769ea97d48d9f07fec9d797c51055f6d0c19c81a2bb7de8051bc735e67"
+  },
+  "AOrderMaximal": {
+    "deps": {
+      "AOrderIntegral": "9a25bbac3c9006a52e070a7034ebf673b0cd0971e4093d0fba1834b376b9f7af"
+    },
+    "id": "6a9a03041e4edd688c0ddd6039111b3b0db0e7e54ce22a4e81ddf76614626e0a",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "6a2e569eaf431a8997de1767e67de61c7718759ee185ee55cf7689989be404f2",
+    "replayed": "6a2e569eaf431a8997de1767e67de61c7718759ee185ee55cf7689989be404f2",
+    "sha": "26cc90736d1523c2d84c9c4a014689bc700540dae1542dc24fa7efb337362e8f"
+  },
+  "AOrderOdd": {
+    "deps": {
+      "AOrderRamified": "6855e2e9b8c0eec8384e0d8468199ade4e9657e126b451122c4fbaa6da8e975c"
+    },
+    "id": "8a5a669c653c1df903d51927db568e55519ecc8cad2f6d5c3af0323b90d19308",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "040c73689685718fd9f1c639bf7a750cf6ad86c211aa4d216f9ae569c925d51d",
+    "replayed": "040c73689685718fd9f1c639bf7a750cf6ad86c211aa4d216f9ae569c925d51d",
+    "sha": "037c4f6743f7c688ccfd7cd9fbdb180991da1dd603bae7c56494f5e4564d017c"
+  },
+  "AOrderPacking": {
+    "deps": {
+      "Displacement": "7fab8f986b0ddf5598a4a7a50a89606ed9cfd0735541f1f9e8d7d904563b65de"
+    },
+    "id": "6aa754fa968a9826e4f71d89b3e586085494016793783885ca29dc8c216a2867",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "1d01e6807d580ac5a4abef824e0163f18a2b943d439056b2e19e8ff8c8039335",
+    "replayed": "1d01e6807d580ac5a4abef824e0163f18a2b943d439056b2e19e8ff8c8039335",
+    "sha": "9d418b5eff986282b547ff1f8649f186275d2e3fee28d7c0568774dfc98955b3"
+  },
+  "AOrderPrimitive": {
+    "deps": {
+      "AOrderConic": "31c0d4698a6c25284d605bf6d5347224c824c0a089cacd6e0c1378597d993ece"
+    },
+    "id": "a78b09b1716035f467d0ea2ee1a1c5b504355b3053bde503b683b7e22a57ce96",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "427036a6a1fee5d33144f2cc5894eb2719479d1b6e63dbaadbcae94eb67f75e2",
+    "replayed": "427036a6a1fee5d33144f2cc5894eb2719479d1b6e63dbaadbcae94eb67f75e2",
+    "sha": "1f370d9a9f59c6c2cc3d8db937890389276db147b80e8250baa14162b97b6fd0"
+  },
+  "AOrderRamified": {
+    "deps": {
+      "AOrderPrimitive": "a78b09b1716035f467d0ea2ee1a1c5b504355b3053bde503b683b7e22a57ce96"
+    },
+    "id": "6855e2e9b8c0eec8384e0d8468199ade4e9657e126b451122c4fbaa6da8e975c",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "e6c75145ce9a945317dd1027b5a7094da0fba86581df52f9a868b83839898653",
+    "replayed": "e6c75145ce9a945317dd1027b5a7094da0fba86581df52f9a868b83839898653",
+    "sha": "e44f75577f458e8a983b902f750f87e13f48cbd047279245427764676d068ae9"
+  },
+  "AOrderReal": {
+    "deps": {
+      "AOrderAlgebra": "1c7882e89750145946b2cad75b4012dbc92dc97428ab80ec56be2539f1bb1e65"
+    },
+    "id": "0c51fb12dbca19adadea4ee4d9a9ed0aa11937fbc486fdb81608327ebc28eee9",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "9a055c917e610096830fd8852ddee1f1584a5873dffea5fa69f5af41cdae08e4",
+    "replayed": "9a055c917e610096830fd8852ddee1f1584a5873dffea5fa69f5af41cdae08e4",
+    "sha": "b033679c6b149ecba1a26b430dba0d5aa2831ade2d2f7a8cf367999f23bf73a2"
+  },
+  "AOrderSplitting": {
+    "deps": {
+      "AOrderReal": "0c51fb12dbca19adadea4ee4d9a9ed0aa11937fbc486fdb81608327ebc28eee9"
+    },
+    "id": "6c7fce50b4dfb1cd321894af9653e6143bbb17ea693e0d23f9393d32fbb132c3",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "0c817cd70511d3c659d57d353fd6f43f946d428273cd3ce865e32484f01eb6d7",
+    "replayed": "0c817cd70511d3c659d57d353fd6f43f946d428273cd3ce865e32484f01eb6d7",
+    "sha": "e62095b63f49120b75ba21109bd8a897f475ae703bf83bc5e8661420241718b5"
+  },
+  "AOrderTrace": {
+    "deps": {
+      "AOrderAlgebra": "1c7882e89750145946b2cad75b4012dbc92dc97428ab80ec56be2539f1bb1e65"
+    },
+    "id": "9414510d6aeca2ef67b6238ae52a6845e153fe84ea74cfeaa652418375e069fa",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "8f98e7a50f7d0b4b0c5dcebc51c7ed48ae319227c88b82eebcf2957e339a1ad0",
+    "replayed": "8f98e7a50f7d0b4b0c5dcebc51c7ed48ae319227c88b82eebcf2957e339a1ad0",
+    "sha": "ab598d23f3ddd4f416dd2d75b1b1915310810fdd643f8001f0f1b16ae2d6e033"
+  },
+  "AOrderUnits": {
+    "deps": {
+      "AOrderReal": "0c51fb12dbca19adadea4ee4d9a9ed0aa11937fbc486fdb81608327ebc28eee9",
+      "AOrderTrace": "9414510d6aeca2ef67b6238ae52a6845e153fe84ea74cfeaa652418375e069fa"
+    },
+    "id": "14b77435c0499b76f6cfe4509ad2dd1a259aef6639014427d7e15b046ae2c0f8",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "555285ca2166a2c105e57f728b32e2435fb2c3ed505a07a6a2e688b7b9d24c50",
+    "replayed": "555285ca2166a2c105e57f728b32e2435fb2c3ed505a07a6a2e688b7b9d24c50",
+    "sha": "320c29e2d4e7b3e449395c24e547e2e899fabe247e99b4b9a27b2349c75d704d"
+  },
+  "Area": {
+    "deps": {
+      "Diamonds": "6f52f8009520a9e018f9642ecc6d7d2e7637a0dc3599162620858741a8f0ddea",
+      "Infimum": "98cbd77a637dd217e30b00fc1c03fc033d5cadb17892f3fe30b1780e93cdaf15",
+      "TheoremB": "b230d58e3c1cfeb2d0e8401987f60a10e54c270e3df09efe3be8f49da7c36c33",
+      "Tiles": "fa8ea0c90034ecd70487e6615e0d362329968e58518e48f859acc7ede7e1c8d6"
+    },
+    "id": "2cbb1cf3efca9e921b1fc7ec46d971af916ff09bf54dbb35f458d486a5723fbe",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "a22a768aba4f2e10b8538af314a7e1e6a13e69d3790d0f3c0076ce95b6823ea0",
+    "replayed": "a22a768aba4f2e10b8538af314a7e1e6a13e69d3790d0f3c0076ce95b6823ea0",
+    "sha": "2bb7b78430ec2c87c6bf903dac7edb4a53090758ce2ce6d6039cebe2e6e329fa"
+  },
+  "AtCusps": {
+    "deps": {
+      "Step": "84d2e7f78e8d20661860077b1ad20dd37eea8c47767f16a0978a03641d19f031"
+    },
+    "id": "a8d2e7877dd9efe2198d0dd2d8784b033880ffa0cf6d86d5bbdd94c4303cabcf",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "246de91841cc6c63698fc2e50d0f638853338641475146a37b36d245439372f6",
+    "replayed": "246de91841cc6c63698fc2e50d0f638853338641475146a37b36d245439372f6",
+    "sha": "06e24851b92e7ab65d30da785742b41855b589882fc6b62d3783cdce79d8019d"
+  },
+  "Atlas": {
+    "deps": {
+      "AtlasDisk": "08b5c0fd4f45ba569c1acfdc9b71a45c6937e89154956b3af4728cba77255256"
+    },
+    "id": "3f4cf941101472ec04eda79e8659f1e119bcd7f5ed71f063acd5d8a8c63f522b",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "bc870f1b04708d1ff0579aca8425b84708d2929c9d218826a216b65761c97b29",
+    "replayed": "bc870f1b04708d1ff0579aca8425b84708d2929c9d218826a216b65761c97b29",
+    "sha": "c5fd819092893dca24ec02124bd906888799023a98eea1f950a233410a8ecd0b"
+  },
+  "AtlasDisk": {
+    "deps": {
+      "Densities": "4b48819a098233baf3f3668faecc2abf639d5a11c1384c1fe631c5c414a4fa86"
+    },
+    "id": "08b5c0fd4f45ba569c1acfdc9b71a45c6937e89154956b3af4728cba77255256",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "f99640b601f6cbd5fabe86d3d707b8d4333da5f951b7c5f2e4344096cf3bf2d4",
+    "replayed": "f99640b601f6cbd5fabe86d3d707b8d4333da5f951b7c5f2e4344096cf3bf2d4",
+    "sha": "288e3c82cfe0a72dffb2399c276a804fdba537cf97d68b6a454ef5ca6f35d741"
+  },
+  "AtlasEquivariance": {
+    "deps": {
+      "Atlas": "3f4cf941101472ec04eda79e8659f1e119bcd7f5ed71f063acd5d8a8c63f522b"
+    },
+    "id": "0ac137c6924f6a392e18b447618c35b1c4c37cac46bdd45bf38adfe4ac657fe5",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "5585ecd86ff44b57f4815e79bdf6a0cd0aa3a521b52f173dca204fb28a8476f2",
+    "replayed": "5585ecd86ff44b57f4815e79bdf6a0cd0aa3a521b52f173dca204fb28a8476f2",
+    "sha": "989f935e1fecf708106680521e40bd8c185a34e7b239e0ce641a03eb3a714f59"
+  },
+  "AtlasFilling": {
+    "deps": {
+      "AtlasEquivariance": "0ac137c6924f6a392e18b447618c35b1c4c37cac46bdd45bf38adfe4ac657fe5",
+      "Curvature": "5a2a89079efce68026c02922c7d9a19a737cca1336f55e24c25186832ebcc926"
+    },
+    "id": "a83d2e2855155383434f40803f72bb47e0d4df6ea5540dde7d17c25eb130337b",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "be430f5450d259d1c8eb11d1ce9abfac0a27d74409a3ec33aad1ef176eb5c983",
+    "replayed": "be430f5450d259d1c8eb11d1ce9abfac0a27d74409a3ec33aad1ef176eb5c983",
+    "sha": "780eb405586ddf8950078d157dd3a060299b257584ea1fab1b16a0bf2019532f"
+  },
+  "Audit": {
+    "deps": {
+      "ABridge": "dbd5193d7b721ef495a26e34e25d060e99abd3363d0fd7465e62ab94b2004c19",
+      "AOrder": "6573daf9c17084285ed8e59c9ab384b964a7f7f62888bc50d36f476dab795b17",
+      "AOrderAlgebra": "1c7882e89750145946b2cad75b4012dbc92dc97428ab80ec56be2539f1bb1e65",
+      "AOrderColours": "ade328759f8899c663b351aac61c468bc1a6e7d440b25f5f7e3ef2a0b15f158b",
+      "AOrderCompact": "fc3dd0f2686480bef68a017e48fc2ae3fb5a2a79c602fdce526c538cba9e8ce7",
+      "AOrderConic": "31c0d4698a6c25284d605bf6d5347224c824c0a089cacd6e0c1378597d993ece",
+      "AOrderDeterminant": "9d75384b6b1c01d6c7bd3b532a66f1f6d729f1cc009775a22d4c929ba28515d2",
+      "AOrderDiscrete": "c142cc4f0e29511ab55646e995f0f03a2584f772be0543dff4620cb97695db6b",
+      "AOrderExistence": "87408efa0e618f91970c8d33ff7a165250f3f0f1660298fbbb4706f112a00be8",
+      "AOrderHilbert": "8c539817dba6ef52d1792a5f28a35a21a3c6421900e13458ce6fb3e60ccbcecf",
+      "AOrderIntegral": "9a25bbac3c9006a52e070a7034ebf673b0cd0971e4093d0fba1834b376b9f7af",
+      "AOrderLocal": "4b13923c8c1a8dc3a33169c80261c17934c1cb261d0e3209610102b66d4c6b02",
+      "AOrderMaximal": "6a9a03041e4edd688c0ddd6039111b3b0db0e7e54ce22a4e81ddf76614626e0a",
+      "AOrderOdd": "8a5a669c653c1df903d51927db568e55519ecc8cad2f6d5c3af0323b90d19308",
+      "AOrderPacking": "6aa754fa968a9826e4f71d89b3e586085494016793783885ca29dc8c216a2867",
+      "AOrderPrimitive": "a78b09b1716035f467d0ea2ee1a1c5b504355b3053bde503b683b7e22a57ce96",
+      "AOrderRamified": "6855e2e9b8c0eec8384e0d8468199ade4e9657e126b451122c4fbaa6da8e975c",
+      "AOrderReal": "0c51fb12dbca19adadea4ee4d9a9ed0aa11937fbc486fdb81608327ebc28eee9",
+      "AOrderSplitting": "6c7fce50b4dfb1cd321894af9653e6143bbb17ea693e0d23f9393d32fbb132c3",
+      "AOrderTrace": "9414510d6aeca2ef67b6238ae52a6845e153fe84ea74cfeaa652418375e069fa",
+      "AOrderUnits": "14b77435c0499b76f6cfe4509ad2dd1a259aef6639014427d7e15b046ae2c0f8",
+      "Area": "2cbb1cf3efca9e921b1fc7ec46d971af916ff09bf54dbb35f458d486a5723fbe",
+      "AtCusps": "a8d2e7877dd9efe2198d0dd2d8784b033880ffa0cf6d86d5bbdd94c4303cabcf",
+      "Atlas": "3f4cf941101472ec04eda79e8659f1e119bcd7f5ed71f063acd5d8a8c63f522b",
+      "AtlasDisk": "08b5c0fd4f45ba569c1acfdc9b71a45c6937e89154956b3af4728cba77255256",
+      "AtlasEquivariance": "0ac137c6924f6a392e18b447618c35b1c4c37cac46bdd45bf38adfe4ac657fe5",
+      "AtlasFilling": "a83d2e2855155383434f40803f72bb47e0d4df6ea5540dde7d17c25eb130337b",
+      "Barrier": "93016ee495c2362a9808a574820db345e52881775444cd4a16a87a596e56d5f6",
+      "ClosedBounds": "33a300863d92fd280d0686ef80ef84ecafeec8f4a9d2da5cac994c3b79d3339b",
+      "Commuting": "bdb10c92407dbac7ad21beaf151a1d72b2587c57997db80b4655b3d2857f51c5",
+      "CommutingBase": "abd97dad88e58702b96fefa42ff23dd232b5f18ef7ba4ad335aea9ee40416110",
+      "CommutingSums": "0dc0480bce742d6e2b1a6b3d66f088a44f7c07a2d528011f985e932817d2b445",
+      "Comparison": "bf6fcd4b47d28071d7cc6a68ebea314d7a9d496d80d37c0431b2166a925141b0",
+      "Completion": "b760caf31a63b4721d9a207773870eab574a7682d6134438c0e3c775b1b8a25a",
+      "Consequences": "83106f9b25094efc786a42a7b951ee49c292d97c06d33db5fbb6ad8e2e6c0a68",
+      "Convergence": "fb3ed3785cfedea5c46b7cf950809404dd7cee670922ba0a036fa7b79fefe454",
+      "Coordinates": "b7e68e450fd97662aee13d064095342944aa17b5dfe10d3ce919fcfc2f0f3104",
+      "Curvature": "5a2a89079efce68026c02922c7d9a19a737cca1336f55e24c25186832ebcc926",
+      "CurvatureLocal": "34571b86e341f2bd201b2bd1eea8985c44793433c7b6b1a37ec9f4f20857146c",
+      "CuspEdge": "7f196625e8cce294bd3b430a8bc7f81f3d2fa0405e26733c29e04e28f3cc31d2",
+      "CuspEdgeBound": "df0f8c4c02f7de3f285ee5ff096cd0483f325f5e39bae9be1f42e5aeb082eceb",
+      "CuspEdgeGradient": "64cb3e13633844414886d35b6dc1173717176ca2d320f7c44a6d05616e7a6f60",
+      "CuspEdgeHeight": "1027dbcbc8c9dabf89b3613c3728188e917da7edea0e69fd1dbab32be16569aa",
+      "CuspEdgeMoments": "054ab09b7b9dc1431f9c3dcffed86470becec5854f7a239a7a768ee6d79b4ffd",
+      "CuspGeometry": "56e35baca76c1b4ec67ff5af0a75ff510f58462a2558b9922494f9890ca4e408",
+      "CuspTransfer": "e56f663f93bf530c0826aa49c3e5efd06624d7e54e68349bc7cb97c8c61c54f0",
+      "CuspsIndex": "38fde2f458ba787ae8e4e2dcadbddc722f4cfc4f14c9f8c21d5d7b2a857c2742",
+      "CuspsIndexFree": "868c84119a0987b43220b84387205dfe1ea8f1225b2a06883deab1b1c4ed65cd",
+      "CuspsIndexOrbits": "01aaba6340e3a481987e83741ae74f94002aace6cb047ab2eb429ed42695cb54",
+      "CuspsIndexScaling": "16206396c0e6962722bb8ecc65bbd4831ae26ba86a299dbb7bbe2c439e889458",
+      "CuspsIndexWidth": "ed57e80fd4935a0101ad33c3260f5dd20c060897144662c3031f8c17eea65e46",
+      "Densities": "4b48819a098233baf3f3668faecc2abf639d5a11c1384c1fe631c5c414a4fa86",
+      "Diamonds": "6f52f8009520a9e018f9642ecc6d7d2e7637a0dc3599162620858741a8f0ddea",
+      "Dilation": "10639a47ac7dbfac08992cd9340aae53d68892f5e36998d466644e261dc8feb8",
+      "Disk": "6a500e24173a32d1d44d987609f7732b4010d3672199d7394fea7c26dfd86fd6",
+      "Displacement": "7fab8f986b0ddf5598a4a7a50a89606ed9cfd0735541f1f9e8d7d904563b65de",
+      "Domain": "4bfd14f47084f02d9d555232976321398f10a39378294cf1a94be713b65e1f26",
+      "DomainBoundary": "04951e037da4402016c6b756d300225495729f5f534f507423d554f447ae56ba",
+      "DomainCuspDeriv": "9582617db06235c5d9957e321bd953e64bd9c89d0a5a370bfa24937ae277d5b7",
+      "DomainEnergy": "4b328d6497710ae43add15d517e5fb3332de754dd2ebd019b2ea8af2a5ebee9c",
+      "DomainGap": "addfd07e693edcff3b780279c3f4c6226746b3b67fb77a7ef393a4ecfbb9e84e",
+      "DomainIndex": "181c93b8c031287ffa0923051c75b2c2bb86bf97973b3b69e2687a5ea053b5f1",
+      "DomainMass": "33992df579375bc94c351ddd67f94b98efa129f484f7eae5f61cd841fb27d8e9",
+      "DomainQuotient": "80658c30b719f40cd15f858c5afb34f4c45ced0babe5daa2a8e3bcd36311e517",
+      "DomainVolume": "d6b72972d6400a79a818d2a107c2759fe3f106203fcb1fb76e238346f320394c",
+      "Filling": "c29b8721c8389e4605e6f2e977f99ed6c578ad64e21ac042b97e621907af8fb2",
+      "FiniteCusp": "8013aa3f9496afb209a93d46882330b3f8675eff4890a759c3e3b0b7b0c5cd79",
+      "FiniteCuspBase": "fc6ca0a6a90d7f7d9c09c982508cfa6fe9bb14fd0f7cbaf8b5f247cd5233902e",
+      "FiniteCuspTail": "4bd69250aad0290e543b5f4cdafc842a19a48473544267010883bbc1a2721b9d",
+      "FiniteCuspTransport": "acc51e986c2a1de522cf4fcea1c62eceeef6a873795f978084261f72a5e27040",
+      "Forms": "cbb70c2e17d79b4e3930b69c90e0031b0d7becf784d1a6c2c571495e2fa2615e",
+      "Fricke": "c97c669ce803ff5b48505b1fcfc9b9e0cdcec673c361f8ea4723eae6920892c7",
+      "FrickeAction": "195c9f10c436681b1b35a09af1a9c845fd7db8f1a1dd241df979e74254d36223",
+      "FrickeBase": "189e62b7ad4bc1caac35c93ac5d53d1e222c91daf67fab874cc3391415f13e43",
+      "Gauge": "b574993d87e4d42e4b3ef611bf802dc708dc47fcff102c75ba2d20842765e787",
+      "GenusGrowth": "89dc64687c235562f49a9b32aba61c82331f442801aed757d559df208c885799",
+      "GenusGrowthBase": "5cbae4e92dcd28766d50906ba8c4f8cbc7bdebb32e04b7829661f4649257924e",
+      "GenusGrowthIntegral": "92f27d75a5f3aab56d025ebffaf51428be90b69c2b3c46e86d2efd3ac55395c8",
+      "Geometry": "3d0548e580da6a1aabe3ffa943e8c8d836b3c1b13e7626782e1a0fb61e965dce",
+      "Gradient": "bf755202e4b1c38d6fa58cc88938b7c012966caac37e1ff1a2ca78371cb4d2c1",
+      "Hecke": "1bb28a70a5455b30c39785a710c953be7deac60a5297af51dc48553cc08146e6",
+      "HexOrbit": "f7cb5510f56763135328aa454a04f7ec2f7f59215d597c5d1a35451912ff8194",
+      "HilbertConstruction": "4e38d9ef9b0efb5b075f4ccd724a0a5ddd1ef0032875e5b553e68d4f67bbf8ed",
+      "HilbertPrime": "30829df09163b2142ddd8d56d60fb5fa3fe2f278d42ccf516374172f25a8ad0c",
+      "Infimum": "98cbd77a637dd217e30b00fc1c03fc033d5cadb17892f3fe30b1780e93cdaf15",
+      "Interface": "6b31be18bb098e3499d33000d26ef9cfae0a384c02f1448ca7234f09cacbc18d",
+      "InterfaceCore": "71c8aea3994788798124b85b8b9a506479c7f499cba033429181a3592789c41f",
+      "InterfaceCusp": "be0624ca53ff2548645b28dd11d8704073fd41d6a848c8324b4b8a93ab2127cd",
+      "InterfaceHecke": "416a78d08e7a9da7b9393ae1b2d5a8b2f2288b837c602dd29bfbd379d78785c9",
+      "Interior": "f8a443672950daa81a97cf3fa3ebd1bd3f5d2a1ce38bda9dbd67161cc26e3fb2",
+      "InteriorDisk": "2aefc6c98b096447357f09c32ebc774407dd2623ac8e9b2d20437b428e9e1a27",
+      "InteriorLines": "b71c93d9623ace79310a77ba741295f59236ec3f72e2568e713aaeb19b4da427",
+      "InteriorMaximum": "d57f32b4a38a8439751e3b143d357a18bf4c7ae78a2d9cdf87a787022dab0287",
+      "Invariance": "26ec697dde0d0615deb40855de89afd675e774de8bceb718b9e6275cdc23bb16",
+      "Jets": "6fa61d0c0bdfa4f6d151acaaed325e6ab9cf10e04e4db1ad10d6dc142a2c367f",
+      "Kernel": "8d77031c3bb1620738dee7a92cac9f567e54dc4e981d8e90263ba9769faf2408",
+      "L3Digits": "5809df3b92ebfc9bb5769c5444b1dae4443eb993b7ac0c2ce55e34c48ed50c31",
+      "LargeTrace": "5db854e47eccd23f1ff20648772164fc7c0815a4fe5e69fc719f6a3f68dd4b9b",
+      "Lattice": "0984723a85a258e0b0ff2afa66526617e7763d9f3cc40d9f27371151a0ef78a8",
+      "LocalArithmetic": "fca25b6c91f2b88ce2b1bead8a3913cbc745043126fcdc66078e0847ec305506",
+      "LocalHecke": "9d933d049417e778fd638794948ca3cfc209140067fee2db21960f37cc737258",
+      "Maass": "6e51d3b8d1726d5c025d47af646532a510329f8060ef268b022c00abdc0ffa80",
+      "MetricBounds": "dff86a2d16ed278597425700b49b9d1e279d76138ee5b58722d74825a66f8b82",
+      "MetricLimit": "ccd3905d6637c37b3901d322d6223a705253639d355348366bad5d90e47f4831",
+      "ModularIndex": "dfec9c128ac3993da57424622a4b14695df32d35a4d90d291bd097c21c6f6b78",
+      "ModularIndexCount": "27dcf83e0ab13fcd6a413e3d8ea14968e5b2277f7154a45aa9536e9fa8ea73e7",
+      "ModularIndexLift": "2ad5909d14cf20aa77d0b41311b2d1b65e9e63a570191cf509af445eed041a6c",
+      "NonemptyTest": "709679d4272ade1261a570c657f047ceadb1bd8434db8a6f1144c43b886a05b4",
+      "Orbifold": "529738c58f42ab51fab3e6437a6ee52eccde5690659e36636d1e5527ac45adb1",
+      "Orbit": "04220e82ac189106da9482a76cddc70ff5874633b2f13e88ada488cb0de8e286",
+      "OrthogonalTrace": "f143546ee5dc55ea11018f68de77b67a29fc033c0d95ba93630e4b764e5a5632",
+      "OrthogonalTraceArea": "89b3cce43e8e0f4a71bf66234b714d68e0f68a3608d20ab7f084deead4a21ddb",
+      "OrthogonalTraceCusp": "37a6a56bcb6cfdcf4c44142a4c5c02c7df3a4179ef4fe82350739f903d7e1d68",
+      "OrthogonalTraceKernel": "a0bdb7a1022c23ab97500003027d30718f18b758b6281e3640ab5c4642e3a980",
+      "OrthogonalTracePair": "f82b18126523d16a4d0380282546f5d584362faa13c0752111826f92e194c038",
+      "Plancherel": "91893ac8157456d5038b7d1a4fe7619abb3dac2e4f07997da90c607bda51a92b",
+      "PrimeGenus": "f18a8f929b576de3f695892736a888bd4c3ca118c2d1c02b2f7a8dd00d9182ba",
+      "PrimeResults": "0f2308dd9d2c9d71e26feb02845c058467b70f6ecb6ee62937f10f2de30ddf85",
+      "Primitive": "02ea7bcceaee9b0eed6b64a696b586f5fda035d8b4690c282b80bc9e6ced1fdb",
+      "PrincipalMetric": "6be1ff842b912c5d449f0202b572adca668e35c85545aa2b8b13a8285b92a8b5",
+      "PrincipalResults": "35979fa4dcaf7f0e50be90e3ce5260245602b5ea4a7b03b07fa985aa24086ae0",
+      "Profile": "25aa2bf77103d94cecf89bcb6da798cba308f01a7f1f2132781fba056e690382",
+      "QTwo": "364c0690ddf8b6017a54e5f6eb664e0d1c7e0cc5204325c054522de4cd63556c",
+      "RankinArithmetic": "d19daad5dec3236cbcf964365df82daea0dfa4d40644d562f7f6fc8f9f7ca946",
+      "RankinConsequences": "9325d7430626bb16a26dc3f5481551b27b4d3fd716e6d0d806a5b99f9ac92a46",
+      "RankinCount": "9dfeb608ef34e086f105099a8ee9fad015dcd549cb2b2d0514aebdef14e9dc12",
+      "RankinFactors": "8891efbf4e6c31993220103b3898fb07f54317d93f746943ece285b5c532179a",
+      "RankinMinimum": "77a467a969a561e7a3851c82d2b0d52ae5f37854dc3b64cfca38f58a014e2175",
+      "RankinOrbit": "aa5685a634f3fd56e211526c744f43277e9fff8c40450594b28907a730112d2f",
+      "RankinPrimes": "9a9dfc46d25bce27e26a6a6d2a53b9930f01709e1334f83a253d099cbc58a447",
+      "RankinRecurrence": "41efba2a5440534621e0f44a14eab74405cbaf41c130d609c6e34fe27f32efe3",
+      "RankinRows": "78d843c1f32c4c139881d7e5e90c8a17acb24c9561d6d67a716db6447ac7ff7f",
+      "RankinTriangle": "ce6eaf01098169cc15ddf92678105e3d8f5e41631a08d349370a3d657e1875db",
+      "RankinValue": "39c9fdc22e027f9b5cde5362fa9b69ea98a7a2f7b195ba218470f951729cceba",
+      "Rellich": "e18179232550e49f5076e257fd868a6b3811f48550571cef39c96b225bf59e6a",
+      "SelbergResults": "ef2158504d741334ad55d76574b0e5a08cf05be70d062726f88afc0807bbfed8",
+      "SeriesData": "c58bc21a26baa9d2ac8a8ee6a3d591c9eb82cc4515a6e6c06c596c01fa4751ae",
+      "Sharp": "15ca797ce432bb89cd49964b39b65c6fa061154ad500d3ba44ca8a41bd32b542",
+      "Signs": "5f0e2eb0a492439101093eeb083fbd62310f89d08195ab3ea3386c30662f2617",
+      "SlashBase": "eaf8c10f3ea7e43758aaae97c298960840e52ca8d946cfced975e3980ce7ea36",
+      "SlashBranches": "289bc8b889c6c8d482db0c4059b3c512f8923bb7b0a619448aec9b10b685e74a",
+      "SlashLaplace": "ae2a5f0353e9029b40e78270fce458fad3fc460d8f4924371d45e862308671a4",
+      "SlashMixed": "03047ce249eb16c40c99d49704cd80035c1c254d8cac6d8c2e5d97914d278f2b",
+      "SlashOperators": "c8c44aba697fed8aceccebb6c4aef37278055bc30cab29a869f9af02427a2d22",
+      "SlashPerm": "fb3c1f23a262e4ac02d1d16ded615b86989503d8b1c2d42ff4765929861a3cef",
+      "SlashPull": "b41aa5b9c8f53517af979662bc2d12ed91eae38aa282f8bfe1fc13506a9a7e83",
+      "SlashRows": "9ce5ca67a0c999f2c2d0777bed4e547194a5c13b6ebbd62a58a53241827995df",
+      "SlashWeight": "76c5fa5d1a7eb87161bb1bc2911afe2ca7db8020cae205ce543ba746bb188012",
+      "Smooth": "86ff0cd198e24b1e6f8975b0af7737829c4754b7872cae717caa42dd640ff05f",
+      "SobolevGraph": "e2336e7f30a5c22ee3a71faea074c26f7f445cafab5142f831eb5badc3c605cf",
+      "SobolevGraphClosure": "9e8a427f978b9925b1318340553f503673892bab2fc939d27e4dc3e5fb98f41e",
+      "SobolevGraphData": "5db2c8b93f97b54da5ba1f6606e0a65042195d0aefda66a46ea71807a0589428",
+      "SobolevGraphLinear": "b2a19940aa7130f6a086bdfc8d5ade28cdeaddb4fa00f722ddd1c0ddbeca6436",
+      "SplitBranch": "aaf838c53f572664be93b267cba72ae7ff5a356c8bb0757de41a9139809cfee3",
+      "SplitDefs": "a5202a9b42136f7674baf5c9fbf92a1f752ae6cd49feb45a0627cf695debd691",
+      "SquarePair": "6263c99c715b63f7bf8a124c3667ebc58cb823a6f197926e0e8d1afad480fce3",
+      "SquarePairBase": "c261e3def3a08539f28ba59f71e16a6964c1646ebb1a219ff7d9643f8ead8669",
+      "SquareSum": "5d2367960d0d1334387ed61139d72a76c1f7de85bdbc376e49b5b61de229166e",
+      "SquareSumShell": "63a280a3a4a93c38340e616f1e7f2414f2182108737d38dd88ff15a9a3dca663",
+      "Step": "84d2e7f78e8d20661860077b1ad20dd37eea8c47767f16a0978a03641d19f031",
+      "SystoleAttainment": "9c203edc9bb684d08be46d38d1b1263554b2cc017aacdbb4e1a8364952b52fb0",
+      "SystoleCover": "e13d1327dc04611b495bbe80c4742e3647e73338a7343bf72b9845c125330325",
+      "SystoleGeodesic": "07c2f86aba206027c10192031768668daf7bd9023aad51d0e382fc19d06c6516",
+      "SystoleLoops": "b15744ca9f7c112e529c68c90eee6a36e1ced45c970b68f0118582de8508874c",
+      "SystoleMetric": "8de7714a134d2fd302cfa940fccdff901d4e3a5c9eda98fb77f7385fcfd2843e",
+      "SystoleMinimum": "aa18dc8d0fa39b301b3ef57adf682077ebe1cea1ae13e987dbe3a544174e4ee4",
+      "SystolePaper": "81f8a445b5a71acb0fed3a92d8985d8c21d7e3555530ac2a851e88e1c090cfb6",
+      "SystoleProduct": "b0756b444550442a6c2f70a44d044cd5f16e528d7e264a5b8d6704a56a73c8ff",
+      "SystoleSequence": "fe3648bd96012312a21c79c33227309014313d44ccfa7ae1d8afe499b7a4986a",
+      "SystoleTrace": "ec2d7513d530c8f20ad0d13ab4f54f3beda2d086f5a5bed9a6aa35bfcb5417a0",
+      "TheoremB": "b230d58e3c1cfeb2d0e8401987f60a10e54c270e3df09efe3be8f49da7c36c33",
+      "Tiles": "fa8ea0c90034ecd70487e6615e0d362329968e58518e48f859acc7ede7e1c8d6",
+      "TraceAction": "992d4793d6fb9415fb7c5e085140633ffdd0fd15e4c90f736aa0877032273608",
+      "TraceAdd": "42637d1b3140855c749055a030f1f37e9186c42478a5c8385e7d0a01b198bbbb",
+      "TraceCosets": "69cb62ca7a73e9417f7b39d4f4fa6f75276a6b1858058019a369b4563c3b2c31",
+      "TraceEndpoint": "ea44b52697367b562c8374149bd8603ade3639f41050e1a862c799b6c19fd539",
+      "Triangles": "62b5c89709e089aa657a3e8f58abc7cfa82bc4a8aaec5c68b5c1112a74e661fd",
+      "TrivialLevel": "91c6fa1f30e2a44ae97e0e4833aef4ce015efacd6b10996b431e1a22d7ff1fad",
+      "TwistedAction": "8791158fe5f8624faa0e9363dbcc88999e8112681431dd4207b156bbcfb4404a",
+      "TwistedCusps": "517e21add15fe7c87affe2395590a564d3348587e9a91940cb5ba82c1b9796cd",
+      "TwistedFinite": "ade44559f8ade404208080058b8d304e966d8cda0121dd57a8c07e39f6bbf813",
+      "TwistedFormula": "d12dc730cb2a62c6096584c77fb871cac7d09d93987eb450bdd734dad44f5f86",
+      "TwistedHecke": "d0be4fb32221fe6a6c575f8bf7cb30e6e9b3987f865bcd285a658587df3186c2",
+      "TwistedRegular": "a0029703711842848f90f227e45d64c2d1443176b2b5944bd8fe8a00c15f5d50",
+      "UniformCover": "276f1a34ecf7eafd6408dd9d0086dc52a8f2b910ba325e32274d45664db5e379",
+      "UniformCoverChart": "c3df798b442371a53d01b0c796864c410933a1bd3d36bc612b34071db477e269",
+      "UniformCoverIntrinsic": "54ff7e35a9e55aa73242866f8ba2cec642f746433bc0017ecc5515c8bb3e5b74",
+      "UniformCoverLift": "b5b06c5e1d03339dea21992c748bbb6531a10ff5d0036991441dbd03cd6aaf9f",
+      "UniformCoverMaps": "9d45cf0f73aeb3858161fb5a3d3d3cfb29593b5049cc9b3dd53056ed4e614747",
+      "Variational": "ae7bea8343c529497685b535077cd0ae2a057ec787205ed02fdec0ba69d093fd",
+      "WeakSpectrum": "7a0e73d635f6de5bdeef21de2377b39d018ffcdb70ec8af838fa8098dca825b5",
+      "Weyl": "b9005c69977742d04453aa29b9158e546c843fba7fa0097ee88598f0f57ec499"
+    },
+    "id": "c6905be57c74762151d001eb850ca1aaaa95a1b6631037267118e9cbbea2e47a",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "e099b79230cdf113593fa82a00e2ac7ce99ae678d83259dc6a466b5bf350b826",
+    "sha": "aea3aa5fec4b56c85f06eeecef53d954475377bfca9e50759194e25cfbf6fe5f"
+  },
+  "Barrier": {
+    "deps": {
+      "Profile": "25aa2bf77103d94cecf89bcb6da798cba308f01a7f1f2132781fba056e690382"
+    },
+    "id": "93016ee495c2362a9808a574820db345e52881775444cd4a16a87a596e56d5f6",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "225cc53233c788f56da0e2b5a3b92e45fa3a5852a747b3695d434a899a717c3e",
+    "replayed": "225cc53233c788f56da0e2b5a3b92e45fa3a5852a747b3695d434a899a717c3e",
+    "sha": "70789eeb1af02a72aa7215c275dec046a64bb4c85a85b9dd4e7e55d39ed69136"
+  },
+  "ClosedBounds": {
+    "deps": {
+      "AtlasFilling": "a83d2e2855155383434f40803f72bb47e0d4df6ea5540dde7d17c25eb130337b",
+      "CuspsIndex": "38fde2f458ba787ae8e4e2dcadbddc722f4cfc4f14c9f8c21d5d7b2a857c2742",
+      "GenusGrowth": "89dc64687c235562f49a9b32aba61c82331f442801aed757d559df208c885799",
+      "LocalHecke": "9d933d049417e778fd638794948ca3cfc209140067fee2db21960f37cc737258",
+      "Rellich": "e18179232550e49f5076e257fd868a6b3811f48550571cef39c96b225bf59e6a"
+    },
+    "id": "33a300863d92fd280d0686ef80ef84ecafeec8f4a9d2da5cac994c3b79d3339b",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "865f0987c0f84701fe15b066a0c6ac411cb6a18001fa6cdb423212100bf9cd51",
+    "replayed": "865f0987c0f84701fe15b066a0c6ac411cb6a18001fa6cdb423212100bf9cd51",
+    "sha": "bfd62493f11c356c450122c1beb96d2606f3ef4e7db35fd7e3d4827fc1ca9175"
+  },
+  "Commuting": {
+    "deps": {
+      "CommutingSums": "0dc0480bce742d6e2b1a6b3d66f088a44f7c07a2d528011f985e932817d2b445"
+    },
+    "id": "bdb10c92407dbac7ad21beaf151a1d72b2587c57997db80b4655b3d2857f51c5",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "f86f984fd8b92e499f8514fc3ea5a961bf509d30aa133fc764868ea221e55958",
+    "replayed": "f86f984fd8b92e499f8514fc3ea5a961bf509d30aa133fc764868ea221e55958",
+    "sha": "190cd94e2935fb10e425dd341e0d4717ab7375772a7ea5c0b89feecf7e72c76e"
+  },
+  "CommutingBase": {
+    "deps": {
+      "Diamonds": "6f52f8009520a9e018f9642ecc6d7d2e7637a0dc3599162620858741a8f0ddea"
+    },
+    "id": "abd97dad88e58702b96fefa42ff23dd232b5f18ef7ba4ad335aea9ee40416110",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "94bf0e0bf1d39b4b1351ec52e5fdd5b8f0edd8108e7e6c802aa26ec281fb42a4",
+    "replayed": "94bf0e0bf1d39b4b1351ec52e5fdd5b8f0edd8108e7e6c802aa26ec281fb42a4",
+    "sha": "4df916d61d7c68ea5354875999cd2d3a0010a8aa39e4ce6e2b15f22671c09dce"
+  },
+  "CommutingSums": {
+    "deps": {
+      "CommutingBase": "abd97dad88e58702b96fefa42ff23dd232b5f18ef7ba4ad335aea9ee40416110"
+    },
+    "id": "0dc0480bce742d6e2b1a6b3d66f088a44f7c07a2d528011f985e932817d2b445",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "f37a482c81394a34b43f5c5c5b9b8ae9e14e1f08253665e19831f6beadab9457",
+    "replayed": "f37a482c81394a34b43f5c5c5b9b8ae9e14e1f08253665e19831f6beadab9457",
+    "sha": "cdbe91727266e7d9e3be6dbfceb715b86a45692ffb8a726e78e405c4a28d34fc"
+  },
+  "Comparison": {
+    "deps": {
+      "Barrier": "93016ee495c2362a9808a574820db345e52881775444cd4a16a87a596e56d5f6",
+      "Jets": "6fa61d0c0bdfa4f6d151acaaed325e6ab9cf10e04e4db1ad10d6dc142a2c367f"
+    },
+    "id": "bf6fcd4b47d28071d7cc6a68ebea314d7a9d496d80d37c0431b2166a925141b0",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "f10324eb721b15fb3703ba40422ce897952482d59ad0893eb690b0ff1f562618",
+    "replayed": "f10324eb721b15fb3703ba40422ce897952482d59ad0893eb690b0ff1f562618",
+    "sha": "450889d0bdeef26dd4029d655a5026b090383ae8430f940cb47e264c477ac55f"
+  },
+  "Completion": {
+    "deps": {
+      "Plancherel": "91893ac8157456d5038b7d1a4fe7619abb3dac2e4f07997da90c607bda51a92b"
+    },
+    "id": "b760caf31a63b4721d9a207773870eab574a7682d6134438c0e3c775b1b8a25a",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "1b4e8206b91c3e5e6d77a5602ece723536a0516444e48b47bf6100197d988e05",
+    "replayed": "1b4e8206b91c3e5e6d77a5602ece723536a0516444e48b47bf6100197d988e05",
+    "sha": "e87262b6cefc92905959562a8d837f70ebd0d444e9d2ee9f9e7d86dacf2a3788"
+  },
+  "Consequences": {
+    "deps": {
+      "Area": "2cbb1cf3efca9e921b1fc7ec46d971af916ff09bf54dbb35f458d486a5723fbe",
+      "Forms": "cbb70c2e17d79b4e3930b69c90e0031b0d7becf784d1a6c2c571495e2fa2615e"
+    },
+    "id": "83106f9b25094efc786a42a7b951ee49c292d97c06d33db5fbb6ad8e2e6c0a68",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "66bfe2d66666900aa258cd6eef86df651221e45effe0ebb17931250254e75464",
+    "replayed": "66bfe2d66666900aa258cd6eef86df651221e45effe0ebb17931250254e75464",
+    "sha": "caae961a5996008f88cc9a6b03435142247b04a0d4396b5c136e01e55230d6ef"
+  },
+  "Convergence": {
+    "deps": {
+      "Coordinates": "b7e68e450fd97662aee13d064095342944aa17b5dfe10d3ce919fcfc2f0f3104",
+      "CuspTransfer": "e56f663f93bf530c0826aa49c3e5efd06624d7e54e68349bc7cb97c8c61c54f0"
+    },
+    "id": "fb3ed3785cfedea5c46b7cf950809404dd7cee670922ba0a036fa7b79fefe454",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "f65e2a1cd372f692bdff4258785e6b16bd6a98c78e61e8eb18b193b0c31e45fb",
+    "replayed": "f65e2a1cd372f692bdff4258785e6b16bd6a98c78e61e8eb18b193b0c31e45fb",
+    "sha": "25f0606478a6e5974389133fd26dfd8ccc33e02a5380114f17efab86e26335ef"
+  },
+  "Coordinates": {
+    "deps": {
+      "Primitive": "02ea7bcceaee9b0eed6b64a696b586f5fda035d8b4690c282b80bc9e6ced1fdb"
+    },
+    "id": "b7e68e450fd97662aee13d064095342944aa17b5dfe10d3ce919fcfc2f0f3104",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "380a95cc610556bd12ce1611c7abf73dcbdb6152a09aa24af0f638ec1f0485ef",
+    "replayed": "380a95cc610556bd12ce1611c7abf73dcbdb6152a09aa24af0f638ec1f0485ef",
+    "sha": "0d58b9dae39d3f3eda0a90cfdf28aeca577a389a2fac95652405c5c37aad8e88"
+  },
+  "Curvature": {
+    "deps": {
+      "CurvatureLocal": "34571b86e341f2bd201b2bd1eea8985c44793433c7b6b1a37ec9f4f20857146c"
+    },
+    "id": "5a2a89079efce68026c02922c7d9a19a737cca1336f55e24c25186832ebcc926",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "9dcd577bdba1b548c252a9c5c38b580cbd0927fa178a8e1a845d5d321f3d72a5",
+    "replayed": "9dcd577bdba1b548c252a9c5c38b580cbd0927fa178a8e1a845d5d321f3d72a5",
+    "sha": "e396546a5487fe0c096e871efce443b53205dae536836c90efc85ed747e8b50f"
+  },
+  "CurvatureLocal": {
+    "deps": {
+      "Densities": "4b48819a098233baf3f3668faecc2abf639d5a11c1384c1fe631c5c414a4fa86"
+    },
+    "id": "34571b86e341f2bd201b2bd1eea8985c44793433c7b6b1a37ec9f4f20857146c",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "bb8b4fd4d0b960e6084e2d2aeef2b173c377c3c956bc6995a5609c5f516ec0bb",
+    "replayed": "bb8b4fd4d0b960e6084e2d2aeef2b173c377c3c956bc6995a5609c5f516ec0bb",
+    "sha": "ce34d566504dddacd59641f8a3855affb56c906a31b96ab42516f6afd92cee53"
+  },
+  "CuspEdge": {
+    "deps": {
+      "CuspEdgeBound": "df0f8c4c02f7de3f285ee5ff096cd0483f325f5e39bae9be1f42e5aeb082eceb"
+    },
+    "id": "7f196625e8cce294bd3b430a8bc7f81f3d2fa0405e26733c29e04e28f3cc31d2",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "c1d5a36fa4db43bf5efdb6210a1ab65a38eb3638d5bba945b632d927ac9d1041",
+    "replayed": "c1d5a36fa4db43bf5efdb6210a1ab65a38eb3638d5bba945b632d927ac9d1041",
+    "sha": "0cf4af3fd4145dc977e30979a8b399e5cb9d8eb9969a49352fff1e7a4ecbdd12"
+  },
+  "CuspEdgeBound": {
+    "deps": {
+      "CuspEdgeGradient": "64cb3e13633844414886d35b6dc1173717176ca2d320f7c44a6d05616e7a6f60",
+      "CuspEdgeMoments": "054ab09b7b9dc1431f9c3dcffed86470becec5854f7a239a7a768ee6d79b4ffd"
+    },
+    "id": "df0f8c4c02f7de3f285ee5ff096cd0483f325f5e39bae9be1f42e5aeb082eceb",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "5099ef07a8b9a983d5a506a425b384fe1936656b24a2ae65c2e523064fe16db5",
+    "replayed": "5099ef07a8b9a983d5a506a425b384fe1936656b24a2ae65c2e523064fe16db5",
+    "sha": "be98d0da130b8093d78d4983ba6f11028bf05c118becdc4ec9de86249d017352"
+  },
+  "CuspEdgeGradient": {
+    "deps": {
+      "CuspEdgeHeight": "1027dbcbc8c9dabf89b3613c3728188e917da7edea0e69fd1dbab32be16569aa"
+    },
+    "id": "64cb3e13633844414886d35b6dc1173717176ca2d320f7c44a6d05616e7a6f60",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "12628f2af981a0a293411918f6ca124110269e87dddbdc18b9e1fc648ef5ff62",
+    "replayed": "12628f2af981a0a293411918f6ca124110269e87dddbdc18b9e1fc648ef5ff62",
+    "sha": "5cd868798d29c3f52ff9d2d7dce1a4af4480497c3a8725e4c7029687fe7eb9c6"
+  },
+  "CuspEdgeHeight": {
+    "deps": {
+      "DomainEnergy": "4b328d6497710ae43add15d517e5fb3332de754dd2ebd019b2ea8af2a5ebee9c",
+      "NonemptyTest": "709679d4272ade1261a570c657f047ceadb1bd8434db8a6f1144c43b886a05b4"
+    },
+    "id": "1027dbcbc8c9dabf89b3613c3728188e917da7edea0e69fd1dbab32be16569aa",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "62234d25424d5d93bcaab5be4fd2506aa75898d315948cdcf65af9a016b7a3e5",
+    "replayed": "62234d25424d5d93bcaab5be4fd2506aa75898d315948cdcf65af9a016b7a3e5",
+    "sha": "91a59fcf894c5efd738c3a0a7b53cecb3f8926d91b07a62f0a6151a9c5e4d7e0"
+  },
+  "CuspEdgeMoments": {
+    "deps": {
+      "CuspEdgeHeight": "1027dbcbc8c9dabf89b3613c3728188e917da7edea0e69fd1dbab32be16569aa"
+    },
+    "id": "054ab09b7b9dc1431f9c3dcffed86470becec5854f7a239a7a768ee6d79b4ffd",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "a65177b49dd5832a32d56c8a1feab57ceb3363b0b8f33c2bca91df1a2448015a",
+    "replayed": "a65177b49dd5832a32d56c8a1feab57ceb3363b0b8f33c2bca91df1a2448015a",
+    "sha": "e15d7538e272b0c0eff502cedab322e7d1d49e1419dd8bb7eb92ce714ea62760"
+  },
+  "CuspGeometry": {
+    "deps": {
+      "SeriesData": "c58bc21a26baa9d2ac8a8ee6a3d591c9eb82cc4515a6e6c06c596c01fa4751ae"
+    },
+    "id": "56e35baca76c1b4ec67ff5af0a75ff510f58462a2558b9922494f9890ca4e408",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "b6fc2c98f312d4a5a45007a0c40fcb4adf20ab06ed695b5c3e1e613ca22378f6",
+    "replayed": "b6fc2c98f312d4a5a45007a0c40fcb4adf20ab06ed695b5c3e1e613ca22378f6",
+    "sha": "ddc10ed9eabf1e0a8b04aa17db479d6483c46e711a4c8a822d94480247ebd54c"
+  },
+  "CuspTransfer": {
+    "deps": {
+      "Triangles": "62b5c89709e089aa657a3e8f58abc7cfa82bc4a8aaec5c68b5c1112a74e661fd"
+    },
+    "id": "e56f663f93bf530c0826aa49c3e5efd06624d7e54e68349bc7cb97c8c61c54f0",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "40c0297147fd3bf3a94fabd356a5ce223c2333c01fefc361efe3c848408cf7ef",
+    "replayed": "40c0297147fd3bf3a94fabd356a5ce223c2333c01fefc361efe3c848408cf7ef",
+    "sha": "4e40602bf4dfb72334b37fbd15d6797908e49dc184ccd41d22f50be45fec365d"
+  },
+  "CuspsIndex": {
+    "deps": {
+      "CuspsIndexFree": "868c84119a0987b43220b84387205dfe1ea8f1225b2a06883deab1b1c4ed65cd",
+      "CuspsIndexScaling": "16206396c0e6962722bb8ecc65bbd4831ae26ba86a299dbb7bbe2c439e889458",
+      "DomainQuotient": "80658c30b719f40cd15f858c5afb34f4c45ced0babe5daa2a8e3bcd36311e517",
+      "GenusGrowthIntegral": "92f27d75a5f3aab56d025ebffaf51428be90b69c2b3c46e86d2efd3ac55395c8"
+    },
+    "id": "38fde2f458ba787ae8e4e2dcadbddc722f4cfc4f14c9f8c21d5d7b2a857c2742",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "b335a2d127ec8620c94b03930d9e819e8ca2be1036428d0012b27fb2c8b7ce1b",
+    "replayed": "b335a2d127ec8620c94b03930d9e819e8ca2be1036428d0012b27fb2c8b7ce1b",
+    "sha": "c597b6aa75b537235b09d24abaecb20ba766cd290715920818f8effccf42ff6f"
+  },
+  "CuspsIndexFree": {
+    "deps": {
+      "DomainIndex": "181c93b8c031287ffa0923051c75b2c2bb86bf97973b3b69e2687a5ea053b5f1"
+    },
+    "id": "868c84119a0987b43220b84387205dfe1ea8f1225b2a06883deab1b1c4ed65cd",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "d6d7dc800cabfec95a26f8f550a7948cef7d8dd629b7f89352197526f0a7d401",
+    "replayed": "d6d7dc800cabfec95a26f8f550a7948cef7d8dd629b7f89352197526f0a7d401",
+    "sha": "1688a79504de0a13ada24f96e09e094d2fb740dd0fa5346900e044dd18f2ff6b"
+  },
+  "CuspsIndexOrbits": {
+    "deps": {
+      "CuspsIndexWidth": "ed57e80fd4935a0101ad33c3260f5dd20c060897144662c3031f8c17eea65e46"
+    },
+    "id": "01aaba6340e3a481987e83741ae74f94002aace6cb047ab2eb429ed42695cb54",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "a30b060d0c2fd8cff3e1ac19d1d8d8042ade11677607b6d41bb99152d1eb2ae3",
+    "replayed": "a30b060d0c2fd8cff3e1ac19d1d8d8042ade11677607b6d41bb99152d1eb2ae3",
+    "sha": "cf90f192b9374e999db5916527338a0c3627d36015aa049088fdd89f7a5fef01"
+  },
+  "CuspsIndexScaling": {
+    "deps": {
+      "CuspsIndexOrbits": "01aaba6340e3a481987e83741ae74f94002aace6cb047ab2eb429ed42695cb54"
+    },
+    "id": "16206396c0e6962722bb8ecc65bbd4831ae26ba86a299dbb7bbe2c439e889458",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "f157d15aed69a37c6af6f194d1785992031b5e9a41c29ea4c00785949476cdc5",
+    "replayed": "f157d15aed69a37c6af6f194d1785992031b5e9a41c29ea4c00785949476cdc5",
+    "sha": "cf795f8e4d8e1aef68bbab0f78e44505eef0504f6dd4a94ae6b30f775fbc3613"
+  },
+  "CuspsIndexWidth": {
+    "deps": {
+      "DomainIndex": "181c93b8c031287ffa0923051c75b2c2bb86bf97973b3b69e2687a5ea053b5f1"
+    },
+    "id": "ed57e80fd4935a0101ad33c3260f5dd20c060897144662c3031f8c17eea65e46",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "f12d755448eb7f5656c1c3f21b005dbc3d1b0e6a2b981a19324e4ab775bccc18",
+    "replayed": "f12d755448eb7f5656c1c3f21b005dbc3d1b0e6a2b981a19324e4ab775bccc18",
+    "sha": "eb42d16e2e14a09adf1dc3b945c41a7550ae479b7da8e2d0610e93cd96d7a459"
+  },
+  "Densities": {
+    "deps": {
+      "Gauge": "b574993d87e4d42e4b3ef611bf802dc708dc47fcff102c75ba2d20842765e787"
+    },
+    "id": "4b48819a098233baf3f3668faecc2abf639d5a11c1384c1fe631c5c414a4fa86",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "27c092f8b34aa39fe07ed2b4bcdfee1b08b3a17d31900e58af7fe8fe957b61bb",
+    "replayed": "27c092f8b34aa39fe07ed2b4bcdfee1b08b3a17d31900e58af7fe8fe957b61bb",
+    "sha": "d24e04775e6e6c7638876ae2fffb54b27220422329a8697c5c5b6845ccf88919"
+  },
+  "Diamonds": {
+    "deps": {
+      "CuspTransfer": "e56f663f93bf530c0826aa49c3e5efd06624d7e54e68349bc7cb97c8c61c54f0"
+    },
+    "id": "6f52f8009520a9e018f9642ecc6d7d2e7637a0dc3599162620858741a8f0ddea",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "4f9b981438f417ebe18d637326a7f0836ee6db533cf937c24f747d14ec00874f",
+    "replayed": "4f9b981438f417ebe18d637326a7f0836ee6db533cf937c24f747d14ec00874f",
+    "sha": "f83c04a46a581dbaed8eca654c525629f53e759496be6db45a77f53ef27f1a18"
+  },
+  "Dilation": {
+    "deps": {
+      "Hecke": "1bb28a70a5455b30c39785a710c953be7deac60a5297af51dc48553cc08146e6"
+    },
+    "id": "10639a47ac7dbfac08992cd9340aae53d68892f5e36998d466644e261dc8feb8",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "57ac45bba482263115487a31a44a6e05c3ac3a54838a0bc9a83a3aaad421ba78",
+    "replayed": "57ac45bba482263115487a31a44a6e05c3ac3a54838a0bc9a83a3aaad421ba78",
+    "sha": "9e46ac423d9aa7163367c9490301a6b8d1c51e5092e26a5c1558beb9f1456e18"
+  },
+  "Disk": {
+    "deps": {
+      "CuspTransfer": "e56f663f93bf530c0826aa49c3e5efd06624d7e54e68349bc7cb97c8c61c54f0"
+    },
+    "id": "6a500e24173a32d1d44d987609f7732b4010d3672199d7394fea7c26dfd86fd6",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "368dccbdbb92e9c7140b6e141c5795bb7808418b62107ee8a41f80a6d0c4b1bf",
+    "replayed": "368dccbdbb92e9c7140b6e141c5795bb7808418b62107ee8a41f80a6d0c4b1bf",
+    "sha": "33c2dd795e4cc81a1f6172ac393903c0faf09fd7d5444dd4729ef51d692a711c"
+  },
+  "Displacement": {
+    "deps": {
+      "LargeTrace": "5db854e47eccd23f1ff20648772164fc7c0815a4fe5e69fc719f6a3f68dd4b9b"
+    },
+    "id": "7fab8f986b0ddf5598a4a7a50a89606ed9cfd0735541f1f9e8d7d904563b65de",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "139ff6abeaa0a678f1f00ea71509a3b7680bb71033be2cb1cbebf126a691862a",
+    "replayed": "139ff6abeaa0a678f1f00ea71509a3b7680bb71033be2cb1cbebf126a691862a",
+    "sha": "b17fe66d475c40d12f6eb4360f9748b2c3bfa0dc2211d5b39269a535f44259ed"
+  },
+  "Domain": {
+    "deps": {
+      "DomainBoundary": "04951e037da4402016c6b756d300225495729f5f534f507423d554f447ae56ba",
+      "DomainIndex": "181c93b8c031287ffa0923051c75b2c2bb86bf97973b3b69e2687a5ea053b5f1"
+    },
+    "id": "4bfd14f47084f02d9d555232976321398f10a39378294cf1a94be713b65e1f26",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "9909393b715d47a62be039073f7d3123caf53da6db65fc3d82b7ba9a7267180b",
+    "replayed": "9909393b715d47a62be039073f7d3123caf53da6db65fc3d82b7ba9a7267180b",
+    "sha": "7cdc432623fa664955f66c74bfdaee5c684957b07031d395d6955094c0d0cf6c"
+  },
+  "DomainBoundary": {
+    "deps": {
+      "Tiles": "fa8ea0c90034ecd70487e6615e0d362329968e58518e48f859acc7ede7e1c8d6"
+    },
+    "id": "04951e037da4402016c6b756d300225495729f5f534f507423d554f447ae56ba",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "ebdb394b3cfdc9c865707ed0f227b99cc91282b7938736cfc51a4bf0a8aa1095",
+    "replayed": "ebdb394b3cfdc9c865707ed0f227b99cc91282b7938736cfc51a4bf0a8aa1095",
+    "sha": "4d210fe95cc323dc4151bb8579c16bd1eb0ed7cd96f2399463bd1a1ba3704500"
+  },
+  "DomainCuspDeriv": {
+    "deps": {
+      "Atlas": "3f4cf941101472ec04eda79e8659f1e119bcd7f5ed71f063acd5d8a8c63f522b",
+      "CuspEdgeGradient": "64cb3e13633844414886d35b6dc1173717176ca2d320f7c44a6d05616e7a6f60"
+    },
+    "id": "9582617db06235c5d9957e321bd953e64bd9c89d0a5a370bfa24937ae277d5b7",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "efc0bcdcb29ba955cf35a2f1932f713af9e2c22974a19a0d4d6ee30396971bb5",
+    "replayed": "efc0bcdcb29ba955cf35a2f1932f713af9e2c22974a19a0d4d6ee30396971bb5",
+    "sha": "b9753d9287e1b8509ba7160eaf2ec138062548f8efd7e799b7c6f5973e3f9593"
+  },
+  "DomainEnergy": {
+    "deps": {
+      "Domain": "4bfd14f47084f02d9d555232976321398f10a39378294cf1a94be713b65e1f26",
+      "Forms": "cbb70c2e17d79b4e3930b69c90e0031b0d7becf784d1a6c2c571495e2fa2615e"
+    },
+    "id": "4b328d6497710ae43add15d517e5fb3332de754dd2ebd019b2ea8af2a5ebee9c",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "fa476276a2f68279b8e19c429a9f0ca129e03d128ada60ad6b4a1fbc334b46a3",
+    "replayed": "fa476276a2f68279b8e19c429a9f0ca129e03d128ada60ad6b4a1fbc334b46a3",
+    "sha": "9299711a740754d1a8d96c571db8e6c4391b2c50402879b08c043fa4ca980396"
+  },
+  "DomainGap": {
+    "deps": {
+      "Area": "2cbb1cf3efca9e921b1fc7ec46d971af916ff09bf54dbb35f458d486a5723fbe",
+      "DomainEnergy": "4b328d6497710ae43add15d517e5fb3332de754dd2ebd019b2ea8af2a5ebee9c"
+    },
+    "id": "addfd07e693edcff3b780279c3f4c6226746b3b67fb77a7ef393a4ecfbb9e84e",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "844b134b0524e2487648cf9ff793a1c7b9e0131001037f6a619e68e86941a5eb",
+    "replayed": "844b134b0524e2487648cf9ff793a1c7b9e0131001037f6a619e68e86941a5eb",
+    "sha": "78dc976737116147c364dcb27ffddd139d6c9629d7b93b12b232542dc4e38083"
+  },
+  "DomainIndex": {
+    "deps": {
+      "Tiles": "fa8ea0c90034ecd70487e6615e0d362329968e58518e48f859acc7ede7e1c8d6"
+    },
+    "id": "181c93b8c031287ffa0923051c75b2c2bb86bf97973b3b69e2687a5ea053b5f1",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "0d7d01ad3be9cacf24f0101fd18b8e9c60ab105c17df8ee64debbd27cf9d55bf",
+    "replayed": "0d7d01ad3be9cacf24f0101fd18b8e9c60ab105c17df8ee64debbd27cf9d55bf",
+    "sha": "d9dacdb4f121372317b81d4f01e5f9655b7af385e435645ddc351e2b555ca0fc"
+  },
+  "DomainMass": {
+    "deps": {
+      "DomainCuspDeriv": "9582617db06235c5d9957e321bd953e64bd9c89d0a5a370bfa24937ae277d5b7"
+    },
+    "id": "33992df579375bc94c351ddd67f94b98efa129f484f7eae5f61cd841fb27d8e9",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "b85fb8c4e22a907451e937e00cef447020238e6b695e94d321aac52dfd58d830",
+    "replayed": "b85fb8c4e22a907451e937e00cef447020238e6b695e94d321aac52dfd58d830",
+    "sha": "7df38e3e3484a3f64b67371f570e4f863356b662f1d4a9369c7ff6c5d2fd8821"
+  },
+  "DomainQuotient": {
+    "deps": {
+      "DomainGap": "addfd07e693edcff3b780279c3f4c6226746b3b67fb77a7ef393a4ecfbb9e84e",
+      "DomainVolume": "d6b72972d6400a79a818d2a107c2759fe3f106203fcb1fb76e238346f320394c",
+      "ModularIndex": "dfec9c128ac3993da57424622a4b14695df32d35a4d90d291bd097c21c6f6b78"
+    },
+    "id": "80658c30b719f40cd15f858c5afb34f4c45ced0babe5daa2a8e3bcd36311e517",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "21b43bcda7124fe598a40bb940cd7526e72d405572adb18280075158c1537239",
+    "replayed": "21b43bcda7124fe598a40bb940cd7526e72d405572adb18280075158c1537239",
+    "sha": "dbc62c067ae13f4104ace6d88e459f167e8829e9e39c5c516f2c19ff94273f93"
+  },
+  "DomainVolume": {
+    "deps": {
+      "Domain": "4bfd14f47084f02d9d555232976321398f10a39378294cf1a94be713b65e1f26"
+    },
+    "id": "d6b72972d6400a79a818d2a107c2759fe3f106203fcb1fb76e238346f320394c",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "c2605eebffd71f0df009b779729a9fffbbd60f112a890bdb310eef1b44cfafb3",
+    "replayed": "c2605eebffd71f0df009b779729a9fffbbd60f112a890bdb310eef1b44cfafb3",
+    "sha": "1ce1f4dad8a0630037dd2dfa413d0fd896c76366e733dd0f97d5372ba249b80c"
+  },
+  "Filling": {
+    "deps": {
+      "NonemptyTest": "709679d4272ade1261a570c657f047ceadb1bd8434db8a6f1144c43b886a05b4"
+    },
+    "id": "c29b8721c8389e4605e6f2e977f99ed6c578ad64e21ac042b97e621907af8fb2",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "530ae9bc4837cd527599ccc62101041854ea383dee9eb6e0709170662ce715d5",
+    "replayed": "530ae9bc4837cd527599ccc62101041854ea383dee9eb6e0709170662ce715d5",
+    "sha": "08cb415a0071ab769ee99f69068524d39dc1185f0aef4c25a27dda1964d444cd"
+  },
+  "FiniteCusp": {
+    "deps": {
+      "FiniteCuspTail": "4bd69250aad0290e543b5f4cdafc842a19a48473544267010883bbc1a2721b9d",
+      "Interior": "f8a443672950daa81a97cf3fa3ebd1bd3f5d2a1ce38bda9dbd67161cc26e3fb2",
+      "TwistedHecke": "d0be4fb32221fe6a6c575f8bf7cb30e6e9b3987f865bcd285a658587df3186c2"
+    },
+    "id": "8013aa3f9496afb209a93d46882330b3f8675eff4890a759c3e3b0b7b0c5cd79",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "7fd260dd8eeb7b2f5831830ccab9a0166242f09d17cfb9c005b167c6a9daf76c",
+    "replayed": "7fd260dd8eeb7b2f5831830ccab9a0166242f09d17cfb9c005b167c6a9daf76c",
+    "sha": "53e3e23119c4573b135eb722db9e91aa63cbebde9027421f5640dd804ce3fb6c"
+  },
+  "FiniteCuspBase": {
+    "deps": {
+      "Dilation": "10639a47ac7dbfac08992cd9340aae53d68892f5e36998d466644e261dc8feb8"
+    },
+    "id": "fc6ca0a6a90d7f7d9c09c982508cfa6fe9bb14fd0f7cbaf8b5f247cd5233902e",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "5527f6d20ca8b9b19e1ae841c76cb2af8add1b5177edbbb1acff51d2b1f56892",
+    "replayed": "5527f6d20ca8b9b19e1ae841c76cb2af8add1b5177edbbb1acff51d2b1f56892",
+    "sha": "f1a8cd838a9a7e045c97e8ebb3240567059b5089d301890c2c40bc2cca6701d7"
+  },
+  "FiniteCuspTail": {
+    "deps": {
+      "FiniteCuspTransport": "acc51e986c2a1de522cf4fcea1c62eceeef6a873795f978084261f72a5e27040",
+      "TwistedFinite": "ade44559f8ade404208080058b8d304e966d8cda0121dd57a8c07e39f6bbf813"
+    },
+    "id": "4bd69250aad0290e543b5f4cdafc842a19a48473544267010883bbc1a2721b9d",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "382861c11e57805a89b1f686e04e463765101dc7cdb606304d8da830fa2434a1",
+    "replayed": "382861c11e57805a89b1f686e04e463765101dc7cdb606304d8da830fa2434a1",
+    "sha": "934ec7c620b6c47192ec96ad829f9aa030d164472c4e6b19e9696dfb0745a5ca"
+  },
+  "FiniteCuspTransport": {
+    "deps": {
+      "FiniteCuspBase": "fc6ca0a6a90d7f7d9c09c982508cfa6fe9bb14fd0f7cbaf8b5f247cd5233902e",
+      "SlashPull": "b41aa5b9c8f53517af979662bc2d12ed91eae38aa282f8bfe1fc13506a9a7e83"
+    },
+    "id": "acc51e986c2a1de522cf4fcea1c62eceeef6a873795f978084261f72a5e27040",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "6984fa86cb578fec185abb51defa953b9e049293c40366f4b504296903fdbf17",
+    "replayed": "6984fa86cb578fec185abb51defa953b9e049293c40366f4b504296903fdbf17",
+    "sha": "775150822b0572f1dbe7a1c591fa3620cb5b81c5cae4e9de50f91ce21320f77e"
+  },
+  "Forms": {
+    "deps": {
+      "Tiles": "fa8ea0c90034ecd70487e6615e0d362329968e58518e48f859acc7ede7e1c8d6"
+    },
+    "id": "cbb70c2e17d79b4e3930b69c90e0031b0d7becf784d1a6c2c571495e2fa2615e",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "83df38a8291be20527a023fc0f6b1db2b282483633637fc237bb1a8575ba57c9",
+    "replayed": "83df38a8291be20527a023fc0f6b1db2b282483633637fc237bb1a8575ba57c9",
+    "sha": "7e12b4adaf5deff9d2eb6276becbd01579e10bf1b4c27684e8bae18a21507801"
+  },
+  "Fricke": {
+    "deps": {
+      "FrickeAction": "195c9f10c436681b1b35a09af1a9c845fd7db8f1a1dd241df979e74254d36223",
+      "SlashPull": "b41aa5b9c8f53517af979662bc2d12ed91eae38aa282f8bfe1fc13506a9a7e83"
+    },
+    "id": "c97c669ce803ff5b48505b1fcfc9b9e0cdcec673c361f8ea4723eae6920892c7",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "a1e3c2406220db883de6dd18f8a2294158ff9acc802a81a216e48eda6e34a9f4",
+    "replayed": "a1e3c2406220db883de6dd18f8a2294158ff9acc802a81a216e48eda6e34a9f4",
+    "sha": "a7d4259277791eb8cd462d5bcc92cf00d93fe64d333b7e92fb66d1127d5ca898"
+  },
+  "FrickeAction": {
+    "deps": {
+      "FrickeBase": "189e62b7ad4bc1caac35c93ac5d53d1e222c91daf67fab874cc3391415f13e43"
+    },
+    "id": "195c9f10c436681b1b35a09af1a9c845fd7db8f1a1dd241df979e74254d36223",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "9a041eca6ddff1b631ba96fdf7922be7d403c4f9939b0d14f7ca0e7b7d1fbe56",
+    "replayed": "9a041eca6ddff1b631ba96fdf7922be7d403c4f9939b0d14f7ca0e7b7d1fbe56",
+    "sha": "d1af7d1065f7abdfcef1e2449f0d9ac3d968874548a3f897bbc6fd8c49b918be"
+  },
+  "FrickeBase": {
+    "deps": {
+      "Dilation": "10639a47ac7dbfac08992cd9340aae53d68892f5e36998d466644e261dc8feb8",
+      "Maass": "6e51d3b8d1726d5c025d47af646532a510329f8060ef268b022c00abdc0ffa80"
+    },
+    "id": "189e62b7ad4bc1caac35c93ac5d53d1e222c91daf67fab874cc3391415f13e43",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "8edaf944e5c79f0191a4ec409bd62dc8d648ef3fd39d717de2923cbb38273c1d",
+    "replayed": "8edaf944e5c79f0191a4ec409bd62dc8d648ef3fd39d717de2923cbb38273c1d",
+    "sha": "45f40de56c60e9417888cf62a5a219faa8d9dac4c879711890c76cdc533fe4c6"
+  },
+  "Gauge": {
+    "deps": {
+      "Orbifold": "529738c58f42ab51fab3e6437a6ee52eccde5690659e36636d1e5527ac45adb1"
+    },
+    "id": "b574993d87e4d42e4b3ef611bf802dc708dc47fcff102c75ba2d20842765e787",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "b2a5276af7b500bef197ad88747831b49822067e1c2a91ed6d0e2cbb0b4da9b7",
+    "replayed": "b2a5276af7b500bef197ad88747831b49822067e1c2a91ed6d0e2cbb0b4da9b7",
+    "sha": "658233845886b4004d3936f293179630371f9c26d584604690305a06c697a720"
+  },
+  "GenusGrowth": {
+    "deps": {
+      "GenusGrowthIntegral": "92f27d75a5f3aab56d025ebffaf51428be90b69c2b3c46e86d2efd3ac55395c8",
+      "RankinConsequences": "9325d7430626bb16a26dc3f5481551b27b4d3fd716e6d0d806a5b99f9ac92a46"
+    },
+    "id": "89dc64687c235562f49a9b32aba61c82331f442801aed757d559df208c885799",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "6ef530ebb056aa598a12b2f64643fe6a1bca2712159213f77791aa74b14b2839",
+    "replayed": "6ef530ebb056aa598a12b2f64643fe6a1bca2712159213f77791aa74b14b2839",
+    "sha": "f4f4b68d23c79f71b7b4e53e07266f9bb20128c54cfea8d6ba650fb183242575"
+  },
+  "GenusGrowthBase": {
+    "deps": {
+      "ModularIndex": "dfec9c128ac3993da57424622a4b14695df32d35a4d90d291bd097c21c6f6b78"
+    },
+    "id": "5cbae4e92dcd28766d50906ba8c4f8cbc7bdebb32e04b7829661f4649257924e",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "f349e4187964358a0c56f43e8bc000e655c864f399d3c6074d58a1d36f8f2941",
+    "replayed": "f349e4187964358a0c56f43e8bc000e655c864f399d3c6074d58a1d36f8f2941",
+    "sha": "fde393d32c2ea17a3accc1069dbe9b4bd52e916916e0cf80d03fb8b4eb4d79c6"
+  },
+  "GenusGrowthIntegral": {
+    "deps": {
+      "GenusGrowthBase": "5cbae4e92dcd28766d50906ba8c4f8cbc7bdebb32e04b7829661f4649257924e"
+    },
+    "id": "92f27d75a5f3aab56d025ebffaf51428be90b69c2b3c46e86d2efd3ac55395c8",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "4a8d2330a46873e636617467ecb4d3b4da1e881407e7e420affb7a001dfa19c0",
+    "replayed": "4a8d2330a46873e636617467ecb4d3b4da1e881407e7e420affb7a001dfa19c0",
+    "sha": "e273a380dd2a5b4c66f1aa6f67a655dedf46493bdd354140033739af5b7570d2"
+  },
+  "Geometry": {
+    "deps": {
+      "LocalArithmetic": "fca25b6c91f2b88ce2b1bead8a3913cbc745043126fcdc66078e0847ec305506",
+      "Maass": "6e51d3b8d1726d5c025d47af646532a510329f8060ef268b022c00abdc0ffa80"
+    },
+    "id": "3d0548e580da6a1aabe3ffa943e8c8d836b3c1b13e7626782e1a0fb61e965dce",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "81e7149fb0a52ef4a85a7d7ee3bc9cd8b2d96c53bb1097627be63133e95e5a1d",
+    "replayed": "81e7149fb0a52ef4a85a7d7ee3bc9cd8b2d96c53bb1097627be63133e95e5a1d",
+    "sha": "c0843ca46b05ccacd3797ad15b8135056c0c63cbb1dd5115e664bc10c54f59fc"
+  },
+  "Gradient": {
+    "deps": {
+      "Step": "84d2e7f78e8d20661860077b1ad20dd37eea8c47767f16a0978a03641d19f031"
+    },
+    "id": "bf755202e4b1c38d6fa58cc88938b7c012966caac37e1ff1a2ca78371cb4d2c1",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "9acc4e7b7d59764350b6ba88b1b066d4994f16a32eebb8e50bb55e56311af12f",
+    "replayed": "9acc4e7b7d59764350b6ba88b1b066d4994f16a32eebb8e50bb55e56311af12f",
+    "sha": "60ed3170ba0e4d411bd4845ca550bb9a5b7cff34388edca59cc27223d95d728c"
+  },
+  "Hecke": {
+    "deps": {},
+    "id": "1bb28a70a5455b30c39785a710c953be7deac60a5297af51dc48553cc08146e6",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "4fee1d57aac94ef0be093f74d0e063d8ebdf718f69bd7eb24a510052a50918c9",
+    "replayed": "4fee1d57aac94ef0be093f74d0e063d8ebdf718f69bd7eb24a510052a50918c9",
+    "sha": "92964e21dec8b03a0a31ac65b5ab1687f68e3c533364a00e77725aeae7634be8"
+  },
+  "HexOrbit": {
+    "deps": {
+      "RankinValue": "39c9fdc22e027f9b5cde5362fa9b69ea98a7a2f7b195ba218470f951729cceba"
+    },
+    "id": "f7cb5510f56763135328aa454a04f7ec2f7f59215d597c5d1a35451912ff8194",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "845d6ce61f8d08f8bc391bdbdbe4ef185b46db865d0c491ce0bb3abc7ba8eb80",
+    "replayed": "845d6ce61f8d08f8bc391bdbdbe4ef185b46db865d0c491ce0bb3abc7ba8eb80",
+    "sha": "59d6ab752d851a5bf8f6e9c717e206fd61ce709efa76f2b1e460dfcd28150f52"
+  },
+  "HilbertConstruction": {
+    "deps": {
+      "AOrderExistence": "87408efa0e618f91970c8d33ff7a165250f3f0f1660298fbbb4706f112a00be8",
+      "AOrderOdd": "8a5a669c653c1df903d51927db568e55519ecc8cad2f6d5c3af0323b90d19308",
+      "HilbertPrime": "30829df09163b2142ddd8d56d60fb5fa3fe2f278d42ccf516374172f25a8ad0c",
+      "LocalArithmetic": "fca25b6c91f2b88ce2b1bead8a3913cbc745043126fcdc66078e0847ec305506",
+      "QTwo": "364c0690ddf8b6017a54e5f6eb664e0d1c7e0cc5204325c054522de4cd63556c"
+    },
+    "id": "4e38d9ef9b0efb5b075f4ccd724a0a5ddd1ef0032875e5b553e68d4f67bbf8ed",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "74866348820063239617f7e0483a85834a74140485e007263282d3eaa94a48e7",
+    "replayed": "74866348820063239617f7e0483a85834a74140485e007263282d3eaa94a48e7",
+    "sha": "c385a52e89d4b9a567bac921eac864159e19e429714c2cb36a0b6d0007a04a2e"
+  },
+  "HilbertPrime": {
+    "deps": {},
+    "id": "30829df09163b2142ddd8d56d60fb5fa3fe2f278d42ccf516374172f25a8ad0c",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "9ac6bcc6af1fdff5cdbe1139d136f45a9340c0eee279131fc125c0833ceeaa9c",
+    "replayed": "9ac6bcc6af1fdff5cdbe1139d136f45a9340c0eee279131fc125c0833ceeaa9c",
+    "sha": "555ae2aabed356da552fb9ae5146580688c77ca3c5c12c0e3612d67a1df42b54"
+  },
+  "Infimum": {
+    "deps": {
+      "Jets": "6fa61d0c0bdfa4f6d151acaaed325e6ab9cf10e04e4db1ad10d6dc142a2c367f",
+      "Variational": "ae7bea8343c529497685b535077cd0ae2a057ec787205ed02fdec0ba69d093fd"
+    },
+    "id": "98cbd77a637dd217e30b00fc1c03fc033d5cadb17892f3fe30b1780e93cdaf15",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "1dcaa3afc257f15d0f5841bdc2c627bdf04379c17db84e291317e0482b1d9737",
+    "replayed": "1dcaa3afc257f15d0f5841bdc2c627bdf04379c17db84e291317e0482b1d9737",
+    "sha": "6de5a4e8356e969aea52c0924d113fa8e0988f8570138a2c4034142a6b3ec6ff"
+  },
+  "Interface": {
+    "deps": {
+      "InterfaceHecke": "416a78d08e7a9da7b9393ae1b2d5a8b2f2288b837c602dd29bfbd379d78785c9"
+    },
+    "id": "6b31be18bb098e3499d33000d26ef9cfae0a384c02f1448ca7234f09cacbc18d",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "8b72e0b7a816544cc9976e2243b7809a23395baa17730da63d3c53d8c27763e5",
+    "replayed": "8b72e0b7a816544cc9976e2243b7809a23395baa17730da63d3c53d8c27763e5",
+    "sha": "64dc0434bbf6c6950550d30a052b202f6a768b2197f84e2ee9c92b33a8425e55"
+  },
+  "InterfaceCore": {
+    "deps": {
+      "CuspTransfer": "e56f663f93bf530c0826aa49c3e5efd06624d7e54e68349bc7cb97c8c61c54f0",
+      "Maass": "6e51d3b8d1726d5c025d47af646532a510329f8060ef268b022c00abdc0ffa80"
+    },
+    "id": "71c8aea3994788798124b85b8b9a506479c7f499cba033429181a3592789c41f",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "ae61575e31d584d0443c2c9553bd94c3b4516785416ea8c5b2c57de0c9d425be",
+    "replayed": "ae61575e31d584d0443c2c9553bd94c3b4516785416ea8c5b2c57de0c9d425be",
+    "sha": "3fd66b5ad79dd6715e9a8c2ea84d41a754961a021108a74c0b17e61cd839a49f"
+  },
+  "InterfaceCusp": {
+    "deps": {
+      "InterfaceCore": "71c8aea3994788798124b85b8b9a506479c7f499cba033429181a3592789c41f"
+    },
+    "id": "be0624ca53ff2548645b28dd11d8704073fd41d6a848c8324b4b8a93ab2127cd",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "af400da4f0b725bf096ebe42b66ca103271b70aa207467c4ecee8735855e764a",
+    "replayed": "af400da4f0b725bf096ebe42b66ca103271b70aa207467c4ecee8735855e764a",
+    "sha": "207772ed75681e631ca1f43d8ab853014bfe30fe3ab4bd47017774062581a95d"
+  },
+  "InterfaceHecke": {
+    "deps": {
+      "InterfaceCusp": "be0624ca53ff2548645b28dd11d8704073fd41d6a848c8324b4b8a93ab2127cd"
+    },
+    "id": "416a78d08e7a9da7b9393ae1b2d5a8b2f2288b837c602dd29bfbd379d78785c9",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "fef8e5cf43988dc07d912c3c3a152089aab6f834cf6c752af22a2ecff306ce52",
+    "replayed": "fef8e5cf43988dc07d912c3c3a152089aab6f834cf6c752af22a2ecff306ce52",
+    "sha": "c7d3ee9ef9199f36270fe99936fcb1dbb20b14df5bd8ac304f73532f2dd389c0"
+  },
+  "Interior": {
+    "deps": {
+      "InteriorDisk": "2aefc6c98b096447357f09c32ebc774407dd2623ac8e9b2d20437b428e9e1a27"
+    },
+    "id": "f8a443672950daa81a97cf3fa3ebd1bd3f5d2a1ce38bda9dbd67161cc26e3fb2",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "51e880aeb3cd069faa0b6e66615ed58f4c757f2eb96ed8fc7ce7bfe538bd191f",
+    "replayed": "51e880aeb3cd069faa0b6e66615ed58f4c757f2eb96ed8fc7ce7bfe538bd191f",
+    "sha": "03d6bd98aac67e607391b43d73a142a8cedf801aa672bf81ae6ccffbbfb95129"
+  },
+  "InteriorDisk": {
+    "deps": {
+      "InteriorMaximum": "d57f32b4a38a8439751e3b143d357a18bf4c7ae78a2d9cdf87a787022dab0287"
+    },
+    "id": "2aefc6c98b096447357f09c32ebc774407dd2623ac8e9b2d20437b428e9e1a27",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "ddc905858c9207cfd7ad894b33471a9d95dbbf9448d9bc8080a52aa0d7dc4266",
+    "replayed": "ddc905858c9207cfd7ad894b33471a9d95dbbf9448d9bc8080a52aa0d7dc4266",
+    "sha": "68c9b98dee260c3bdb830778ddd1d660d6b13691965e35ed5cc3883a2b45c913"
+  },
+  "InteriorLines": {
+    "deps": {
+      "FiniteCuspBase": "fc6ca0a6a90d7f7d9c09c982508cfa6fe9bb14fd0f7cbaf8b5f247cd5233902e",
+      "Jets": "6fa61d0c0bdfa4f6d151acaaed325e6ab9cf10e04e4db1ad10d6dc142a2c367f"
+    },
+    "id": "b71c93d9623ace79310a77ba741295f59236ec3f72e2568e713aaeb19b4da427",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "184ad955f91e3265e78472a865e69f9c09f2a0aaa928433ab12783218d469a48",
+    "replayed": "184ad955f91e3265e78472a865e69f9c09f2a0aaa928433ab12783218d469a48",
+    "sha": "471929519003931a52137bb854f521934b68f538bcc2f3159894651b6993e9ee"
+  },
+  "InteriorMaximum": {
+    "deps": {
+      "InteriorLines": "b71c93d9623ace79310a77ba741295f59236ec3f72e2568e713aaeb19b4da427"
+    },
+    "id": "d57f32b4a38a8439751e3b143d357a18bf4c7ae78a2d9cdf87a787022dab0287",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "20983467215f9aa56be73fe17350bb74a7783ea71140b6b9cb20d299e9042287",
+    "replayed": "20983467215f9aa56be73fe17350bb74a7783ea71140b6b9cb20d299e9042287",
+    "sha": "afacf5ee77d2ac442bcb5e841cfe5fe9fa64dad0aa0e1c7291d6629082f43ffd"
+  },
+  "Invariance": {
+    "deps": {
+      "CuspTransfer": "e56f663f93bf530c0826aa49c3e5efd06624d7e54e68349bc7cb97c8c61c54f0",
+      "Signs": "5f0e2eb0a492439101093eeb083fbd62310f89d08195ab3ea3386c30662f2617"
+    },
+    "id": "26ec697dde0d0615deb40855de89afd675e774de8bceb718b9e6275cdc23bb16",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "e30bdb8a360f7d567781d9dafb160e5912569a0074bf7c010cfeff04968bb781",
+    "replayed": "e30bdb8a360f7d567781d9dafb160e5912569a0074bf7c010cfeff04968bb781",
+    "sha": "b9c7c77955ab7ffa2bb03b5369b092c12016578e7b4bec65a6097b6238fba10b"
+  },
+  "Jets": {
+    "deps": {
+      "Profile": "25aa2bf77103d94cecf89bcb6da798cba308f01a7f1f2132781fba056e690382"
+    },
+    "id": "6fa61d0c0bdfa4f6d151acaaed325e6ab9cf10e04e4db1ad10d6dc142a2c367f",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "0f0750d59958e163513a228e69560ab4d5ad0de5b7ec6c3c64dd83dda15ab9ef",
+    "replayed": "0f0750d59958e163513a228e69560ab4d5ad0de5b7ec6c3c64dd83dda15ab9ef",
+    "sha": "e98a85698dab4651b9679f983832712c245130b438cddf20c6e6116eb44a32c0"
+  },
+  "Kernel": {
+    "deps": {
+      "CuspGeometry": "56e35baca76c1b4ec67ff5af0a75ff510f58462a2558b9922494f9890ca4e408"
+    },
+    "id": "8d77031c3bb1620738dee7a92cac9f567e54dc4e981d8e90263ba9769faf2408",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "b6d419dbae444ddf67577ea892f94c405fc0671872bfff3414652a6aac25a472",
+    "replayed": "b6d419dbae444ddf67577ea892f94c405fc0671872bfff3414652a6aac25a472",
+    "sha": "08d776489e8d16ee2fc0798a91787e61dc4fdb640ca8e62c66584d13b2e3cf95"
+  },
+  "L3Digits": {
+    "deps": {
+      "TheoremB": "b230d58e3c1cfeb2d0e8401987f60a10e54c270e3df09efe3be8f49da7c36c33"
+    },
+    "id": "5809df3b92ebfc9bb5769c5444b1dae4443eb993b7ac0c2ce55e34c48ed50c31",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "a00a58192f3e5e7ad920ec51540174c7bc44d8aaccd2d90bf26c42de866062a1",
+    "replayed": "a00a58192f3e5e7ad920ec51540174c7bc44d8aaccd2d90bf26c42de866062a1",
+    "sha": "7b4ba97cfaf48bd7b1cb95bcf9c151a8d0307800f3a7cc8eab82990f78831754"
+  },
+  "LargeTrace": {
+    "deps": {
+      "PrimeGenus": "f18a8f929b576de3f695892736a888bd4c3ca118c2d1c02b2f7a8dd00d9182ba"
+    },
+    "id": "5db854e47eccd23f1ff20648772164fc7c0815a4fe5e69fc719f6a3f68dd4b9b",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "12cd97c2e2fb9401daacc1a61ee948791762d1c0b69a3d18849f4a885fbe5844",
+    "replayed": "12cd97c2e2fb9401daacc1a61ee948791762d1c0b69a3d18849f4a885fbe5844",
+    "sha": "b8fc9a2e7625cc8e209d22127a97421cb315627fab1746cf6dc35523d51eecad"
+  },
+  "Lattice": {
+    "deps": {
+      "Profile": "25aa2bf77103d94cecf89bcb6da798cba308f01a7f1f2132781fba056e690382"
+    },
+    "id": "0984723a85a258e0b0ff2afa66526617e7763d9f3cc40d9f27371151a0ef78a8",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "20cca91b668ddf8731c4463811a836116380d1713538161307ac383752b2f0a6",
+    "replayed": "20cca91b668ddf8731c4463811a836116380d1713538161307ac383752b2f0a6",
+    "sha": "31d791cd5a1a00f39b1baa4a68fa57be7d40b76994e45d35167967be7781ff83"
+  },
+  "LocalArithmetic": {
+    "deps": {},
+    "id": "fca25b6c91f2b88ce2b1bead8a3913cbc745043126fcdc66078e0847ec305506",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "5539740e6d37275356dcdbab9e91bdc7a4a0ebc9184798cfcc3eeda13ff3abb7",
+    "replayed": "5539740e6d37275356dcdbab9e91bdc7a4a0ebc9184798cfcc3eeda13ff3abb7",
+    "sha": "b26f103edb3ff56d7838a32ce351ad8837cf0e2e0e44321560890dc49cd956db"
+  },
+  "LocalHecke": {
+    "deps": {
+      "ABridge": "dbd5193d7b721ef495a26e34e25d060e99abd3363d0fd7465e62ab94b2004c19",
+      "CuspEdge": "7f196625e8cce294bd3b430a8bc7f81f3d2fa0405e26733c29e04e28f3cc31d2",
+      "FiniteCusp": "8013aa3f9496afb209a93d46882330b3f8675eff4890a759c3e3b0b7b0c5cd79",
+      "Plancherel": "91893ac8157456d5038b7d1a4fe7619abb3dac2e4f07997da90c607bda51a92b"
+    },
+    "id": "9d933d049417e778fd638794948ca3cfc209140067fee2db21960f37cc737258",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "151b733d66a2e8e67d72b5a7aa4e97dcc0e5bbaa666c12679b99fb021980e4dd",
+    "replayed": "151b733d66a2e8e67d72b5a7aa4e97dcc0e5bbaa666c12679b99fb021980e4dd",
+    "sha": "01945c7b2e26617f42637356edabc690ae01d16e2c522f9ad8ac9e546312ce10"
+  },
+  "Maass": {
+    "deps": {},
+    "id": "6e51d3b8d1726d5c025d47af646532a510329f8060ef268b022c00abdc0ffa80",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "35c8d2c3ad5930b0dd1d4fcb4f97bcb8ed98e466abcd3d4cc87012e32bce5178",
+    "replayed": "35c8d2c3ad5930b0dd1d4fcb4f97bcb8ed98e466abcd3d4cc87012e32bce5178",
+    "sha": "89a420073b4289332bdf512462dec81191c5a6c9d2e155154436e75a06d70f00"
+  },
+  "MetricBounds": {
+    "deps": {
+      "Lattice": "0984723a85a258e0b0ff2afa66526617e7763d9f3cc40d9f27371151a0ef78a8",
+      "Orbit": "04220e82ac189106da9482a76cddc70ff5874633b2f13e88ada488cb0de8e286",
+      "Variational": "ae7bea8343c529497685b535077cd0ae2a057ec787205ed02fdec0ba69d093fd"
+    },
+    "id": "dff86a2d16ed278597425700b49b9d1e279d76138ee5b58722d74825a66f8b82",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "f0c644f7eabe3d3df0d2fe82677e607bbaec755b9c379a31c4cffd8119b5fd99",
+    "replayed": "f0c644f7eabe3d3df0d2fe82677e607bbaec755b9c379a31c4cffd8119b5fd99",
+    "sha": "94d822571ab7f1887e69c7a7b6cbbbb0c616c24b363f6ec88bdc23d5166adcb5"
+  },
+  "MetricLimit": {
+    "deps": {
+      "PrincipalResults": "35979fa4dcaf7f0e50be90e3ce5260245602b5ea4a7b03b07fa985aa24086ae0"
+    },
+    "id": "ccd3905d6637c37b3901d322d6223a705253639d355348366bad5d90e47f4831",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "fa17ec5529291f29b8bbbef4cc8d4abd14c42a2daa77a3f53dedfda33fb839d2",
+    "replayed": "fa17ec5529291f29b8bbbef4cc8d4abd14c42a2daa77a3f53dedfda33fb839d2",
+    "sha": "d728293618c3664fe1d5f37c20feed7f39c38c63cd7f4cac7165962014f94acd"
+  },
+  "ModularIndex": {
+    "deps": {
+      "DomainIndex": "181c93b8c031287ffa0923051c75b2c2bb86bf97973b3b69e2687a5ea053b5f1",
+      "ModularIndexCount": "27dcf83e0ab13fcd6a413e3d8ea14968e5b2277f7154a45aa9536e9fa8ea73e7"
+    },
+    "id": "dfec9c128ac3993da57424622a4b14695df32d35a4d90d291bd097c21c6f6b78",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "6ff477101f7e302ebcfcf7a280d3b87f1d56bb1a4b6a4ff7ca5ce8143346aa25",
+    "replayed": "6ff477101f7e302ebcfcf7a280d3b87f1d56bb1a4b6a4ff7ca5ce8143346aa25",
+    "sha": "af6bfdefb6d9ea83dead54fdbe8e3c6ac4300a208857ee11f14210424c97dc79"
+  },
+  "ModularIndexCount": {
+    "deps": {
+      "ModularIndexLift": "2ad5909d14cf20aa77d0b41311b2d1b65e9e63a570191cf509af445eed041a6c"
+    },
+    "id": "27dcf83e0ab13fcd6a413e3d8ea14968e5b2277f7154a45aa9536e9fa8ea73e7",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "2fb7abf36b8b61a8284a2941cb6601cd661621dc45d4d8e6c08d89f7b1efe0ed",
+    "replayed": "2fb7abf36b8b61a8284a2941cb6601cd661621dc45d4d8e6c08d89f7b1efe0ed",
+    "sha": "8522a7c8f2ef3b08cb09c384fb6dd9b1faa0d116d57b83d5b4daa0a7689faddc"
+  },
+  "ModularIndexLift": {
+    "deps": {},
+    "id": "2ad5909d14cf20aa77d0b41311b2d1b65e9e63a570191cf509af445eed041a6c",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "324303356fe43ade99982349f92596aec887b123bcab254dcdddeb120d595911",
+    "replayed": "324303356fe43ade99982349f92596aec887b123bcab254dcdddeb120d595911",
+    "sha": "a0468e8f4cde2bce098d80846351d18fb0e014afdabed644111ae063b11283ac"
+  },
+  "NonemptyTest": {
+    "deps": {
+      "AtCusps": "a8d2e7877dd9efe2198d0dd2d8784b033880ffa0cf6d86d5bbdd94c4303cabcf",
+      "Gradient": "bf755202e4b1c38d6fa58cc88938b7c012966caac37e1ff1a2ca78371cb4d2c1"
+    },
+    "id": "709679d4272ade1261a570c657f047ceadb1bd8434db8a6f1144c43b886a05b4",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "d3e1ed1a8331a1717c4e21cc23314fa7e96db041bb03bb3d000b6a9cc1e6b2f2",
+    "replayed": "d3e1ed1a8331a1717c4e21cc23314fa7e96db041bb03bb3d000b6a9cc1e6b2f2",
+    "sha": "90a82d395603662971f4ed829a197199447fc107d1237bbcd4e98e993469fe1b"
+  },
+  "Orbifold": {
+    "deps": {
+      "Convergence": "fb3ed3785cfedea5c46b7cf950809404dd7cee670922ba0a036fa7b79fefe454",
+      "Disk": "6a500e24173a32d1d44d987609f7732b4010d3672199d7394fea7c26dfd86fd6",
+      "Invariance": "26ec697dde0d0615deb40855de89afd675e774de8bceb718b9e6275cdc23bb16"
+    },
+    "id": "529738c58f42ab51fab3e6437a6ee52eccde5690659e36636d1e5527ac45adb1",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "6b92de7a06aad52a931155a375f94a97f7a0f185a0f7c5ccef24f7242db8ab3a",
+    "replayed": "6b92de7a06aad52a931155a375f94a97f7a0f185a0f7c5ccef24f7242db8ab3a",
+    "sha": "87fe21169a864eb4bf4de8c078ae0a62370e0f28d9ec0e84a5ad04f3932b134f"
+  },
+  "Orbit": {
+    "deps": {
+      "Smooth": "86ff0cd198e24b1e6f8975b0af7737829c4754b7872cae717caa42dd640ff05f"
+    },
+    "id": "04220e82ac189106da9482a76cddc70ff5874633b2f13e88ada488cb0de8e286",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "076f5d5901dc385fbde7787a9db7d3064b65581640cb95d641958c378956a30f",
+    "replayed": "076f5d5901dc385fbde7787a9db7d3064b65581640cb95d641958c378956a30f",
+    "sha": "116bfad576e7b2e6f73439b8340c54ff5da31ebf13a97323205ce70bf73f93e7"
+  },
+  "OrthogonalTrace": {
+    "deps": {
+      "OrthogonalTraceCusp": "37a6a56bcb6cfdcf4c44142a4c5c02c7df3a4179ef4fe82350739f903d7e1d68"
+    },
+    "id": "f143546ee5dc55ea11018f68de77b67a29fc033c0d95ba93630e4b764e5a5632",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "939e096e87e9e1f45b495143280fb52be1ab130c159429856e425262b050112d",
+    "replayed": "939e096e87e9e1f45b495143280fb52be1ab130c159429856e425262b050112d",
+    "sha": "e96ea46b9f8280ebf26cee9d238debc7826d2570473183fcfd1380184a89dfff"
+  },
+  "OrthogonalTraceArea": {
+    "deps": {
+      "Domain": "4bfd14f47084f02d9d555232976321398f10a39378294cf1a94be713b65e1f26",
+      "NonemptyTest": "709679d4272ade1261a570c657f047ceadb1bd8434db8a6f1144c43b886a05b4",
+      "TraceEndpoint": "ea44b52697367b562c8374149bd8603ade3639f41050e1a862c799b6c19fd539"
+    },
+    "id": "89b3cce43e8e0f4a71bf66234b714d68e0f68a3608d20ab7f084deead4a21ddb",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "0ee0750ee0de6717a323d4c3234c9da171f28565f0d53d69c0ecba94e877bd29",
+    "replayed": "0ee0750ee0de6717a323d4c3234c9da171f28565f0d53d69c0ecba94e877bd29",
+    "sha": "34b7a6ef71fdda4eea4b2f9b097e05a98cd7b58202cb4ccfd77ec67099884d9f"
+  },
+  "OrthogonalTraceCusp": {
+    "deps": {
+      "OrthogonalTraceKernel": "a0bdb7a1022c23ab97500003027d30718f18b758b6281e3640ab5c4642e3a980",
+      "TwistedCusps": "517e21add15fe7c87affe2395590a564d3348587e9a91940cb5ba82c1b9796cd"
+    },
+    "id": "37a6a56bcb6cfdcf4c44142a4c5c02c7df3a4179ef4fe82350739f903d7e1d68",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "d328a1e20c53eadbd7c251fc44ae4e127b36fa9eb41a7ffd28dc01f1edcc7f6b",
+    "replayed": "d328a1e20c53eadbd7c251fc44ae4e127b36fa9eb41a7ffd28dc01f1edcc7f6b",
+    "sha": "89ff590538184d837890ace7c794c6f1f75963639a745bae9ed532412c6df3d8"
+  },
+  "OrthogonalTraceKernel": {
+    "deps": {
+      "OrthogonalTracePair": "f82b18126523d16a4d0380282546f5d584362faa13c0752111826f92e194c038"
+    },
+    "id": "a0bdb7a1022c23ab97500003027d30718f18b758b6281e3640ab5c4642e3a980",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "770f243aad80a69d4339f0af4daada25358faec30bbcbd94652ff31729057b40",
+    "replayed": "770f243aad80a69d4339f0af4daada25358faec30bbcbd94652ff31729057b40",
+    "sha": "012221d64ea8ee3899971174ca56619e09173b7a27dfeb71e9a61f28d085b020"
+  },
+  "OrthogonalTracePair": {
+    "deps": {
+      "OrthogonalTraceArea": "89b3cce43e8e0f4a71bf66234b714d68e0f68a3608d20ab7f084deead4a21ddb"
+    },
+    "id": "f82b18126523d16a4d0380282546f5d584362faa13c0752111826f92e194c038",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "ea2a1f3b66bc11c4816969f48ca0be5f654662d5acf3765242d1408c2b0681b7",
+    "replayed": "ea2a1f3b66bc11c4816969f48ca0be5f654662d5acf3765242d1408c2b0681b7",
+    "sha": "3b6ac8dd41ac146a8e9469b9ddb748c91d83a9cec4e82702c9146fd2f9e2fca1"
+  },
+  "Plancherel": {
+    "deps": {
+      "Filling": "c29b8721c8389e4605e6f2e977f99ed6c578ad64e21ac042b97e621907af8fb2"
+    },
+    "id": "91893ac8157456d5038b7d1a4fe7619abb3dac2e4f07997da90c607bda51a92b",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "6d960dc889e7801b423ee8777a4e343259c729fe9a57e6dca58f6dc635eea99f",
+    "replayed": "6d960dc889e7801b423ee8777a4e343259c729fe9a57e6dca58f6dc635eea99f",
+    "sha": "d3e2d0f6e2cf01acea2298c93723af86d76fe3963bc640665a10d12f7fd51a0e"
+  },
+  "PrimeGenus": {
+    "deps": {
+      "Geometry": "3d0548e580da6a1aabe3ffa943e8c8d836b3c1b13e7626782e1a0fb61e965dce"
+    },
+    "id": "f18a8f929b576de3f695892736a888bd4c3ca118c2d1c02b2f7a8dd00d9182ba",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "e70ec0c2140b70a8ad513047a43c8a101f5c0ac8ae30b84b565daefaa0fde88a",
+    "replayed": "e70ec0c2140b70a8ad513047a43c8a101f5c0ac8ae30b84b565daefaa0fde88a",
+    "sha": "87fd96a38b5699650a05474d341d743030a5c21178805393a81da47e4910e97f"
+  },
+  "PrimeResults": {
+    "deps": {
+      "HilbertConstruction": "4e38d9ef9b0efb5b075f4ccd724a0a5ddd1ef0032875e5b553e68d4f67bbf8ed",
+      "SystolePaper": "81f8a445b5a71acb0fed3a92d8985d8c21d7e3555530ac2a851e88e1c090cfb6",
+      "TrivialLevel": "91c6fa1f30e2a44ae97e0e4833aef4ce015efacd6b10996b431e1a22d7ff1fad"
+    },
+    "id": "0f2308dd9d2c9d71e26feb02845c058467b70f6ecb6ee62937f10f2de30ddf85",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "f3d0800e11d2556b755cb548cf75b7ff1af6d22ba6f9f5f85be77dafac4e910c",
+    "replayed": "f3d0800e11d2556b755cb548cf75b7ff1af6d22ba6f9f5f85be77dafac4e910c",
+    "sha": "e43effc0e1de8fff9afb24dc06ca7e8ecee83af8ff6144d4db1c70e0afe83b7c"
+  },
+  "Primitive": {
+    "deps": {
+      "MetricBounds": "dff86a2d16ed278597425700b49b9d1e279d76138ee5b58722d74825a66f8b82"
+    },
+    "id": "02ea7bcceaee9b0eed6b64a696b586f5fda035d8b4690c282b80bc9e6ced1fdb",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "ba85a26214984fd6db0693c4324c117989fc54b51aeb2880a911583dd1fa9e3e",
+    "replayed": "ba85a26214984fd6db0693c4324c117989fc54b51aeb2880a911583dd1fa9e3e",
+    "sha": "235c39ccba2106394eb85c936ff3aefbb87198738b18a9fb01444b440bcfd0f1"
+  },
+  "PrincipalMetric": {
+    "deps": {
+      "ClosedBounds": "33a300863d92fd280d0686ef80ef84ecafeec8f4a9d2da5cac994c3b79d3339b",
+      "Completion": "b760caf31a63b4721d9a207773870eab574a7682d6134438c0e3c775b1b8a25a",
+      "UniformCoverIntrinsic": "54ff7e35a9e55aa73242866f8ba2cec642f746433bc0017ecc5515c8bb3e5b74"
+    },
+    "id": "6be1ff842b912c5d449f0202b572adca668e35c85545aa2b8b13a8285b92a8b5",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "804e7ff51b757c414a90d082991864b5f72577a4cae5d74ec34ebc5d80c06365",
+    "replayed": "804e7ff51b757c414a90d082991864b5f72577a4cae5d74ec34ebc5d80c06365",
+    "sha": "ab61fbbec8f9e2d0031326bc32626ebdc34ca970d0638d59f39af0732695bbf8"
+  },
+  "PrincipalResults": {
+    "deps": {
+      "L3Digits": "5809df3b92ebfc9bb5769c5444b1dae4443eb993b7ac0c2ce55e34c48ed50c31",
+      "PrincipalMetric": "6be1ff842b912c5d449f0202b572adca668e35c85545aa2b8b13a8285b92a8b5",
+      "SobolevGraph": "e2336e7f30a5c22ee3a71faea074c26f7f445cafab5142f831eb5badc3c605cf"
+    },
+    "id": "35979fa4dcaf7f0e50be90e3ce5260245602b5ea4a7b03b07fa985aa24086ae0",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "079c3a92a4bc2518058f30b0ad833ed4fcca3ad7de6adf01c9cd9036121135ac",
+    "replayed": "079c3a92a4bc2518058f30b0ad833ed4fcca3ad7de6adf01c9cd9036121135ac",
+    "sha": "88750d6d73b7e15f6c0b62997aaa1dc548b2ad7c8fa3b009c737a34ac7691aff"
+  },
+  "Profile": {
+    "deps": {},
+    "id": "25aa2bf77103d94cecf89bcb6da798cba308f01a7f1f2132781fba056e690382",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "20a8e02cc75aca650db63b359b48488b4594accc7d02fa270d8138e097da7126",
+    "replayed": "20a8e02cc75aca650db63b359b48488b4594accc7d02fa270d8138e097da7126",
+    "sha": "6f3139357e30684585ade2457e8ca1d99a03fd01330c84e3700ac0198328ec84"
+  },
+  "QTwo": {
+    "deps": {
+      "AOrderConic": "31c0d4698a6c25284d605bf6d5347224c824c0a089cacd6e0c1378597d993ece",
+      "AOrderPrimitive": "a78b09b1716035f467d0ea2ee1a1c5b504355b3053bde503b683b7e22a57ce96"
+    },
+    "id": "364c0690ddf8b6017a54e5f6eb664e0d1c7e0cc5204325c054522de4cd63556c",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "59e089a9aed3df65818bc567ad9e5fc1c6bc27eea4c5df18b0141747c4011ec6",
+    "replayed": "59e089a9aed3df65818bc567ad9e5fc1c6bc27eea4c5df18b0141747c4011ec6",
+    "sha": "6a0bd20e3b9a00ea1d6f664f7c261586e4843d534aae29fddfd8dd337389fefa"
+  },
+  "RankinArithmetic": {
+    "deps": {
+      "RankinValue": "39c9fdc22e027f9b5cde5362fa9b69ea98a7a2f7b195ba218470f951729cceba"
+    },
+    "id": "d19daad5dec3236cbcf964365df82daea0dfa4d40644d562f7f6fc8f9f7ca946",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "8e6ce0166b653c57d6b585da238f0eb3194d919510a75dedda6e2d0b808d0e1c",
+    "replayed": "8e6ce0166b653c57d6b585da238f0eb3194d919510a75dedda6e2d0b808d0e1c",
+    "sha": "1603277b52e3c4dcad9273dff498b5ce7322459cb5a73e6b389b1f2a24ed0d59"
+  },
+  "RankinConsequences": {
+    "deps": {
+      "Filling": "c29b8721c8389e4605e6f2e977f99ed6c578ad64e21ac042b97e621907af8fb2",
+      "RankinMinimum": "77a467a969a561e7a3851c82d2b0d52ae5f37854dc3b64cfca38f58a014e2175"
+    },
+    "id": "9325d7430626bb16a26dc3f5481551b27b4d3fd716e6d0d806a5b99f9ac92a46",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "906e4120c36d59118490b053ff446381aebfcc24784450093601444bc217a7a9",
+    "replayed": "906e4120c36d59118490b053ff446381aebfcc24784450093601444bc217a7a9",
+    "sha": "9c88b2d0dc6e50f82f1b491ea261a51037f38e2e568ec0f34a7c8438b290457c"
+  },
+  "RankinCount": {
+    "deps": {
+      "RankinFactors": "8891efbf4e6c31993220103b3898fb07f54317d93f746943ece285b5c532179a"
+    },
+    "id": "9dfeb608ef34e086f105099a8ee9fad015dcd549cb2b2d0514aebdef14e9dc12",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "142d11586a26295a1aad06b1616f7adbecc51d9dbe956919c180e66ad664ac03",
+    "replayed": "142d11586a26295a1aad06b1616f7adbecc51d9dbe956919c180e66ad664ac03",
+    "sha": "a173e7cb56af2eb398dca3d516c291e29a5d9032b197058f7588bedf8ab66577"
+  },
+  "RankinFactors": {
+    "deps": {
+      "RankinPrimes": "9a9dfc46d25bce27e26a6a6d2a53b9930f01709e1334f83a253d099cbc58a447",
+      "RankinRecurrence": "41efba2a5440534621e0f44a14eab74405cbaf41c130d609c6e34fe27f32efe3"
+    },
+    "id": "8891efbf4e6c31993220103b3898fb07f54317d93f746943ece285b5c532179a",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "4840054d9269152fb01b0ea3d1b20ed962b4569dbed8f66a1863b732f321fac6",
+    "replayed": "4840054d9269152fb01b0ea3d1b20ed962b4569dbed8f66a1863b732f321fac6",
+    "sha": "bf73ecabaf0e4f49735463799bba45840ec0bf38bc10f3cd9fbf1aab4ea0c1e1"
+  },
+  "RankinMinimum": {
+    "deps": {
+      "RankinOrbit": "aa5685a634f3fd56e211526c744f43277e9fff8c40450594b28907a730112d2f"
+    },
+    "id": "77a467a969a561e7a3851c82d2b0d52ae5f37854dc3b64cfca38f58a014e2175",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "6670f8f1e66e33ab51541b49fb70a852ef39ddbdb7aa5771df4852fd81c78629",
+    "replayed": "6670f8f1e66e33ab51541b49fb70a852ef39ddbdb7aa5771df4852fd81c78629",
+    "sha": "d52d0a2f70e6c4d20704fc9ef770702bb402aef6ad5ff3dcce79ba05ece4334c"
+  },
+  "RankinOrbit": {
+    "deps": {
+      "RankinCount": "9dfeb608ef34e086f105099a8ee9fad015dcd549cb2b2d0514aebdef14e9dc12",
+      "RankinTriangle": "ce6eaf01098169cc15ddf92678105e3d8f5e41631a08d349370a3d657e1875db"
+    },
+    "id": "aa5685a634f3fd56e211526c744f43277e9fff8c40450594b28907a730112d2f",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "d793e011538b1987c8a0c8d5bcde48b486c96087cf120599fc4498f8b6154be5",
+    "replayed": "d793e011538b1987c8a0c8d5bcde48b486c96087cf120599fc4498f8b6154be5",
+    "sha": "55f82a730160634383a81466e7cff367031fc294858c653a7cdbc85cab7736d7"
+  },
+  "RankinPrimes": {
+    "deps": {
+      "RankinArithmetic": "d19daad5dec3236cbcf964365df82daea0dfa4d40644d562f7f6fc8f9f7ca946"
+    },
+    "id": "9a9dfc46d25bce27e26a6a6d2a53b9930f01709e1334f83a253d099cbc58a447",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "8bcef896983324b1fe8b68ff932f96077d9b8b0a247f7e55d2e4d55d80e510b7",
+    "replayed": "8bcef896983324b1fe8b68ff932f96077d9b8b0a247f7e55d2e4d55d80e510b7",
+    "sha": "9382456573875491d2f7c6f6501fc33aa10963fc3b35009c9b0465f2ab52a420"
+  },
+  "RankinRecurrence": {
+    "deps": {
+      "RankinArithmetic": "d19daad5dec3236cbcf964365df82daea0dfa4d40644d562f7f6fc8f9f7ca946"
+    },
+    "id": "41efba2a5440534621e0f44a14eab74405cbaf41c130d609c6e34fe27f32efe3",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "2a8c43b84f3afdaec64fb9e9a89aaebfd4b55adb78ee47e9b87835b0491e9bd1",
+    "replayed": "2a8c43b84f3afdaec64fb9e9a89aaebfd4b55adb78ee47e9b87835b0491e9bd1",
+    "sha": "47febc97c28bebac2082afa191365c8105f5f92e2baaa744fca26f55cf0b0279"
+  },
+  "RankinRows": {
+    "deps": {
+      "Orbifold": "529738c58f42ab51fab3e6437a6ee52eccde5690659e36636d1e5527ac45adb1"
+    },
+    "id": "78d843c1f32c4c139881d7e5e90c8a17acb24c9561d6d67a716db6447ac7ff7f",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "b624581f4258e160e37ab3851116fa8fb2cf296ca11536775702483bfd0373e3",
+    "replayed": "b624581f4258e160e37ab3851116fa8fb2cf296ca11536775702483bfd0373e3",
+    "sha": "a9add8fdc719eca0ad41de239be71a94233024809a772d58ad4ff0bf20d62ccf"
+  },
+  "RankinTriangle": {
+    "deps": {
+      "RankinValue": "39c9fdc22e027f9b5cde5362fa9b69ea98a7a2f7b195ba218470f951729cceba"
+    },
+    "id": "ce6eaf01098169cc15ddf92678105e3d8f5e41631a08d349370a3d657e1875db",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "abf38910ed9b373fa850310db133ce6828c614585eb05513e12d72e8cda34ebe",
+    "replayed": "abf38910ed9b373fa850310db133ce6828c614585eb05513e12d72e8cda34ebe",
+    "sha": "83af889dcc41acfbc8a0e9da36c43ccc6d40bbac2329c5bd5337cae2c3cda71c"
+  },
+  "RankinValue": {
+    "deps": {
+      "Consequences": "83106f9b25094efc786a42a7b951ee49c292d97c06d33db5fbb6ad8e2e6c0a68",
+      "RankinRows": "78d843c1f32c4c139881d7e5e90c8a17acb24c9561d6d67a716db6447ac7ff7f"
+    },
+    "id": "39c9fdc22e027f9b5cde5362fa9b69ea98a7a2f7b195ba218470f951729cceba",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "42beaaf0d2551637655c1f1c9a30c5950ea04fb066550a5667addc9959712cea",
+    "replayed": "42beaaf0d2551637655c1f1c9a30c5950ea04fb066550a5667addc9959712cea",
+    "sha": "8d159ab70d3772e5a68ebe08f4ec30bcd0bd479d02ce0ff6c9ac5b4986f418b9"
+  },
+  "Rellich": {
+    "deps": {
+      "DomainMass": "33992df579375bc94c351ddd67f94b98efa129f484f7eae5f61cd841fb27d8e9",
+      "WeakSpectrum": "7a0e73d635f6de5bdeef21de2377b39d018ffcdb70ec8af838fa8098dca825b5",
+      "Weyl": "b9005c69977742d04453aa29b9158e546c843fba7fa0097ee88598f0f57ec499"
+    },
+    "id": "e18179232550e49f5076e257fd868a6b3811f48550571cef39c96b225bf59e6a",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "919b5096d733b52fe57d48732ac4e51bfe63a9085fea3d1bf79a2e13f9b26400",
+    "replayed": "919b5096d733b52fe57d48732ac4e51bfe63a9085fea3d1bf79a2e13f9b26400",
+    "sha": "c1be9838bb6b71d40c368351d34589c6180402c5fe19feb4fb43f42e880cedb6"
+  },
+  "SelbergResults": {
+    "deps": {
+      "MetricLimit": "ccd3905d6637c37b3901d322d6223a705253639d355348366bad5d90e47f4831",
+      "OrthogonalTrace": "f143546ee5dc55ea11018f68de77b67a29fc033c0d95ba93630e4b764e5a5632",
+      "PrimeResults": "0f2308dd9d2c9d71e26feb02845c058467b70f6ecb6ee62937f10f2de30ddf85"
+    },
+    "id": "ef2158504d741334ad55d76574b0e5a08cf05be70d062726f88afc0807bbfed8",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "630455211fa1d1f98e2dcde01591bc0a2f09c2e63a6f3f75aebf3b183b24d8e1",
+    "replayed": "630455211fa1d1f98e2dcde01591bc0a2f09c2e63a6f3f75aebf3b183b24d8e1",
+    "sha": "09d428cf63f646a51f1525571b8c1331ebbe546d3be217a9a031b20b91c3071f"
+  },
+  "SeriesData": {
+    "deps": {
+      "Comparison": "bf6fcd4b47d28071d7cc6a68ebea314d7a9d496d80d37c0431b2166a925141b0"
+    },
+    "id": "c58bc21a26baa9d2ac8a8ee6a3d591c9eb82cc4515a6e6c06c596c01fa4751ae",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "1c4f334b583cc8426a981289d9894cd336f4e650b7d1644f444fcb7e00e0e32e",
+    "replayed": "1c4f334b583cc8426a981289d9894cd336f4e650b7d1644f444fcb7e00e0e32e",
+    "sha": "e09566e2938269f08f0892b404cd914619d39a520f90daeb52574ad82a2629ff"
+  },
+  "Sharp": {
+    "deps": {
+      "MetricBounds": "dff86a2d16ed278597425700b49b9d1e279d76138ee5b58722d74825a66f8b82"
+    },
+    "id": "15ca797ce432bb89cd49964b39b65c6fa061154ad500d3ba44ca8a41bd32b542",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "ab41ed4d5be9e7d1a2cd2336978cae7c887a8b523ead250fa132e3c17f81c4b2",
+    "replayed": "ab41ed4d5be9e7d1a2cd2336978cae7c887a8b523ead250fa132e3c17f81c4b2",
+    "sha": "152b6aa779b94d09fa58b3ac269a6c5e66b479cb5ea254692d6afea4f6394459"
+  },
+  "Signs": {
+    "deps": {
+      "Coordinates": "b7e68e450fd97662aee13d064095342944aa17b5dfe10d3ce919fcfc2f0f3104",
+      "CuspTransfer": "e56f663f93bf530c0826aa49c3e5efd06624d7e54e68349bc7cb97c8c61c54f0"
+    },
+    "id": "5f0e2eb0a492439101093eeb083fbd62310f89d08195ab3ea3386c30662f2617",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "368ce2876512b6cf335b66c4a5365e5e283f52d2091487e13edbe3576f13a2d9",
+    "replayed": "368ce2876512b6cf335b66c4a5365e5e283f52d2091487e13edbe3576f13a2d9",
+    "sha": "cc7fa6060cbad5cab8d182c6756eee57d5ca8e5c083f17f8557a3ade9cd5d53b"
+  },
+  "SlashBase": {
+    "deps": {
+      "Commuting": "bdb10c92407dbac7ad21beaf151a1d72b2587c57997db80b4655b3d2857f51c5",
+      "SlashBranches": "289bc8b889c6c8d482db0c4059b3c512f8923bb7b0a619448aec9b10b685e74a"
+    },
+    "id": "eaf8c10f3ea7e43758aaae97c298960840e52ca8d946cfced975e3980ce7ea36",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "6d0b96434052195e8e8d955a087b10ee50becbf945cd0d5220e7afb18f9f15f5",
+    "replayed": "6d0b96434052195e8e8d955a087b10ee50becbf945cd0d5220e7afb18f9f15f5",
+    "sha": "9f4b7bade8f96b8b0720469bafb8e3a67ec2d53e747031e148a9bf7ca96cb446"
+  },
+  "SlashBranches": {
+    "deps": {
+      "SlashRows": "9ce5ca67a0c999f2c2d0777bed4e547194a5c13b6ebbd62a58a53241827995df"
+    },
+    "id": "289bc8b889c6c8d482db0c4059b3c512f8923bb7b0a619448aec9b10b685e74a",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "3b1b17ef7908196a43f6f941ca23097b02c07ed5a33f602e89f7a0e46e673043",
+    "replayed": "3b1b17ef7908196a43f6f941ca23097b02c07ed5a33f602e89f7a0e46e673043",
+    "sha": "1d0e642eb782bde6d917b1c27f7d4bbc65bb13d4d956ee1f77b3700f5c82e251"
+  },
+  "SlashLaplace": {
+    "deps": {
+      "Diamonds": "6f52f8009520a9e018f9642ecc6d7d2e7637a0dc3599162620858741a8f0ddea"
+    },
+    "id": "ae2a5f0353e9029b40e78270fce458fad3fc460d8f4924371d45e862308671a4",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "c349a1d6da3bac7ba119d5b24506f39e39479f5207dbab3df251799f0acabd74",
+    "replayed": "c349a1d6da3bac7ba119d5b24506f39e39479f5207dbab3df251799f0acabd74",
+    "sha": "4bb34f78509c99616b871449d5b14eeaf2d94052533f2f949e63dfed445dfaac"
+  },
+  "SlashMixed": {
+    "deps": {
+      "SlashOperators": "c8c44aba697fed8aceccebb6c4aef37278055bc30cab29a869f9af02427a2d22"
+    },
+    "id": "03047ce249eb16c40c99d49704cd80035c1c254d8cac6d8c2e5d97914d278f2b",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "456b3b92bb71d82f35a54a5d0122076fd2037d77df97883dbdfc9e17b38e8151",
+    "replayed": "456b3b92bb71d82f35a54a5d0122076fd2037d77df97883dbdfc9e17b38e8151",
+    "sha": "dfaf1d947ae7706a93567b5aea10cb41f8a99c975ab9ce22bc359986415fa346"
+  },
+  "SlashOperators": {
+    "deps": {
+      "SlashPull": "b41aa5b9c8f53517af979662bc2d12ed91eae38aa282f8bfe1fc13506a9a7e83"
+    },
+    "id": "c8c44aba697fed8aceccebb6c4aef37278055bc30cab29a869f9af02427a2d22",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "a398ba4f5d0d315e6bc4e18e4898fe249ece53228f0a8f71b1bcfb8376d2b463",
+    "replayed": "a398ba4f5d0d315e6bc4e18e4898fe249ece53228f0a8f71b1bcfb8376d2b463",
+    "sha": "931bb5f940d5d03677a4e958587415d3c4c50f7aeddcd28977a453bab75b27f8"
+  },
+  "SlashPerm": {
+    "deps": {
+      "SplitDefs": "a5202a9b42136f7674baf5c9fbf92a1f752ae6cd49feb45a0627cf695debd691"
+    },
+    "id": "fb3c1f23a262e4ac02d1d16ded615b86989503d8b1c2d42ff4765929861a3cef",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "2c5034ec0f84ac3a7e250238f5eb630b4a1632616d93c00c2f0c55ff2bbc9343",
+    "replayed": "2c5034ec0f84ac3a7e250238f5eb630b4a1632616d93c00c2f0c55ff2bbc9343",
+    "sha": "1e9dd975b93c092be36c52241bcf04bfb48a8795ae9beb604ad354edac75a4d8"
+  },
+  "SlashPull": {
+    "deps": {
+      "SlashBase": "eaf8c10f3ea7e43758aaae97c298960840e52ca8d946cfced975e3980ce7ea36",
+      "SlashLaplace": "ae2a5f0353e9029b40e78270fce458fad3fc460d8f4924371d45e862308671a4"
+    },
+    "id": "b41aa5b9c8f53517af979662bc2d12ed91eae38aa282f8bfe1fc13506a9a7e83",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "692b6ba93751eebd3d417fb33971434b4e5045b51ccb5bc1c146864b9d19a936",
+    "replayed": "692b6ba93751eebd3d417fb33971434b4e5045b51ccb5bc1c146864b9d19a936",
+    "sha": "8ff1a2fe1986d48a956af111e4018e0dbde37fd6528b9a8888fbbcc96d6eb2fd"
+  },
+  "SlashRows": {
+    "deps": {
+      "Diamonds": "6f52f8009520a9e018f9642ecc6d7d2e7637a0dc3599162620858741a8f0ddea"
+    },
+    "id": "9ce5ca67a0c999f2c2d0777bed4e547194a5c13b6ebbd62a58a53241827995df",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "3ddd7374f5d61b32d235c7d3f82b19b3da7a6fca4c4cafc32ff5b5af563816e1",
+    "replayed": "3ddd7374f5d61b32d235c7d3f82b19b3da7a6fca4c4cafc32ff5b5af563816e1",
+    "sha": "0e500c1330748b9e8a35836e5c2be53ddce0c9be3cc6ba2a7d3e9c37c8da2c7b"
+  },
+  "SlashWeight": {
+    "deps": {
+      "SlashPerm": "fb3c1f23a262e4ac02d1d16ded615b86989503d8b1c2d42ff4765929861a3cef"
+    },
+    "id": "76c5fa5d1a7eb87161bb1bc2911afe2ca7db8020cae205ce543ba746bb188012",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "e258806f44b31068556c7f2b5bcaa913fce4726236de56989d89e18e8f377e0e",
+    "replayed": "e258806f44b31068556c7f2b5bcaa913fce4726236de56989d89e18e8f377e0e",
+    "sha": "88e33ea59d16dc8acdf90d4c7de2604a908dcae2b6c8fde96d2da314bc8a9dd3"
+  },
+  "Smooth": {
+    "deps": {
+      "Kernel": "8d77031c3bb1620738dee7a92cac9f567e54dc4e981d8e90263ba9769faf2408"
+    },
+    "id": "86ff0cd198e24b1e6f8975b0af7737829c4754b7872cae717caa42dd640ff05f",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "dca541473cfa6795da9b9fabcbc506567a5722afc4be6de2e952718cf97cb660",
+    "replayed": "dca541473cfa6795da9b9fabcbc506567a5722afc4be6de2e952718cf97cb660",
+    "sha": "6f70d138ef99b0887e6141a41f1033997f8cbb356ea34dca9b80b04dbab081b9"
+  },
+  "SobolevGraph": {
+    "deps": {
+      "Filling": "c29b8721c8389e4605e6f2e977f99ed6c578ad64e21ac042b97e621907af8fb2",
+      "SobolevGraphLinear": "b2a19940aa7130f6a086bdfc8d5ade28cdeaddb4fa00f722ddd1c0ddbeca6436"
+    },
+    "id": "e2336e7f30a5c22ee3a71faea074c26f7f445cafab5142f831eb5badc3c605cf",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "349e2ef13119924d5e8d17390f760e43bf6f864f8e278b4c2b5fe691ae3fd7c7",
+    "replayed": "349e2ef13119924d5e8d17390f760e43bf6f864f8e278b4c2b5fe691ae3fd7c7",
+    "sha": "538c0fa222d6cdacabc1025dc75d9970bf26ea28d0a05b88e7981f75380eac46"
+  },
+  "SobolevGraphClosure": {
+    "deps": {
+      "SobolevGraphData": "5db2c8b93f97b54da5ba1f6606e0a65042195d0aefda66a46ea71807a0589428"
+    },
+    "id": "9e8a427f978b9925b1318340553f503673892bab2fc939d27e4dc3e5fb98f41e",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "4fb81f8ae842b18052d4b467696c7f04a87980805b3f990f756bd79be757f087",
+    "replayed": "4fb81f8ae842b18052d4b467696c7f04a87980805b3f990f756bd79be757f087",
+    "sha": "1728cee024f86027cb689959c00b4eb30eb7fd196f564d0836231ae05d266623"
+  },
+  "SobolevGraphData": {
+    "deps": {
+      "Infimum": "98cbd77a637dd217e30b00fc1c03fc033d5cadb17892f3fe30b1780e93cdaf15"
+    },
+    "id": "5db2c8b93f97b54da5ba1f6606e0a65042195d0aefda66a46ea71807a0589428",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "da8ec49afcda09fd95181fcae67360e3968315f56d7140d9dbfaf52149b8ede9",
+    "replayed": "da8ec49afcda09fd95181fcae67360e3968315f56d7140d9dbfaf52149b8ede9",
+    "sha": "5b1b15a303fa9bd4f395a3f1e606191e54a9b8152f6459952448d39f2ddb6257"
+  },
+  "SobolevGraphLinear": {
+    "deps": {
+      "SobolevGraphClosure": "9e8a427f978b9925b1318340553f503673892bab2fc939d27e4dc3e5fb98f41e"
+    },
+    "id": "b2a19940aa7130f6a086bdfc8d5ade28cdeaddb4fa00f722ddd1c0ddbeca6436",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "0a4bea95282b8ef696a69ab12df755e6bc7fd74e2021d714584404f99f3a591e",
+    "replayed": "0a4bea95282b8ef696a69ab12df755e6bc7fd74e2021d714584404f99f3a591e",
+    "sha": "816e34f3cccef09378a2a202e109ed6fc020dc6b8ada5f3d45467dcf0b8fcef5"
+  },
+  "SplitBranch": {
+    "deps": {
+      "SplitDefs": "a5202a9b42136f7674baf5c9fbf92a1f752ae6cd49feb45a0627cf695debd691"
+    },
+    "id": "aaf838c53f572664be93b267cba72ae7ff5a356c8bb0757de41a9139809cfee3",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "03dd2d226cdb03f67c46a30910a872493d4fec1cc4ac18b694cf64ba4c271f76",
+    "replayed": "03dd2d226cdb03f67c46a30910a872493d4fec1cc4ac18b694cf64ba4c271f76",
+    "sha": "08158f5818ad709894f34a9dc5f298de3fe3e64bae6e3a1328c38076c03adb64"
+  },
+  "SplitDefs": {
+    "deps": {
+      "SlashBranches": "289bc8b889c6c8d482db0c4059b3c512f8923bb7b0a619448aec9b10b685e74a"
+    },
+    "id": "a5202a9b42136f7674baf5c9fbf92a1f752ae6cd49feb45a0627cf695debd691",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "034bed808b4dfc8db420d7680df3bfb36e7b6108a73ee1ae5623e2b5fdbc510a",
+    "replayed": "034bed808b4dfc8db420d7680df3bfb36e7b6108a73ee1ae5623e2b5fdbc510a",
+    "sha": "a22e2816fd9c2a713dff7ba27eaa69ccd3b7dc11b9488f87df4ee86c8d239f70"
+  },
+  "SquarePair": {
+    "deps": {
+      "SquarePairBase": "c261e3def3a08539f28ba59f71e16a6964c1646ebb1a219ff7d9643f8ead8669"
+    },
+    "id": "6263c99c715b63f7bf8a124c3667ebc58cb823a6f197926e0e8d1afad480fce3",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "9272eb3bc8091898c6bcaf7f522a0b782c1699a546670524ea0f2b363de74dc6",
+    "replayed": "9272eb3bc8091898c6bcaf7f522a0b782c1699a546670524ea0f2b363de74dc6",
+    "sha": "45a35fdb56a348d5ece53ab3d49154d121b96ca559675c1e25333cd9f36aaab5"
+  },
+  "SquarePairBase": {
+    "deps": {
+      "RankinRows": "78d843c1f32c4c139881d7e5e90c8a17acb24c9561d6d67a716db6447ac7ff7f"
+    },
+    "id": "c261e3def3a08539f28ba59f71e16a6964c1646ebb1a219ff7d9643f8ead8669",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "56748c9be28d213d24b75b4a3da4f1fedc371fbc2d97f9cabb029c3901578ae7",
+    "replayed": "56748c9be28d213d24b75b4a3da4f1fedc371fbc2d97f9cabb029c3901578ae7",
+    "sha": "679ffa514e76a4c7f03f35fb648f08721ede3766d360da27bbed456ecec08367"
+  },
+  "SquareSum": {
+    "deps": {
+      "SquareSumShell": "63a280a3a4a93c38340e616f1e7f2414f2182108737d38dd88ff15a9a3dca663"
+    },
+    "id": "5d2367960d0d1334387ed61139d72a76c1f7de85bdbc376e49b5b61de229166e",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "6357087a13a412b52e9975d275a866fbd43edf8d2e8e4c3d89af17f2f0154550",
+    "replayed": "6357087a13a412b52e9975d275a866fbd43edf8d2e8e4c3d89af17f2f0154550",
+    "sha": "687521ce3021e67b9cf0a3a3754ec22e165825567ec02d3b665fa8d6be3053f0"
+  },
+  "SquareSumShell": {
+    "deps": {
+      "RankinRows": "78d843c1f32c4c139881d7e5e90c8a17acb24c9561d6d67a716db6447ac7ff7f"
+    },
+    "id": "63a280a3a4a93c38340e616f1e7f2414f2182108737d38dd88ff15a9a3dca663",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "db81c4f6c92dc284c1509fad6456265b7ab2fe8d01703b9292453c082e576a32",
+    "replayed": "db81c4f6c92dc284c1509fad6456265b7ab2fe8d01703b9292453c082e576a32",
+    "sha": "fce241f9244c4cc1fc623eeb6fffb5a02a5da345b4c90bac80098805ef8f3e91"
+  },
+  "Step": {
+    "deps": {
+      "Consequences": "83106f9b25094efc786a42a7b951ee49c292d97c06d33db5fbb6ad8e2e6c0a68"
+    },
+    "id": "84d2e7f78e8d20661860077b1ad20dd37eea8c47767f16a0978a03641d19f031",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "d2cc29f5569ad45a32d52190c697c9a0d224b0e7437df45350b88b4515dd1dab",
+    "replayed": "d2cc29f5569ad45a32d52190c697c9a0d224b0e7437df45350b88b4515dd1dab",
+    "sha": "e4038aa44400f76c6eb4027cac89c75e7cd87f269230d504e9421fdd844dae25"
+  },
+  "SystoleAttainment": {
+    "deps": {
+      "SystoleGeodesic": "07c2f86aba206027c10192031768668daf7bd9023aad51d0e382fc19d06c6516",
+      "SystoleMetric": "8de7714a134d2fd302cfa940fccdff901d4e3a5c9eda98fb77f7385fcfd2843e"
+    },
+    "id": "9c203edc9bb684d08be46d38d1b1263554b2cc017aacdbb4e1a8364952b52fb0",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "546dc31e68ca86dfe744348cca4e3d3e1926ae5a602c5ecc7cb1c5efb74bf021",
+    "replayed": "546dc31e68ca86dfe744348cca4e3d3e1926ae5a602c5ecc7cb1c5efb74bf021",
+    "sha": "1ddd83bce8e76ac35ead9e14a67830a84d09acf3ee595e82bd7f4781857d653b"
+  },
+  "SystoleCover": {
+    "deps": {
+      "Displacement": "7fab8f986b0ddf5598a4a7a50a89606ed9cfd0735541f1f9e8d7d904563b65de"
+    },
+    "id": "e13d1327dc04611b495bbe80c4742e3647e73338a7343bf72b9845c125330325",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "bcd794d76d64258a1b48734b4a7b0e3edb3fb07da0a3bd6a24020d9372edd83d",
+    "replayed": "bcd794d76d64258a1b48734b4a7b0e3edb3fb07da0a3bd6a24020d9372edd83d",
+    "sha": "fa5398aa99afe967d9cd1f8140ad74ae48b9d58a4337d11881ad2540fa2dd637"
+  },
+  "SystoleGeodesic": {
+    "deps": {
+      "SystoleCover": "e13d1327dc04611b495bbe80c4742e3647e73338a7343bf72b9845c125330325"
+    },
+    "id": "07c2f86aba206027c10192031768668daf7bd9023aad51d0e382fc19d06c6516",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "2416e11a17aec56907b6b0a2ba37911c3465a68179242d03749dd7cfe9678b96",
+    "replayed": "2416e11a17aec56907b6b0a2ba37911c3465a68179242d03749dd7cfe9678b96",
+    "sha": "1eb59b65ca2142f5887c9d4d349ec18609b70e2b9f1d0142a50a4939622af63a"
+  },
+  "SystoleLoops": {
+    "deps": {
+      "SystoleGeodesic": "07c2f86aba206027c10192031768668daf7bd9023aad51d0e382fc19d06c6516",
+      "SystoleMetric": "8de7714a134d2fd302cfa940fccdff901d4e3a5c9eda98fb77f7385fcfd2843e"
+    },
+    "id": "b15744ca9f7c112e529c68c90eee6a36e1ced45c970b68f0118582de8508874c",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "27a2fc30b331e1afef442995c8d0e7c5e208d64bdfe700d6a02061e4aade182b",
+    "replayed": "27a2fc30b331e1afef442995c8d0e7c5e208d64bdfe700d6a02061e4aade182b",
+    "sha": "5f60d4c0d1758cad917501d5ee4c83c0e7a6c7db7b2d5ef56ac4946d169315d0"
+  },
+  "SystoleMetric": {
+    "deps": {
+      "SystoleCover": "e13d1327dc04611b495bbe80c4742e3647e73338a7343bf72b9845c125330325"
+    },
+    "id": "8de7714a134d2fd302cfa940fccdff901d4e3a5c9eda98fb77f7385fcfd2843e",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "03ca3888ab33edf465fc8e667826138b530066ea8263cc00256bb3f30aadb062",
+    "replayed": "03ca3888ab33edf465fc8e667826138b530066ea8263cc00256bb3f30aadb062",
+    "sha": "b193f147e8e373ef6dce7307768121928c35900941f4576ff040fc2df5750ef9"
+  },
+  "SystoleMinimum": {
+    "deps": {
+      "SystoleAttainment": "9c203edc9bb684d08be46d38d1b1263554b2cc017aacdbb4e1a8364952b52fb0",
+      "SystoleLoops": "b15744ca9f7c112e529c68c90eee6a36e1ced45c970b68f0118582de8508874c"
+    },
+    "id": "aa18dc8d0fa39b301b3ef57adf682077ebe1cea1ae13e987dbe3a544174e4ee4",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "06442ca668bda3105e414fff2757813ecb4b00dbbb63a5f2a22fdf2e6ee36432",
+    "replayed": "06442ca668bda3105e414fff2757813ecb4b00dbbb63a5f2a22fdf2e6ee36432",
+    "sha": "ea32903073d7452e2c6dca3658f9b02a7b87f88f5a7f242475c4b09b125e7f84"
+  },
+  "SystolePaper": {
+    "deps": {
+      "SystoleProduct": "b0756b444550442a6c2f70a44d044cd5f16e528d7e264a5b8d6704a56a73c8ff",
+      "SystoleSequence": "fe3648bd96012312a21c79c33227309014313d44ccfa7ae1d8afe499b7a4986a"
+    },
+    "id": "81f8a445b5a71acb0fed3a92d8985d8c21d7e3555530ac2a851e88e1c090cfb6",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "1c024ccddeda8d75849bbe3e73095e9ddd289d15d5e7fc2a4b9d24b445ff7475",
+    "replayed": "1c024ccddeda8d75849bbe3e73095e9ddd289d15d5e7fc2a4b9d24b445ff7475",
+    "sha": "4d0776c3cb49240783f2f7cba22cbb2b4a2f1748b435fac52a9766f7c2b6b560"
+  },
+  "SystoleProduct": {
+    "deps": {
+      "SystoleTrace": "ec2d7513d530c8f20ad0d13ab4f54f3beda2d086f5a5bed9a6aa35bfcb5417a0"
+    },
+    "id": "b0756b444550442a6c2f70a44d044cd5f16e528d7e264a5b8d6704a56a73c8ff",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "b62fb4bdd6454c5529a6c400cf569584838cef29b743fb41691c362dc65d19e4",
+    "replayed": "b62fb4bdd6454c5529a6c400cf569584838cef29b743fb41691c362dc65d19e4",
+    "sha": "c516e4214157bfea5b2f6ae77719b7754c74aedd90b42422f3ea734f1806f62e"
+  },
+  "SystoleSequence": {
+    "deps": {
+      "ABridge": "dbd5193d7b721ef495a26e34e25d060e99abd3363d0fd7465e62ab94b2004c19",
+      "SystoleTrace": "ec2d7513d530c8f20ad0d13ab4f54f3beda2d086f5a5bed9a6aa35bfcb5417a0"
+    },
+    "id": "fe3648bd96012312a21c79c33227309014313d44ccfa7ae1d8afe499b7a4986a",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "ddf0bdb083d28177502d7c20f3d1681f42d96c3796b1f0be43d1367816709aa3",
+    "replayed": "ddf0bdb083d28177502d7c20f3d1681f42d96c3796b1f0be43d1367816709aa3",
+    "sha": "52f429ef23e49a0dc4959a82b6628cfbe20b61c50f855baf6204e16dc8b1c13e"
+  },
+  "SystoleTrace": {
+    "deps": {
+      "AOrder": "6573daf9c17084285ed8e59c9ab384b964a7f7f62888bc50d36f476dab795b17",
+      "SystoleMinimum": "aa18dc8d0fa39b301b3ef57adf682077ebe1cea1ae13e987dbe3a544174e4ee4"
+    },
+    "id": "ec2d7513d530c8f20ad0d13ab4f54f3beda2d086f5a5bed9a6aa35bfcb5417a0",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "8b824e0ddd836cabe9d0d2e43b6ac2453c749e9a66b7f8eeebd3205d189c033f",
+    "replayed": "8b824e0ddd836cabe9d0d2e43b6ac2453c749e9a66b7f8eeebd3205d189c033f",
+    "sha": "f0eb801253528467a0f1014884beef0f0f5390c6305d3478f012778914b09b7e"
+  },
+  "TheoremB": {
+    "deps": {
+      "Hecke": "1bb28a70a5455b30c39785a710c953be7deac60a5297af51dc48553cc08146e6",
+      "Sharp": "15ca797ce432bb89cd49964b39b65c6fa061154ad500d3ba44ca8a41bd32b542"
+    },
+    "id": "b230d58e3c1cfeb2d0e8401987f60a10e54c270e3df09efe3be8f49da7c36c33",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "c21553c63f0db4f3e2148a74077fa6c5dbab799e3d211c5bbe347c4e55bdeb27",
+    "replayed": "c21553c63f0db4f3e2148a74077fa6c5dbab799e3d211c5bbe347c4e55bdeb27",
+    "sha": "a0e0484e82ab0fc76a65f0569cec0defe54e2652465becdafae6f973d73435f6"
+  },
+  "Tiles": {
+    "deps": {
+      "Densities": "4b48819a098233baf3f3668faecc2abf639d5a11c1384c1fe631c5c414a4fa86",
+      "Diamonds": "6f52f8009520a9e018f9642ecc6d7d2e7637a0dc3599162620858741a8f0ddea",
+      "Infimum": "98cbd77a637dd217e30b00fc1c03fc033d5cadb17892f3fe30b1780e93cdaf15",
+      "TheoremB": "b230d58e3c1cfeb2d0e8401987f60a10e54c270e3df09efe3be8f49da7c36c33"
+    },
+    "id": "fa8ea0c90034ecd70487e6615e0d362329968e58518e48f859acc7ede7e1c8d6",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "e173cecca8cc4de4df56d83fecc7cb13e61e744ef9867b8157a5415862fff34d",
+    "replayed": "e173cecca8cc4de4df56d83fecc7cb13e61e744ef9867b8157a5415862fff34d",
+    "sha": "7c272c432e4ffecc768922a31f58a2da07fbc4afe41954027ff7be423fe77f9e"
+  },
+  "TraceAction": {
+    "deps": {
+      "FrickeBase": "189e62b7ad4bc1caac35c93ac5d53d1e222c91daf67fab874cc3391415f13e43",
+      "TraceAdd": "42637d1b3140855c749055a030f1f37e9186c42478a5c8385e7d0a01b198bbbb",
+      "TraceCosets": "69cb62ca7a73e9417f7b39d4f4fa6f75276a6b1858058019a369b4563c3b2c31"
+    },
+    "id": "992d4793d6fb9415fb7c5e085140633ffdd0fd15e4c90f736aa0877032273608",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "7e44675733094cdf59c1d089f3e43cdea930e44d6c2e8f716d26a7fc2dc4068a",
+    "replayed": "7e44675733094cdf59c1d089f3e43cdea930e44d6c2e8f716d26a7fc2dc4068a",
+    "sha": "3aa3fe1ec039e333075ada27674f1db8b873d1bc8139542bcfc3983c5f861f69"
+  },
+  "TraceAdd": {
+    "deps": {
+      "Diamonds": "6f52f8009520a9e018f9642ecc6d7d2e7637a0dc3599162620858741a8f0ddea",
+      "Interface": "6b31be18bb098e3499d33000d26ef9cfae0a384c02f1448ca7234f09cacbc18d"
+    },
+    "id": "42637d1b3140855c749055a030f1f37e9186c42478a5c8385e7d0a01b198bbbb",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "31f15a716c242cd4d8fae0a4c56bac6bb2d037dbaab68cb66e5254f6a1ceb6f8",
+    "replayed": "31f15a716c242cd4d8fae0a4c56bac6bb2d037dbaab68cb66e5254f6a1ceb6f8",
+    "sha": "c04424a5b56b4fc0abf36ee3b1aba4a38432f582b042977b17f4828252fe95e4"
+  },
+  "TraceCosets": {
+    "deps": {
+      "Interface": "6b31be18bb098e3499d33000d26ef9cfae0a384c02f1448ca7234f09cacbc18d"
+    },
+    "id": "69cb62ca7a73e9417f7b39d4f4fa6f75276a6b1858058019a369b4563c3b2c31",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "185c71bd520a4192e440eb0f8725e3ff8b953457f7e511d6a00677d0036c24fb",
+    "replayed": "185c71bd520a4192e440eb0f8725e3ff8b953457f7e511d6a00677d0036c24fb",
+    "sha": "4f3a3ee445a41d492022a48c87985dbbd54be1652063fa7e040d4939e0d5576d"
+  },
+  "TraceEndpoint": {
+    "deps": {
+      "AOrderCompact": "fc3dd0f2686480bef68a017e48fc2ae3fb5a2a79c602fdce526c538cba9e8ce7",
+      "Fricke": "c97c669ce803ff5b48505b1fcfc9b9e0cdcec673c361f8ea4723eae6920892c7",
+      "TraceAction": "992d4793d6fb9415fb7c5e085140633ffdd0fd15e4c90f736aa0877032273608"
+    },
+    "id": "ea44b52697367b562c8374149bd8603ade3639f41050e1a862c799b6c19fd539",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "c1ddec1b50c68d44655abaa81ad886d6a4a29c6e056cbd6fca714e88b06d0463",
+    "replayed": "c1ddec1b50c68d44655abaa81ad886d6a4a29c6e056cbd6fca714e88b06d0463",
+    "sha": "2fc955deac3427d6549815c1e29d881c043d5e24453267c2ccf941bd029ea869"
+  },
+  "Triangles": {
+    "deps": {
+      "Dilation": "10639a47ac7dbfac08992cd9340aae53d68892f5e36998d466644e261dc8feb8"
+    },
+    "id": "62b5c89709e089aa657a3e8f58abc7cfa82bc4a8aaec5c68b5c1112a74e661fd",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "305c2b56f40d50d9944b1eb32cb13a738f6c739502f6772ea21101c6a1f617a1",
+    "replayed": "305c2b56f40d50d9944b1eb32cb13a738f6c739502f6772ea21101c6a1f617a1",
+    "sha": "a1814917f77679353728ee62a6ec7fe139dc9a4451cc07ff88187ce2eab2e40a"
+  },
+  "TrivialLevel": {
+    "deps": {
+      "LocalHecke": "9d933d049417e778fd638794948ca3cfc209140067fee2db21960f37cc737258"
+    },
+    "id": "91c6fa1f30e2a44ae97e0e4833aef4ce015efacd6b10996b431e1a22d7ff1fad",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "e6854959370453ae8ed2971bab7fbfa2a4b03627c5c150955ab15a0f988b6dae",
+    "replayed": "e6854959370453ae8ed2971bab7fbfa2a4b03627c5c150955ab15a0f988b6dae",
+    "sha": "0983c247e65d72031e111825ae191ecbea6ff9b8ba84fd2433597e3e796a3244"
+  },
+  "TwistedAction": {
+    "deps": {
+      "SlashWeight": "76c5fa5d1a7eb87161bb1bc2911afe2ca7db8020cae205ce543ba746bb188012",
+      "TwistedFormula": "d12dc730cb2a62c6096584c77fb871cac7d09d93987eb450bdd734dad44f5f86"
+    },
+    "id": "8791158fe5f8624faa0e9363dbcc88999e8112681431dd4207b156bbcfb4404a",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "1c1a6de96fe7f0551c4a277302cc5e9fd11ac8471bc41833a30e2a5211af6cb6",
+    "replayed": "1c1a6de96fe7f0551c4a277302cc5e9fd11ac8471bc41833a30e2a5211af6cb6",
+    "sha": "55bad9222054d043e2149171a82310af82a1482df0ec1594fb9aadfb61cce2c7"
+  },
+  "TwistedCusps": {
+    "deps": {
+      "SplitBranch": "aaf838c53f572664be93b267cba72ae7ff5a356c8bb0757de41a9139809cfee3",
+      "TwistedRegular": "a0029703711842848f90f227e45d64c2d1443176b2b5944bd8fe8a00c15f5d50"
+    },
+    "id": "517e21add15fe7c87affe2395590a564d3348587e9a91940cb5ba82c1b9796cd",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "a55045cfcdff5d324e934004f839a7189ba654de88665af2a1b109be5123025e",
+    "replayed": "a55045cfcdff5d324e934004f839a7189ba654de88665af2a1b109be5123025e",
+    "sha": "41939e3cd4b5ec365db59c12a89bf06c4248fc03cf0546a4014b3d528b73527d"
+  },
+  "TwistedFinite": {
+    "deps": {
+      "TwistedRegular": "a0029703711842848f90f227e45d64c2d1443176b2b5944bd8fe8a00c15f5d50"
+    },
+    "id": "ade44559f8ade404208080058b8d304e966d8cda0121dd57a8c07e39f6bbf813",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "a9dd1e705beb7c5b0fd23de4e93d666a80c4e19a5f84f0a2d19e32ebb651fe51",
+    "replayed": "a9dd1e705beb7c5b0fd23de4e93d666a80c4e19a5f84f0a2d19e32ebb651fe51",
+    "sha": "d2cfc848a679e326697afddf2a3ae212825739e83dfaa2433a284ed86cf0309d"
+  },
+  "TwistedFormula": {
+    "deps": {
+      "SlashMixed": "03047ce249eb16c40c99d49704cd80035c1c254d8cac6d8c2e5d97914d278f2b",
+      "TwistedCusps": "517e21add15fe7c87affe2395590a564d3348587e9a91940cb5ba82c1b9796cd"
+    },
+    "id": "d12dc730cb2a62c6096584c77fb871cac7d09d93987eb450bdd734dad44f5f86",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "20e12aee5507777c2730a358307a07c23f5c521caaa5ea26196d67db7d4d6865",
+    "replayed": "20e12aee5507777c2730a358307a07c23f5c521caaa5ea26196d67db7d4d6865",
+    "sha": "916c8894618b0ccc18bc4ca016381571ac61687b065f91e618ae32d7cbfc09ef"
+  },
+  "TwistedHecke": {
+    "deps": {
+      "TwistedAction": "8791158fe5f8624faa0e9363dbcc88999e8112681431dd4207b156bbcfb4404a",
+      "TwistedFinite": "ade44559f8ade404208080058b8d304e966d8cda0121dd57a8c07e39f6bbf813"
+    },
+    "id": "d0be4fb32221fe6a6c575f8bf7cb30e6e9b3987f865bcd285a658587df3186c2",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "afb288c459432e4d7177845a2e326274f6abcbe551cd888e333d7a054e4b7c7b",
+    "replayed": "afb288c459432e4d7177845a2e326274f6abcbe551cd888e333d7a054e4b7c7b",
+    "sha": "fa0eea84c21676fc34c0f5aff02b95392238e288e3fa2b02b268f36d70e98f70"
+  },
+  "TwistedRegular": {
+    "deps": {
+      "SlashBase": "eaf8c10f3ea7e43758aaae97c298960840e52ca8d946cfced975e3980ce7ea36",
+      "SlashLaplace": "ae2a5f0353e9029b40e78270fce458fad3fc460d8f4924371d45e862308671a4"
+    },
+    "id": "a0029703711842848f90f227e45d64c2d1443176b2b5944bd8fe8a00c15f5d50",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "85b5a726de36cfb2b1f6e9f608ce4846b880bd02f3ec0f4ddbe50db1cb9c947e",
+    "replayed": "85b5a726de36cfb2b1f6e9f608ce4846b880bd02f3ec0f4ddbe50db1cb9c947e",
+    "sha": "97b80e3e70eeada8e32edacaa8768578f800ea17a99959b92033595fd3a3cc34"
+  },
+  "UniformCover": {
+    "deps": {
+      "UniformCoverChart": "c3df798b442371a53d01b0c796864c410933a1bd3d36bc612b34071db477e269"
+    },
+    "id": "276f1a34ecf7eafd6408dd9d0086dc52a8f2b910ba325e32274d45664db5e379",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "93df213adbcf2beacbde6d66c5c6ee9c6a1535762a47bf1cc12ad6c5d54b66c3",
+    "replayed": "93df213adbcf2beacbde6d66c5c6ee9c6a1535762a47bf1cc12ad6c5d54b66c3",
+    "sha": "3b896c40025737e68fd4fc297a79f6c0980a8cd015a821207c7ff10dd4ae1b2e"
+  },
+  "UniformCoverChart": {
+    "deps": {
+      "AtCusps": "a8d2e7877dd9efe2198d0dd2d8784b033880ffa0cf6d86d5bbdd94c4303cabcf",
+      "UniformCoverMaps": "9d45cf0f73aeb3858161fb5a3d3d3cfb29593b5049cc9b3dd53056ed4e614747"
+    },
+    "id": "c3df798b442371a53d01b0c796864c410933a1bd3d36bc612b34071db477e269",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "729c79b5e33c70f66b7cbd1a6bd99b631be6414b06133cef58cc33688699abfd",
+    "replayed": "729c79b5e33c70f66b7cbd1a6bd99b631be6414b06133cef58cc33688699abfd",
+    "sha": "91242ef6391b75ca1a01277646fcdbb1d9fde1ee7067d40be272a399e0f0093d"
+  },
+  "UniformCoverIntrinsic": {
+    "deps": {
+      "UniformCover": "276f1a34ecf7eafd6408dd9d0086dc52a8f2b910ba325e32274d45664db5e379"
+    },
+    "id": "54ff7e35a9e55aa73242866f8ba2cec642f746433bc0017ecc5515c8bb3e5b74",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "7128b2cc84cc3796028ef03614f2f66c82d7a21e9974237f23899c0830d3cad3",
+    "replayed": "7128b2cc84cc3796028ef03614f2f66c82d7a21e9974237f23899c0830d3cad3",
+    "sha": "7eb47f240bb59476d47cc67ed6bc302f55422d182a64ab00195ac1a576ee5b89"
+  },
+  "UniformCoverLift": {
+    "deps": {
+      "AtlasFilling": "a83d2e2855155383434f40803f72bb47e0d4df6ea5540dde7d17c25eb130337b"
+    },
+    "id": "b5b06c5e1d03339dea21992c748bbb6531a10ff5d0036991441dbd03cd6aaf9f",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "d5b5ac30e50f070f19ececd28b7f9d03849cf6318fd29c265cab66d60a703db2",
+    "replayed": "d5b5ac30e50f070f19ececd28b7f9d03849cf6318fd29c265cab66d60a703db2",
+    "sha": "fa16d0b11908fb2fef4088b1c27820d964b07c16de31f67cc5a6b7878961e975"
+  },
+  "UniformCoverMaps": {
+    "deps": {
+      "UniformCoverLift": "b5b06c5e1d03339dea21992c748bbb6531a10ff5d0036991441dbd03cd6aaf9f"
+    },
+    "id": "9d45cf0f73aeb3858161fb5a3d3d3cfb29593b5049cc9b3dd53056ed4e614747",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "a42cc79ab68d1823e7970c75da42e7f317c11eba25d8ee4f87adbf2665d725a9",
+    "replayed": "a42cc79ab68d1823e7970c75da42e7f317c11eba25d8ee4f87adbf2665d725a9",
+    "sha": "678aa64132781f37e872048e191be10a5903e6467800499021d30cd7fe546d95"
+  },
+  "Variational": {
+    "deps": {
+      "Profile": "25aa2bf77103d94cecf89bcb6da798cba308f01a7f1f2132781fba056e690382"
+    },
+    "id": "ae7bea8343c529497685b535077cd0ae2a057ec787205ed02fdec0ba69d093fd",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "2bf1e3b12af406eba247d1fe623731a92776aed63c071db2d88bb97e8d5f7ee2",
+    "replayed": "2bf1e3b12af406eba247d1fe623731a92776aed63c071db2d88bb97e8d5f7ee2",
+    "sha": "934ed2303f293105c609c5698758f3a14d27817858724276b685e3aa6620f34d"
+  },
+  "WeakSpectrum": {
+    "deps": {
+      "Completion": "b760caf31a63b4721d9a207773870eab574a7682d6134438c0e3c775b1b8a25a",
+      "RankinConsequences": "9325d7430626bb16a26dc3f5481551b27b4d3fd716e6d0d806a5b99f9ac92a46"
+    },
+    "id": "7a0e73d635f6de5bdeef21de2377b39d018ffcdb70ec8af838fa8098dca825b5",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "a1d03868b69b1e5af7e5b2eee629024197f9592c4bcbe6689cfc0483d5d4da66",
+    "replayed": "a1d03868b69b1e5af7e5b2eee629024197f9592c4bcbe6689cfc0483d5d4da66",
+    "sha": "0a299cb276f81a4dd2ad5a1729f48448d202ea4f11aaa492ea729c8af1bfe42d"
+  },
+  "Weyl": {
+    "deps": {
+      "Geometry": "3d0548e580da6a1aabe3ffa943e8c8d836b3c1b13e7626782e1a0fb61e965dce"
+    },
+    "id": "b9005c69977742d04453aa29b9158e546c843fba7fa0097ee88598f0f57ec499",
+    "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "object": "ca2083e600a17eda9c26dd07460b9f5a9b1aa7a5ff96f25a090112cf3f268f1d",
+    "replayed": "ca2083e600a17eda9c26dd07460b9f5a9b1aa7a5ff96f25a090112cf3f268f1d",
+    "sha": "8e25a0300ca6c73ba7e88c60399e5de5fa7ac0b7b3730eaa6f452a5bcce6d030"
+  }
+}

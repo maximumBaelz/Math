@@ -1,0 +1,223 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+  exit 0, 0.06 s
+Checking 109 modules under tmp/proof-check
+Profile 6f3139357e30684585ade2457e8ca1d99a03fd01330c84e3700ac0198328ec84
+verified cache Profile
+Jets e98a85698dab4651b9679f983832712c245130b438cddf20c6e6116eb44a32c0
+Barrier 70789eeb1af02a72aa7215c275dec046a64bb4c85a85b9dd4e7e55d39ed69136
+verified cache Jets
+verified cache Barrier
+Comparison 450889d0bdeef26dd4029d655a5026b090383ae8430f940cb47e264c477ac55f
+verified cache Comparison
+SeriesData e09566e2938269f08f0892b404cd914619d39a520f90daeb52574ad82a2629ff
+verified cache SeriesData
+CuspGeometry ddc10ed9eabf1e0a8b04aa17db479d6483c46e711a4c8a822d94480247ebd54c
+verified cache CuspGeometry
+Kernel 08d776489e8d16ee2fc0798a91787e61dc4fdb640ca8e62c66584d13b2e3cf95
+verified cache Kernel
+Smooth 6f70d138ef99b0887e6141a41f1033997f8cbb356ea34dca9b80b04dbab081b9
+verified cache Smooth
+Variational 934ed2303f293105c609c5698758f3a14d27817858724276b685e3aa6620f34d
+verified cache Variational
+Lattice 31d791cd5a1a00f39b1baa4a68fa57be7d40b76994e45d35167967be7781ff83
+Orbit 116bfad576e7b2e6f73439b8340c54ff5da31ebf13a97323205ce70bf73f93e7
+verified cache Lattice
+verified cache Orbit
+MetricBounds 94d822571ab7f1887e69c7a7b6cbbbb0c616c24b363f6ec88bdc23d5166adcb5
+verified cache MetricBounds
+Hecke 92964e21dec8b03a0a31ac65b5ab1687f68e3c533364a00e77725aeae7634be8
+Primitive 235c39ccba2106394eb85c936ff3aefbb87198738b18a9fb01444b440bcfd0f1
+verified cache Primitive
+verified cache Hecke
+Coordinates 0d58b9dae39d3f3eda0a90cfdf28aeca577a389a2fac95652405c5c37aad8e88
+Dilation 9e46ac423d9aa7163367c9490301a6b8d1c51e5092e26a5c1558beb9f1456e18
+verified cache Coordinates
+verified cache Dilation
+Triangles a1814917f77679353728ee62a6ec7fe139dc9a4451cc07ff88187ce2eab2e40a
+verified cache Triangles
+CuspTransfer 4e40602bf4dfb72334b37fbd15d6797908e49dc184ccd41d22f50be45fec365d
+verified cache CuspTransfer
+Signs cc7fa6060cbad5cab8d182c6756eee57d5ca8e5c083f17f8557a3ade9cd5d53b
+Convergence 25f0606478a6e5974389133fd26dfd8ccc33e02a5380114f17efab86e26335ef
+verified cache Signs
+verified cache Convergence
+Invariance b9c7c77955ab7ffa2bb03b5369b092c12016578e7b4bec65a6097b6238fba10b
+Disk 33c2dd795e4cc81a1f6172ac393903c0faf09fd7d5444dd4729ef51d692a711c
+verified cache Invariance
+verified cache Disk
+Orbifold 87fe21169a864eb4bf4de8c078ae0a62370e0f28d9ec0e84a5ad04f3932b134f
+verified cache Orbifold
+RankinRows a9add8fdc719eca0ad41de239be71a94233024809a772d58ad4ff0bf20d62ccf
+Gauge 658233845886b4004d3936f293179630371f9c26d584604690305a06c697a720
+verified cache Gauge
+Infimum 6de5a4e8356e969aea52c0924d113fa8e0988f8570138a2c4034142a6b3ec6ff
+Densities d24e04775e6e6c7638876ae2fffb54b27220422329a8697c5c5b6845ccf88919
+verified cache Infimum
+verified cache Densities
+Diamonds f83c04a46a581dbaed8eca654c525629f53e759496be6db45a77f53ef27f1a18
+verified cache Diamonds
+Sharp 152b6aa779b94d09fa58b3ac269a6c5e66b479cb5ea254692d6afea4f6394459
+verified cache Sharp
+TheoremB a0e0484e82ab0fc76a65f0569cec0defe54e2652465becdafae6f973d73435f6
+verified cache TheoremB
+Tiles 7c272c432e4ffecc768922a31f58a2da07fbc4afe41954027ff7be423fe77f9e
+verified cache Tiles
+Forms 7e12b4adaf5deff9d2eb6276becbd01579e10bf1b4c27684e8bae18a21507801
+verified cache Forms
+Area 2bb7b78430ec2c87c6bf903dac7edb4a53090758ce2ce6d6039cebe2e6e329fa
+verified cache Area
+Consequences caae961a5996008f88cc9a6b03435142247b04a0d4396b5c136e01e55230d6ef
+verified cache Consequences
+  exit 0, 21.70 s
+RankinValue 8d159ab70d3772e5a68ebe08f4ec30bcd0bd479d02ce0ff6c9ac5b4986f418b9
+  exit 0, 15.47 s
+RankinTriangle 83af889dcc41acfbc8a0e9da36c43ccc6d40bbac2329c5bd5337cae2c3cda71c
+RankinArithmetic 1603277b52e3c4dcad9273dff498b5ce7322459cb5a73e6b389b1f2a24ed0d59
+  exit 0, 15.11 s
+RankinPrimes 9382456573875491d2f7c6f6501fc33aa10963fc3b35009c9b0465f2ab52a420
+RankinRecurrence 47febc97c28bebac2082afa191365c8105f5f92e2baaa744fca26f55cf0b0279
+  exit 0, 15.67 s
+  exit 0, 14.26 s
+  exit 0, 14.55 s
+RankinFactors bf73ecabaf0e4f49735463799bba45840ec0bf38bc10f3cd9fbf1aab4ea0c1e1
+  exit 0, 11.97 s
+RankinCount a173e7cb56af2eb398dca3d516c291e29a5d9032b197058f7588bedf8ab66577
+  exit 0, 12.00 s
+RankinOrbit 55f82a730160634383a81466e7cff367031fc294858c653a7cdbc85cab7736d7
+Step e4038aa44400f76c6eb4027cac89c75e7cd87f269230d504e9421fdd844dae25
+verified cache Step
+Gradient 60ed3170ba0e4d411bd4845ca550bb9a5b7cff34388edca59cc27223d95d728c
+verified cache Gradient
+AtCusps 06e24851b92e7ab65d30da785742b41855b589882fc6b62d3783cdce79d8019d
+verified cache AtCusps
+NonemptyTest 90a82d395603662971f4ed829a197199447fc107d1237bbcd4e98e993469fe1b
+verified cache NonemptyTest
+Filling 08cb415a0071ab769ee99f69068524d39dc1185f0aef4c25a27dda1964d444cd
+verified cache Filling
+  exit 0, 15.24 s
+RankinMinimum d52d0a2f70e6c4d20704fc9ef770702bb402aef6ad5ff3dcce79ba05ece4334c
+Maass 89a420073b4289332bdf512462dec81191c5a6c9d2e155154436e75a06d70f00
+verified cache Maass
+InterfaceCore 3fd66b5ad79dd6715e9a8c2ea84d41a754961a021108a74c0b17e61cd839a49f
+  exit 0, 16.36 s
+InterfaceCusp 207772ed75681e631ca1f43d8ab853014bfe30fe3ab4bd47017774062581a95d
+  exit 0, 17.80 s
+RankinConsequences 9c88b2d0dc6e50f82f1b491ea261a51037f38e2e568ec0f34a7c8438b290457c
+  exit 0, 16.83 s
+InterfaceHecke c7d3ee9ef9199f36270fe99936fcb1dbb20b14df5bd8ac304f73532f2dd389c0
+  exit 0, 17.27 s
+  exit 0, 24.70 s
+Interface 64dc0434bbf6c6950550d30a052b202f6a768b2197f84e2ee9c92b33a8425e55
+  exit 0, 25.09 s
+TraceCosets 4f3a3ee445a41d492022a48c87985dbbd54be1652063fa7e040d4939e0d5576d
+TraceAdd c04424a5b56b4fc0abf36ee3b1aba4a38432f582b042977b17f4828252fe95e4
+FrickeBase 45f40de56c60e9417888cf62a5a219faa8d9dac4c879711890c76cdc533fe4c6
+  exit 0, 23.08 s
+  exit 0, 23.91 s
+FrickeAction d1af7d1065f7abdfcef1e2449f0d9ac3d968874548a3f897bbc6fd8c49b918be
+  exit 0, 24.23 s
+TraceAction 3aa3fe1ec039e333075ada27674f1db8b873d1bc8139542bcfc3983c5f861f69
+CommutingBase 4df916d61d7c68ea5354875999cd2d3a0010a8aa39e4ce6e2b15f22671c09dce
+  exit 0, 21.05 s
+  exit 0, 20.86 s
+CommutingSums cdbe91727266e7d9e3be6dbfceb715b86a45692ffb8a726e78e405c4a28d34fc
+  exit 0, 21.42 s
+SlashRows 0e500c1330748b9e8a35836e5c2be53ddce0c9be3cc6ba2a7d3e9c37c8da2c7b
+  exit 0, 15.67 s
+Commuting 190cd94e2935fb10e425dd341e0d4717ab7375772a7ea5c0b89feecf7e72c76e
+  exit 0, 15.36 s
+SlashBranches 1d0e642eb782bde6d917b1c27f7d4bbc65bb13d4d956ee1f77b3700f5c82e251
+  exit 0, 14.59 s
+SlashLaplace 4bb34f78509c99616b871449d5b14eeaf2d94052533f2f949e63dfed445dfaac
+  exit 0, 15.38 s
+SlashBase 9f4b7bade8f96b8b0720469bafb8e3a67ec2d53e747031e148a9bf7ca96cb446
+  exit 0, 13.17 s
+  exit 0, 12.75 s
+SlashPull 8ff1a2fe1986d48a956af111e4018e0dbde37fd6528b9a8888fbbcc96d6eb2fd
+LocalArithmetic b26f103edb3ff56d7838a32ce351ad8837cf0e2e0e44321560890dc49cd956db
+verified cache LocalArithmetic
+Geometry c0843ca46b05ccacd3797ad15b8135056c0c63cbb1dd5115e664bc10c54f59fc
+verified cache Geometry
+PrimeGenus 87fd96a38b5699650a05474d341d743030a5c21178805393a81da47e4910e97f
+verified cache PrimeGenus
+LargeTrace b8fc9a2e7625cc8e209d22127a97421cb315627fab1746cf6dc35523d51eecad
+verified cache LargeTrace
+Displacement b17fe66d475c40d12f6eb4360f9748b2c3bfa0dc2211d5b39269a535f44259ed
+verified cache Displacement
+AOrderPacking 9d418b5eff986282b547ff1f8649f186275d2e3fee28d7c0568774dfc98955b3
+  exit 0, 15.01 s
+Fricke a7d4259277791eb8cd462d5bcc92cf00d93fe64d333b7e92fb66d1127d5ca898
+AOrderAlgebra d8c9c2dd57e4b5b705318b373ec7a03cce946e319503954f83b59db5b22c2b8f
+  exit 0, 16.19 s
+  exit 0, 14.75 s
+  exit 0, 15.38 s
+AOrderReal b033679c6b149ecba1a26b430dba0d5aa2831ade2d2f7a8cf367999f23bf73a2
+AOrderLocal 7bf414769ea97d48d9f07fec9d797c51055f6d0c19c81a2bb7de8051bc735e67
+  exit 0, 15.39 s
+  exit 0, 15.92 s
+AOrder 760f45485a78c5e83ae92abb0c4146c6666400126b3694c65ae6af1dc5937e2c
+  exit 0, 13.39 s
+AOrderDiscrete 9a558454520e7abd3450d5b3968fcd2fad85062e207b9dbed39be64af2096eca
+  exit 0, 14.31 s
+AOrderColours 593132f41c0b84d749df0912b3410037251d06fc4f748d9245f2db9276c17c4a
+  exit 0, 14.38 s
+AOrderCompact 6abd362e768cfb4d29906e98217ca6e4db6e1639fe7a70a247b9bc84f466fadc
+DomainIndex d9dacdb4f121372317b81d4f01e5f9655b7af385e435645ddc351e2b555ca0fc
+  exit 0, 14.83 s
+DomainBoundary 4d210fe95cc323dc4151bb8579c16bd1eb0ed7cd96f2399463bd1a1ba3704500
+  exit 0, 16.75 s
+TraceEndpoint 2fc955deac3427d6549815c1e29d881c043d5e24453267c2ccf941bd029ea869
+  exit 0, 15.09 s
+Domain 7cdc432623fa664955f66c74bfdaee5c684957b07031d395d6955094c0d0cf6c
+  exit 0, 15.77 s
+  exit 0, 14.70 s
+DomainEnergy 9299711a740754d1a8d96c571db8e6c4391b2c50402879b08c043fa4ca980396
+DomainVolume 1ce1f4dad8a0630037dd2dfa413d0fd896c76366e733dd0f97d5372ba249b80c
+  exit 0, 14.14 s
+DomainGap 78dc976737116147c364dcb27ffddd139d6c9629d7b93b12b232542dc4e38083
+ModularIndexLift a0468e8f4cde2bce098d80846351d18fb0e014afdabed644111ae063b11283ac
+  exit 0, 14.97 s
+  exit 0, 13.53 s
+ModularIndexCount 8522a7c8f2ef3b08cb09c384fb6dd9b1faa0d116d57b83d5b4daa0a7689faddc
+  exit 0, 15.67 s
+  exit 0, 11.73 s
+ModularIndex af6bfdefb6d9ea83dead54fdbe8e3c6ac4300a208857ee11f14210424c97dc79
+AtlasDisk 288e3c82cfe0a72dffb2399c276a804fdba537cf97d68b6a454ef5ca6f35d741
+  exit 0, 13.70 s
+Atlas c5fd819092893dca24ec02124bd906888799023a98eea1f950a233410a8ecd0b
+  exit 0, 14.67 s
+DomainQuotient dbc62c067ae13f4104ace6d88e459f167e8829e9e39c5c516f2c19ff94273f93
+  exit 0, 14.99 s
+AtlasEquivariance 989f935e1fecf708106680521e40bd8c185a34e7b239e0ce641a03eb3a714f59
+CurvatureLocal ce34d566504dddacd59641f8a3855affb56c906a31b96ab42516f6afd92cee53
+  exit 0, 15.22 s
+  exit 0, 15.53 s
+  exit 0, 15.67 s
+Curvature e396546a5487fe0c096e871efce443b53205dae536836c90efc85ed747e8b50f
+TwistedRegular 97b80e3e70eeada8e32edacaa8768578f800ea17a99959b92033595fd3a3cc34
+  exit 0, 16.89 s
+TwistedFinite d2cfc848a679e326697afddf2a3ae212825739e83dfaa2433a284ed86cf0309d
+  exit 0, 17.52 s
+AtlasFilling 780eb405586ddf8950078d157dd3a060299b257584ea1fab1b16a0bf2019532f
+SplitDefs a22e2816fd9c2a713dff7ba27eaa69ccd3b7dc11b9488f87df4ee86c8d239f70
+  exit 0, 19.25 s
+  exit 0, 19.19 s
+  exit 0, 19.34 s
+SplitBranch 08158f5818ad709894f34a9dc5f298de3fe3e64bae6e3a1328c38076c03adb64
+SlashOperators 931bb5f940d5d03677a4e958587415d3c4c50f7aeddcd28977a453bab75b27f8
+  exit 0, 19.09 s
+SlashMixed dfaf1d947ae7706a93567b5aea10cb41f8a99c975ab9ce22bc359986415fa346
+  exit 0, 19.92 s
+TwistedCusps 41939e3cd4b5ec365db59c12a89bf06c4248fc03cf0546a4014b3d528b73527d
+  exit 0, 16.81 s
+Plancherel d3e2d0f6e2cf01acea2298c93723af86d76fe3963bc640665a10d12f7fd51a0e
+  exit 0, 17.01 s
+TwistedFormula 916c8894618b0ccc18bc4ca016381571ac61687b065f91e618ae32d7cbfc09ef
+  exit 0, 16.84 s
+HexOrbit 59d6ab752d851a5bf8f6e9c717e206fd61ce709efa76f2b1e460dfcd28150f52
+Completion e87262b6cefc92905959562a8d837f70ebd0d444e9d2ee9f9e7d86dacf2a3788
+  exit 0, 16.16 s
+  exit 0, 17.59 s
+  exit 0, 48.69 s
+Compilation PASS after 633.55s
+Done after 633.89s

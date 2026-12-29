@@ -1,0 +1,280 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,left=24mm,right=24mm,top=23mm,bottom=23mm]{geometry}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage[scale=.95]{sourcesanspro}
+\usepackage{microtype,booktabs,xcolor}
+\definecolor{navy}{HTML}{152D42}
+\definecolor{teal}{HTML}{006E68}
+\definecolor{mist}{HTML}{ECF5F3}
+\definecolor{slate}{HTML}{42596B}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Selberg surfaces of prime genus and a quantitative cusp-filling bound},pdfauthor={Research note}]{hyperref}
+\newcommand{\current}{9924a353b78b2920c20fdf585ae0e302d6206451}
+\newcommand{\git}[3]{\href{https://github.com/constantterm/gln/blob/\current/#1\#L#2}{#3}}
+\newcommand{\src}[2]{\git{Challenge.lean}{#1}{#2}}
+\newcommand{\mr}[3]{\href{https://github.com/leanprover-community/mathlib4/blob/v4.34.1/Mathlib/#1.lean\#L#2}{#3}}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\g}{\Gamma}
+\newcommand{\PSL}{\mathrm{PSL}_2}
+\newcommand{\SL}{\mathrm{SL}_2}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\Area}{\operatorname{area}}
+\newcommand{\gap}{\lambda_{\rm gap}}
+\newcommand{\sinc}{\mathcal S}
+\newcommand{\Eis}{\mathcal E}
+\newcommand{\cpt}{\mathcal F}
+\newcommand{\LD}{L(2,\chi_{-3})}
+\newcommand{\refe}[1]{\hyperlink{#1}{\textsf{[#1]}}}
+\newcommand{\scap}[1]{{\sffamily\bfseries\fontsize{9.6}{12}\selectfont\color{teal}#1}}
+\newcommand{\hdr}[2]{\pdfbookmark[1]{#2}{sec\thepage}\noindent\scap{#1}\par\vspace{1.5pt}{\sffamily\bfseries\color{navy}\fontsize{21.5}{24.5}\selectfont #2\par}\vspace{4pt}}
+\newcommand{\lead}[1]{\par\smallskip{\sffamily\bfseries\color{navy}#1}\enspace}
+\newcommand{\callout}[1]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{10pt}\colorbox{mist}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\color{navy}#1\end{minipage}}\endgroup\par\smallskip}
+\newcommand{\entry}[2]{\par\noindent\hangindent=35pt\hangafter=1\makebox[35pt][l]{\hypertarget{#1}{\scap{[#1]}}}#2\par}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.4pt plus 1pt minus 0.8pt}
+\linespread{1.065}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+\ifdefined\presscopy\pagestyle{empty}\else\pagestyle{plain}\fi
+\begin{document}
+\setlength{\abovedisplayskip}{6.5pt}
+\setlength{\belowdisplayskip}{6.5pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4.5pt}
+\pdfbookmark[1]{The prime-genus construction}{main}
+\scap{SPECTRAL GEOMETRY \hspace{6pt} / \hspace{6pt} RESEARCH NOTE \hspace{6pt} / \hspace{6pt} 29 DECEMBER 2026}
+
+{\fontsize{29}{31}\selectfont\bfseries\color{navy}Selberg surfaces of prime genus\par}
+{\sffamily\fontsize{15}{19}\selectfont\color{slate}and a quantitative bound for filling modular cusps\par}
+\vspace{4pt}
+Hide, Macera and Thomas ask whether closed hyperbolic surfaces with first positive Laplace eigenvalue at least $1/4$ exist in arbitrarily large genus \refe{HMT}, Problem 1.3. We use curvature $-1$ and the nonnegative Laplacian $-y^2(\partial_x^2+\partial_y^2)$ throughout.
+
+\callout{\textbf{Theorem A.} Assume the two Maass-form statements on page 2 from \refe{G}. For every prime $p$ there is a connected closed orientable hyperbolic surface $S_p$ with
+\[
+                  g(S_p)=p,\qquad \lambda_1(S_p)>\tfrac14 .
+\]
+Under S alone the same construction gives $\lambda_1(S_p)\geq 1/4$, sufficient for Problem 1.3.}
+
+\lead{1. Choose the discriminant.}
+Put $D=13p$ for $p\ne13$ and $D=5\cdot37$ for $p=13$. In either case $D$ is a product of two distinct primes. Choose the rational quaternion algebra $B$ ramified exactly at those two finite primes \refe{V}. It is a division algebra split over $\R$. Fix a real splitting and a maximal order $\OO\subset B$. Set
+\[
+ S_p=(\OO^1/\{\pm1\})\backslash\HH,\qquad
+ \OO^1=\{u\in\OO:\operatorname{nrd}(u)=1\}.
+\]
+The projective norm-one group is a cocompact lattice \refe{BJ}. The quotient is connected.
+
+\lead{2. Exclude cone points.}
+A nonidentity elliptic element would lift to a unit $u$ of integral reduced trace $t$ with $|t|<2$. Its reduced characteristic polynomial $T^2-tT+1$ has discriminant $-4$ or $-3$. One ramified prime $q$ is $13$ or $37$, hence $q\equiv1\bmod 12$. Both discriminants are nonzero squares in $\Q_q$ by quadratic reciprocity and Hensel's lemma. Thus $(u-r)(u-s)=0$ with distinct central roots $r,s$ in the division algebra $B\otimes\Q_q$. This forces $u$ to be scalar, whose reduced characteristic polynomial has a double root. The contradiction proves smoothness.
+
+\lead{3. Compute the genus.}
+The maximal-order area formula \refe{BJ}, (2.1), gives
+\[
+ 4\pi(g-1)=\Area(S_p)=\frac{\pi}{3}\prod_{\ell\mid D}(\ell-1)=4\pi(p-1).
+\]
+For $p=13$ the product is $4\cdot36=144$. Thus $g=p$ in all cases.
+
+\lead{4. Transfer the spectrum.}
+By \refe{BJ}, Theorem 5.1, the positive spectrum of $S_p$ equals the Maass new spectrum of $\g_0(D)$ with trivial character. The argument on page 2 excludes eigenvalues below $1/4$ and, for this squarefree new spectrum, equality. This proves Theorem A. \hfill$\square$
+
+The prime genera are unbounded, which suffices for \refe{HMT}. The statement for \emph{every integer} $g\ge2$ would require more.
+
+\lead{A subsequence with growing systole.}
+Fix an integer $T\ge3$. By Dirichlet's theorem, choose arbitrarily large primes $p>\max(13,T^2)$ with $p\equiv1\bmod {8\cdot (T^2)!}$. For $3\le t\le T$, each odd prime divisor $\ell$ of $t^2-4$ is a square modulo $p$ by reciprocity, since $p\equiv1\bmod \ell$ and $p\equiv1\bmod 4$. The factor $2$ is a square modulo $p$ as well. Hensel's lemma lifts the nonzero square discriminant to $\Q_p$. The argument at $p$ therefore excludes hyperbolic elements of absolute trace at most $T$. The translation-length formula gives
+\[
+                 \operatorname{sys}(S_p)\ge 2\operatorname{arcosh}((T+1)/2).
+\]
+Choosing the primes successively larger as $T\to\infty$ proves the claim.
+
+\clearpage
+\hdr{01 \quad ARITHMETIC INPUT}{What the formal result must say}
+Write $\g_0(M)$ for the subgroup of $\SL(\Z)$ with $M\mid c$ in the lower left entry. We use weight-zero Maass cusp forms with $f(\gamma z)=\chi(d)f(z)$, where $\chi$ is a Dirichlet character modulo $M$, extended by zero on nonunits. For a prime $\ell$ set
+\[
+ T_\ell f(z)=\frac{1}{\sqrt\ell}\left(\chi(\ell) f(\ell z)
+              +\sum_{b=0}^{\ell-1} f\left(\frac{z+b}{\ell}\right)\right).
+\]
+When $\ell\mid M$ we write $U_\ell=T_\ell$. This normalization matters at the endpoint.
+
+\callout{\textbf{S.} For every $M\ge1$ and $\chi$, a nonzero such cusp form with Laplace eigenvalue $\mu$ that is a $T_\ell$ eigenvector for every $\ell\nmid M$ has
+$\mu=1/4+t^2$ for some $t\in\R$.
+
+\smallskip
+\textbf{U.} If $\mu=1/4$, $\ell\mid M$ and $U_\ell f=c_\ell f$ for a nonzero such cusp form, then $c_\ell=0$ or $c_\ell^m=1$ for some positive integer $m$.}
+
+\lead{Where these assertions occur.}
+We use the second conjunct of the following result in \refe{G}.
+\begin{center}
+\git{Results/Main.lean}{152-L155}{\texttt{Results.eigenvalue\_one\_quarter\_implies\_artin}}
+\end{center}
+The upstream development points to 
+\git{Results/Clauses/AutomorphicForms/MaassForms/Main.lean}{17-L24}{\texttt{MaassFormsAdelic.result}}. Its \src{25007-L25009}{\texttt{forms}} field evaluated at a positive $M$ and a character $\chi$ yields two propositions. The first, \texttt{DefinitionsAgree}, yields S. The second, \texttt{Eigenvalues}, gives U.
+
+\lead{Extracting S.}
+The forward implication of \src{24951-L24952}{\texttt{DefinitionsAgree.eigenforms}} yields a real $t$ as above. The \src{18060-L18070}{input predicate} permits arbitrary complex $\mu$ and specifies smoothness, the Laplace equation, the transformation law, moderate growth, vanishing cusp integrals, nonvanishing and the displayed good-prime equations. Set the unconstrained entries of the eigenvalue sequence to zero. The cusp integrals run over length $M$, a full period since $\g(M)$ is normal and contains translation by $M$. Cusp decay gives the growth condition. The \mr{Analysis/InnerProductSpace/Laplacian}{233-L236}{mathlib Laplacian} here is the Euclidean sum of second derivatives, multiplied in the predicate by $-y^2$.
+
+\lead{Extracting U.}
+The \src{24943-L24945}{\texttt{alg}} equivalence identifies the two predicates for cusp forms. The first clause of \src{24969-L24971}{\texttt{Eigenvalues}} gives the stated alternative. In \src{24892-L24894}{\texttt{maassHecke}}, the divisor pairs for a prime are $(1,\ell)$ and $(\ell,1)$. For $\ell\mid M$ the latter term vanishes, giving exactly our $U_\ell$.
+
+\lead{Excluding equality in Theorem A.}
+Simultaneous diagonalization on the trivial-character cuspidal eigenspace excludes $\mu<1/4$ by S. To exclude equality, take any new vector $f$ at this eigenvalue and a prime $\ell\mid D$. Write $u=f|W_\ell$ for its partial Fricke transform. Both traces to level $D/\ell$ vanish. Expanding the $\ell+1$ cosets gives $\sqrt\ell\,U_\ell f=-u$ and $\sqrt\ell\,U_\ell u=-f$. If $f+u\ne0$, it has eigenvalue $-1/\sqrt\ell$. Otherwise $f$ has eigenvalue $1/\sqrt\ell$. In both cases $0<|c_\ell|<1$, contradicting U. See also \refe{SH}.
+
+\lead{Minimal input for the original question.}
+For existence with the weak inequality, it suffices to apply S to trivial-character Hecke eigenforms at levels $13p$ for infinitely many primes $p\ne13$. No claim about Galois representations or about the other theorems in \refe{G} is required.
+
+\clearpage
+\hdr{02 \quad A SECOND CONSTRUCTION}{Filling cusps gives a strict inequality}
+Among the two Maass inputs we use only S here. For $N\ge7$ let $Y_N=\g(N)\backslash\HH$ be the principal modular surface and let $X_N$ be its conformal compactification with its own curvature $-1$ metric. These are the Platonic surfaces studied by Brooks \refe{B}.
+
+\lead{Topology.}
+Reduction modulo $N$ is onto. Counting matrices in $\SL(\Z/N\Z)$ and identifying $\pm I$ gives the projective index $d_N=N^3\prod_{\ell\mid N}(1-\ell^{-2})/2$. The group is torsion free since an elliptic trace $0,\pm1$ cannot be $2\bmod N$. All cusp widths are $N$ by normality, so there are $d_N/N$ cusps. The area $d_N\pi/3$ and Gauss--Bonnet give
+\[
+ g_N=1+\frac{d_N(N-6)}{12N}.
+\]
+In particular $g_N\ge2$ and $g_N\to\infty$, since the product is at least $1/\zeta(2)$.
+
+\lead{The gap on the punctured surface.}
+Take the infimum $\gap(Y)$ of the Rayleigh quotient over nonzero mean-zero functions in $H^1(Y)$, using completion in the function and gradient norms. For $Y_N$ the continuous spectrum begins at $1/4$ and the residual spectrum consists only of constants \refe{BSY}. Suppose there were a nonzero eigenfunction $f$ with eigenvalue in $(0,1/4)$. It would be cuspidal.
+
+The function $f(Nz)$ has the same eigenvalue and is invariant under $\g_1(N^2)$. Indeed conjugation by $\mathrm{diag}(N,1)$ sends $\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$ to $\left(\begin{smallmatrix}a&Nb\\c/N&d\end{smallmatrix}\right)\in\g(N)$ when $a\equiv d\equiv 1\pmod{N^2}$ and $c\equiv0\pmod{N^2}$. Cuspidality persists under this rational change of coordinates and finite cover. In coordinates taking infinity to the respective cusps, the rational change is affine with positive slope. It takes the new integration period to an integer multiple of the old one. Decompose under $\g_0(N^2)/\g_1(N^2)$ and choose a nonzero character component. The good-prime Hecke operators commute on its finite-dimensional cuspidal eigenspace \refe{H}, so there is a simultaneous eigenvector. S now gives a contradiction. Hence $\gap(Y_N)=1/4$.
+
+\lead{The variational comparison.}
+Write $\rho_Y|dz|,\rho_X|dz|$ for the two metrics pulled to $\HH$ on the common punctured surface. Put $m_N=\inf_{\HH}(\rho_Y/\rho_X)^2$. Take a real first eigenfunction $u$ on $X_N$ and let $c$ be its mean on $Y_N$. Boundedness and finite area give $u\in L^2(Y_N)$. In dimension two the inverse metric in the energy cancels the conformal factor in the area element, giving finite and equal energies and hence $u\in H^1(Y_N)$. Thus
+\begin{align*}
+ \lambda_1(X_N)\int_{X_N}u^2\dd A_X
+ &=\int_{Y_N}|\nabla u|^2\dd A_Y\\
+ &\ge \gap(Y_N)m_N\int_{X_N}(u-c)^2\dd A_X
+ \ \ge\ \gap(Y_N)m_N\int_{X_N}u^2\dd A_X .
+\end{align*}
+The last step uses $\int_{X_N}u\dd A_X=0$. The deleted points have zero $X_N$-area.
+
+\lead{Strict gain.}
+Set $a=2\pi/N$. The projection $\HH\to X_N$ factors through $q=e^{iaz}$ and extends across $q=0$ to a holomorphic map from the disk. Applying Schwarz--Pick to this disk map yields
+\[
+           \rho_X(z)\le\frac{2a|q|}{1-|q|^2}
+             =\frac{a}{\sinh(ay)},\qquad \rho_Y(z)=\frac{1}{y}.
+\] Normality makes the ratio invariant under $\PSL(\Z)$ since its action extends to conformal automorphisms of $X_N$. In the standard domain $y\ge\sqrt3/2$. Hence $m_N\ge(\sinh(\pi\sqrt3/N)/(\pi\sqrt3/N))^2>1$. \hfill$\square$
+
+\clearpage
+\hdr{03 \quad QUANTITATIVE COMPARISON}{Combining the contributions of all cusps}
+Let $\chi_{-3}$ be the quadratic character of conductor $3$, and set $L=\LD$. Put $\sinc(t)=\sinh(t)/t$ for $t>0$. The following metric estimate is independent of S and U.
+
+\callout{\textbf{Theorem B.} For every integer $N\ge7$,
+\[
+ \lambda_1(X_N)\ \ge\ m_N\gap(Y_N),\qquad
+ m_N\ \ge\ \sinc\left(\frac{\sqrt{135L}}{N}\right)^2
+ \ >\ 1+\frac{45L}{N^2}.
+\]
+Moreover $m_N=1+45L/N^2+O(N^{-4})$. Under S this yields
+$\lambda_1(X_N)>1/4+45L/(4N^2)$, where $45L/4=8.78965214\ldots$}
+
+\lead{The comparison function.}
+Put $a=2\pi/N$, $D_0=y^2(\partial_x^2+\partial_y^2)$, $F=\log(\rho_Y/\rho_X)$, $h(t)=\log\sinc(t)$ and $b(v)=1-e^{-2v}$. The curvature equation and direct differentiation give
+\[
+                  D_0 F=b(F),\qquad t^2 h''(t)=b(h(t)).
+\]
+Write $G=\PSL(\Z)$ and let $G_\infty$ stabilize infinity. For $y_\gamma=\im(\gamma z)$, define
+\[
+ \Eis(z)=\sum_{\gamma\in G_\infty\backslash G}y_\gamma^2,\qquad
+ T=a\sqrt{\Eis},\qquad Y=ay.
+\]
+On compact sets, each summand and its derivatives through order two are $O_K((c^2+d^2)^{-2})$ for the primitive bottom row $(c,d)$ up to sign, since $y_\gamma=y/|cz+d|^2$. Thus $D_0(T^2)=2T^2$. By invariance, $|\nabla_{\rm hyp}y_\gamma|=y_\gamma$. The triangle inequality gives $|\nabla_{\rm hyp}T|\le T$. Set $\eta=1-|\nabla_{\rm hyp}T|^2/T^2$. Then $D_0T=\eta T$ and
+\[
+       D_0h(T)=b(h(T))+ \eta\,R(T),\qquad R(t)=t h'(t)-b(h(t)).
+\]
+
+\lead{The sign of the error.}
+Multiplying $R(t)$ by $\sinh^2t$ gives $J(t)=t\cosh t\sinh t-2\sinh^2t+t^2$. Both $J$ and $J'$ vanish at zero. Since $J''(t)=4\sinh t\,(t\cosh t-\sinh t)\ge0$, we have $R(t)\ge0$.
+
+\lead{Maximum principle.}
+In the standard domain $\Eis-y^2=O(1/y)$. Indeed summing $y^2/((cx+d)^2+c^2y^2)^2$ over $d\in\Z$ costs $O(1/(c^3 y))$ for $c\ge1$ by integral comparison. Thus $T-Y\to0$ at the cusp. Page 3 gives $F\ge h(Y)$ and $0\le h'\le1$, so $\liminf(F-h(T))\ge0$. A negative minimum, lifted to $\HH$ even at an elliptic point, would give $0\le D_0(F-h(T))\le b(F)-b(h(T))<0$. Hence $F\ge h(T)$.
+
+\lead{The constant.}
+Summing over multiples of primitive pairs gives $2\zeta(4)\Eis(z)=\sum'_{c,d\in\Z}(y/|cz+d|^2)^2$, omitting $(0,0)$. Rankin's minimum and evaluation \refe{R} give
+\[
+   \min \Eis=\Eis(e^{i\pi/3})=\frac{9\zeta(2)L}{4\zeta(4)}
+                 =\frac{135L}{4\pi^2}.
+\]
+Monotonicity and $(\sinh t/t)^2>1+t^2/3$ prove both lower bounds. Since $g_N\asymp N^3$, the explicit gain has order $g_N^{-2/3}$. At $N=101$, one has $515{,}100$ sheets, $5{,}100$ cusps, $g_N=40{,}376$, and under S, $\lambda_1(X_N)>0.25086$.
+
+\clearpage
+\hdr{04 \quad SHARPNESS OF THE METRIC ESTIMATE}{A matching upper bound at the hexagonal point}
+
+We prove that $45L$ is optimal for the comparison factor $m_N$. This leaves open whether the first eigenvalue admits a larger gain. Write $\varepsilon =1/N$, so $a=2\pi \varepsilon$.
+
+\lead{Gradient deficit.}
+In the standard domain, $T^2-Y^2=O(\varepsilon^2/y)$ by page 4. The identity term in $\tfrac12\nabla_{\rm hyp}T^2$ has norm $Y^2$, and all the others together have norm at most $T^2-Y^2$. Thus $2Y^2\le T^2+T|\nabla_{\rm hyp}T|$. Since $|\nabla_{\rm hyp}T|\le T$,
+\[
+ \eta T^2=T^2-|\nabla_{\rm hyp}T|^2\le4(T^2-Y^2).
+\]
+Here $T\ll \varepsilon y$ since $y\ge\sqrt3/2$. Fix an absolute $C\ge1$ with $\eta T^3\le C\varepsilon^3$ everywhere. We also have $\eta T\le C\varepsilon$ by splitting at $T=\varepsilon$ and using $\eta\le1$.
+
+\lead{A radial correction.}
+Put $k=32C\varepsilon^3$, $s=16C\varepsilon$ and take $N$ large enough that $k\le1/4$ and $s\le1$. Set $w(t)=s+t+t/(1+t)$ and $P=h(T)+kw(T)$. At $t=T$ we have
+\[
+ D_0P=b(h(t))+\eta R(t)+k\eta tw'(t)-\frac{2k(1-\eta)t^2}{(1+t)^3}.
+\]
+We show $D_0P\le b(P)$ on the whole surface.
+
+\lead{Where $0<t\le1$.}
+We have $th'(t)\le t^2/3$ because $(3+t^2)\sinh t-3t\cosh t$ vanishes at zero and has derivative $t(t\cosh t-\sinh t)\ge0$. Thus $h(t)\le t^2/6$. The bound $e^{2h(t)}\ge1+t^2/3$ gives $R(t)\le t^4$. Since $w'\le2$, $\eta t^3\le k/32$ and $\eta t\le s/16$,
+\[
+ \eta R(t)+k\eta tw'(t)\le kt/32+ks/8\le kw(t)/4 .
+\]
+For $v=kw(t)\le1$, we have $b(h(t)+v)-b(h(t))=e^{-2h(t)}(1-e^{-2v})\ge v/4$. Indeed $e^{-2h(t)}\ge 1/2$ and concavity gives $1-e^{-2v}\ge v/2$. This proves the desired inequality in this range.
+
+\lead{Where $t\ge1$.}
+Now $R(t)\le t$ since $h'\le1$. Also $\eta\le1/2$, so
+\[
+ \eta R(t)+k\eta tw'(t)\le 2\eta t\le \frac{k}{8t}
+                  \le\frac{2k(1-\eta)t^2}{(1+t)^3}.
+\]
+Consequently $D_0 P\le b(h(t))\le b(P)$.
+
+\lead{Comparison at infinity.}
+For fixed $N$ the compact metric is $\sigma(q)|dq|$ near $q=0$, where $\sigma$ is smooth and positive. Thus $F=Y-\log Y-\log\sigma(q)$ and $F-h(Y)$ stays bounded. As $T\ge Y$ and $kw(T)\to\infty$, any positive maximum of $F-P$ occurs in the interior. There $0\ge D_0(F-P)\ge b(F)-b(P)>0$, so $F\le P$.
+
+\lead{Evaluate at $z_*=e^{i\pi/3}$.}
+Here $T=\sqrt{135L}\,\varepsilon$ and $kw(T)=O(\varepsilon^4)$. Using $h(T)\le T^2/6$ gives $m_N\le e^{2F(z_*)}\le 1+45L\varepsilon^2+O(\varepsilon^4)$. The lower bound on page 4 completes the proof. \hfill$\square$
+
+\clearpage
+\hdr{05 \quad VERIFICATION AND REFERENCES}{What the Lean proofs establish}
+
+\callout{\textbf{Conditional results.} Lean checks both local arguments with explicit hypotheses. The files use two projected statements from \refe{G}. The upstream proofs were neither imported nor replayed. Each classical input below is also an explicit parameter.}
+
+\lead{Prime genera.}
+\texttt{PrimeResults.lean} proves Theorem A and constructs a sequence with both genus and systole tending to infinity. Its classical inputs are the maximal-order area formula, Gauss--Bonnet expressed using $\dim_{\Q}\operatorname{Hom}(\Gamma,(\Q,+))=2g$, discrete spectral resolution on compact quotients, and the spectral correspondence in \refe{BJ}. The code constructs the orders, proves compactness and derives the bad-prime eigenvalue alternative from trace identities.
+
+\lead{Filling cusps.}
+\texttt{PrincipalResults.lean} starts with a modular compactification and a holomorphic disk covering. It proves the metric and variational inequalities using the $H^1$ graph closure of smooth functions. The equality $\gap(Y_N)=1/4$ uses S and the cuspidal and continuous spectral expansion with no nonconstant residual term. Identifying the infimum on $X_N$ with an attained least positive eigenvalue uses compact spectral resolution. Its genus calculation uses Gauss--Bonnet.
+
+\lead{A weaker hypothesis.}
+Even without S, the variational inequality gives a gap of at least $1/4$ on the filled surfaces for arbitrarily large genera if infinitely many levels satisfy
+\[
+           \gap(Y_N)\ge \frac14\,\sinc\left(\frac{\sqrt{135L}}{N}\right)^{-2}.
+\]
+
+\vspace{4pt}
+{\sffamily\bfseries\large\color{navy}Sources and precise locations\par}
+\begingroup
+\fontsize{10}{11.6}\selectfont
+\setlength{\parskip}{4pt}
+\entry{HMT}{W. Hide, D. Macera and J. Thomas. \href{https://arxiv.org/pdf/2508.14874\#page=2}{Spectral gap with polynomial rate for Weil--Petersson random surfaces}. arXiv:2508.14874, p.~2, Problem 1.3.}
+\entry{G}{Anonymous. \href{https://github.com/constantterm/gln/tree/\current}{\texttt{constantterm/gln}}, snapshot \texttt{9924a353b78b}. See \git{Results/Main.lean}{152-L155}{\texttt{Results/Main.lean}, lines 152--155} and the linked definitions on page 2. Comparison target \src{37647-L37648}{\texttt{Challenge.lean}, lines 37647--37648}.}
+\entry{V}{J. Voight. \href{https://jvoight.github.io/quat-book.pdf\#page=230}{Quaternion Algebras}. Main Theorem 14.1.3, classification by ramification.}
+\entry{BJ}{J. Bolte and S. Johansson. \href{https://arxiv.org/pdf/math/9805018\#page=3}{A spectral correspondence for Maa\ss\ waveforms}. Equation (2.1) and \href{https://arxiv.org/pdf/math/9805018\#page=20}{Theorem 5.1}, pp.~3 and 20 of the preprint.}
+\entry{SH}{A. Seymour-Howell. \href{https://arxiv.org/pdf/2201.08760\#page=4}{Rigorous computation of Maass cusp forms of squarefree level}. Section 2.4, coefficients at primes dividing a squarefree level.}
+\entry{B}{R. Brooks. \href{https://ems.press/content/serial-article-files/42824}{Platonic surfaces}. Comment. Math. Helv. \textbf{74} (1999), 156--170.}
+\entry{BSY}{C. Burrin, U. Shapira and S. Yu. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC8827300/}{Translates of rational points along expanding closed horocycles on the modular surface}. Subsection on spectral decomposition, including the residual spectrum.}
+\entry{H}{P. Humphries. \href{https://arxiv.org/pdf/1609.06740\#page=8}{Density theorems for exceptional eigenvalues for congruence subgroups}. Sections 2--3, in particular the decomposition on p.~8.}
+\entry{R}{R. A. Rankin. \href{https://doi.org/10.1017/S2040618500035668}{A minimum problem for the Epstein zeta-function}. Theorem and equation (4), applied at $s=2$.}
+\endgroup
+
+\end{document}
+

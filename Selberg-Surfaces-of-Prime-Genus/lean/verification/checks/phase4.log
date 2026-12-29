@@ -1,0 +1,688 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+  exit 0, 0.05 s
+Checking 174 modules under tmp/proof-check
+Maass 89a420073b4289332bdf512462dec81191c5a6c9d2e155154436e75a06d70f00
+Hecke 92964e21dec8b03a0a31ac65b5ab1687f68e3c533364a00e77725aeae7634be8
+LocalArithmetic b26f103edb3ff56d7838a32ce351ad8837cf0e2e0e44321560890dc49cd956db
+verified cache Maass
+verified cache Hecke
+Profile 6f3139357e30684585ade2457e8ca1d99a03fd01330c84e3700ac0198328ec84
+verified cache LocalArithmetic
+verified cache Profile
+Geometry c0843ca46b05ccacd3797ad15b8135056c0c63cbb1dd5115e664bc10c54f59fc
+verified cache Geometry
+Barrier 70789eeb1af02a72aa7215c275dec046a64bb4c85a85b9dd4e7e55d39ed69136
+verified cache Barrier
+ModularIndexLift a0468e8f4cde2bce098d80846351d18fb0e014afdabed644111ae063b11283ac
+Dilation 9e46ac423d9aa7163367c9490301a6b8d1c51e5092e26a5c1558beb9f1456e18
+Jets e98a85698dab4651b9679f983832712c245130b438cddf20c6e6116eb44a32c0
+verified cache Dilation
+verified cache Jets
+verified cache ModularIndexLift
+Variational 934ed2303f293105c609c5698758f3a14d27817858724276b685e3aa6620f34d
+Lattice 31d791cd5a1a00f39b1baa4a68fa57be7d40b76994e45d35167967be7781ff83
+verified cache Variational
+Triangles a1814917f77679353728ee62a6ec7fe139dc9a4451cc07ff88187ce2eab2e40a
+verified cache Lattice
+verified cache Triangles
+PrimeGenus 87fd96a38b5699650a05474d341d743030a5c21178805393a81da47e4910e97f
+verified cache PrimeGenus
+AOrderAlgebra d8c9c2dd57e4b5b705318b373ec7a03cce946e319503954f83b59db5b22c2b8f
+verified cache AOrderAlgebra
+ModularIndexCount 8522a7c8f2ef3b08cb09c384fb6dd9b1faa0d116d57b83d5b4daa0a7689faddc
+verified cache ModularIndexCount
+Comparison 450889d0bdeef26dd4029d655a5026b090383ae8430f940cb47e264c477ac55f
+FrickeBase 45f40de56c60e9417888cf62a5a219faa8d9dac4c879711890c76cdc533fe4c6
+Weyl 8e25a0300ca6c73ba7e88c60399e5de5fa7ac0b7b3730eaa6f452a5bcce6d030
+verified cache FrickeBase
+verified cache Weyl
+verified cache Comparison
+Infimum 6de5a4e8356e969aea52c0924d113fa8e0988f8570138a2c4034142a6b3ec6ff
+verified cache Infimum
+FiniteCuspBase f1a8cd838a9a7e045c97e8ebb3240567059b5089d301890c2c40bc2cca6701d7
+verified cache FiniteCuspBase
+FrickeAction d1af7d1065f7abdfcef1e2449f0d9ac3d968874548a3f897bbc6fd8c49b918be
+LargeTrace b8fc9a2e7625cc8e209d22127a97421cb315627fab1746cf6dc35523d51eecad
+verified cache FrickeAction
+verified cache LargeTrace
+AOrderReal b033679c6b149ecba1a26b430dba0d5aa2831ade2d2f7a8cf367999f23bf73a2
+AOrderLocal 7bf414769ea97d48d9f07fec9d797c51055f6d0c19c81a2bb7de8051bc735e67
+verified cache AOrderReal
+verified cache AOrderLocal
+AOrderConic 8a89f9b1f2c36a442651e16b6d18d767dd8fda4103c5da33c52085dded4bd283
+CuspTransfer 4e40602bf4dfb72334b37fbd15d6797908e49dc184ccd41d22f50be45fec365d
+verified cache CuspTransfer
+SeriesData e09566e2938269f08f0892b404cd914619d39a520f90daeb52574ad82a2629ff
+verified cache SeriesData
+AOrderTrace ab598d23f3ddd4f416dd2d75b1b1915310810fdd643f8001f0f1b16ae2d6e033
+verified cache AOrderTrace
+InteriorLines 471929519003931a52137bb854f521934b68f538bcc2f3159894651b6993e9ee
+verified cache InteriorLines
+InterfaceCore 3fd66b5ad79dd6715e9a8c2ea84d41a754961a021108a74c0b17e61cd839a49f
+verified cache InterfaceCore
+Diamonds f83c04a46a581dbaed8eca654c525629f53e759496be6db45a77f53ef27f1a18
+verified cache Diamonds
+AOrderUnits 320c29e2d4e7b3e449395c24e547e2e899fabe247e99b4b9a27b2349c75d704d
+Displacement b17fe66d475c40d12f6eb4360f9748b2c3bfa0dc2211d5b39269a535f44259ed
+verified cache AOrderUnits
+verified cache Displacement
+AOrderSplitting e62095b63f49120b75ba21109bd8a897f475ae703bf83bc5e8661420241718b5
+AOrderIntegral 95e215568765fd748034dfdbc3e3ffd28c41715a1380f07c11626cd71afa9294
+verified cache AOrderIntegral
+  exit 0, 11.00 s
+AOrderPrimitive 1f370d9a9f59c6c2cc3d8db937890389276db147b80e8250baa14162b97b6fd0
+CuspGeometry ddc10ed9eabf1e0a8b04aa17db479d6483c46e711a4c8a822d94480247ebd54c
+verified cache CuspGeometry
+Disk 33c2dd795e4cc81a1f6172ac393903c0faf09fd7d5444dd4729ef51d692a711c
+verified cache Disk
+InteriorMaximum afacf5ee77d2ac442bcb5e841cfe5fe9fa64dad0aa0e1c7291d6629082f43ffd
+verified cache InteriorMaximum
+InterfaceCusp 207772ed75681e631ca1f43d8ab853014bfe30fe3ab4bd47017774062581a95d
+verified cache InterfaceCusp
+CommutingBase 4df916d61d7c68ea5354875999cd2d3a0010a8aa39e4ce6e2b15f22671c09dce
+verified cache CommutingBase
+SlashRows 0e500c1330748b9e8a35836e5c2be53ddce0c9be3cc6ba2a7d3e9c37c8da2c7b
+verified cache SlashRows
+SlashLaplace 4bb34f78509c99616b871449d5b14eeaf2d94052533f2f949e63dfed445dfaac
+verified cache SlashLaplace
+AOrderPacking 9d418b5eff986282b547ff1f8649f186275d2e3fee28d7c0568774dfc98955b3
+verified cache AOrderPacking
+AOrder 760f45485a78c5e83ae92abb0c4146c6666400126b3694c65ae6af1dc5937e2c
+verified cache AOrder
+AOrderDeterminant e1ff0c4d5cd0f588816781e44329d8eee44029d2fa045d0475b3ed3ceaf9fc81
+  exit 0, 11.94 s
+AOrderMaximal 26cc90736d1523c2d84c9c4a014689bc700540dae1542dc24fa7efb337362e8f
+  exit 0, 11.09 s
+AOrderHilbert 467b76d62f2697bd27bbb17c29169f2ee7cda2708637f672caf7e137373bc4d4
+  exit 0, 11.36 s
+AOrderRamified e44f75577f458e8a983b902f750f87e13f48cbd047279245427764676d068ae9
+  exit 0, 11.34 s
+Kernel 08d776489e8d16ee2fc0798a91787e61dc4fdb640ca8e62c66584d13b2e3cf95
+verified cache Kernel
+InteriorDisk 68c9b98dee260c3bdb830778ddd1d660d6b13691965e35ed5cc3883a2b45c913
+verified cache InteriorDisk
+SystoleCover fa5398aa99afe967d9cd1f8140ad74ae48b9d58a4337d11881ad2540fa2dd637
+verified cache SystoleCover
+InterfaceHecke c7d3ee9ef9199f36270fe99936fcb1dbb20b14df5bd8ac304f73532f2dd389c0
+verified cache InterfaceHecke
+CommutingSums cdbe91727266e7d9e3be6dbfceb715b86a45692ffb8a726e78e405c4a28d34fc
+verified cache CommutingSums
+SlashBranches 1d0e642eb782bde6d917b1c27f7d4bbc65bb13d4d956ee1f77b3700f5c82e251
+verified cache SlashBranches
+AOrderDiscrete 9a558454520e7abd3450d5b3968fcd2fad85062e207b9dbed39be64af2096eca
+verified cache AOrderDiscrete
+Smooth 6f70d138ef99b0887e6141a41f1033997f8cbb356ea34dca9b80b04dbab081b9
+verified cache Smooth
+Interior 03d6bd98aac67e607391b43d73a142a8cedf801aa672bf81ae6ccffbbfb95129
+verified cache Interior
+SystoleMetric b193f147e8e373ef6dce7307768121928c35900941f4576ff040fc2df5750ef9
+verified cache SystoleMetric
+SystoleGeodesic 1eb59b65ca2142f5887c9d4d349ec18609b70e2b9f1d0142a50a4939622af63a
+verified cache SystoleGeodesic
+Interface 64dc0434bbf6c6950550d30a052b202f6a768b2197f84e2ee9c92b33a8425e55
+verified cache Interface
+Commuting 190cd94e2935fb10e425dd341e0d4717ab7375772a7ea5c0b89feecf7e72c76e
+verified cache Commuting
+AOrderColours 593132f41c0b84d749df0912b3410037251d06fc4f748d9245f2db9276c17c4a
+verified cache AOrderColours
+Orbit 116bfad576e7b2e6f73439b8340c54ff5da31ebf13a97323205ce70bf73f93e7
+verified cache Orbit
+SplitDefs a22e2816fd9c2a713dff7ba27eaa69ccd3b7dc11b9488f87df4ee86c8d239f70
+verified cache SplitDefs
+SystoleAttainment 1ddd83bce8e76ac35ead9e14a67830a84d09acf3ee595e82bd7f4781857d653b
+verified cache SystoleAttainment
+SystoleLoops 5f60d4c0d1758cad917501d5ee4c83c0e7a6c7db7b2d5ef56ac4946d169315d0
+verified cache SystoleLoops
+TraceCosets 4f3a3ee445a41d492022a48c87985dbbd54be1652063fa7e040d4939e0d5576d
+verified cache TraceCosets
+TraceAdd c04424a5b56b4fc0abf36ee3b1aba4a38432f582b042977b17f4828252fe95e4
+verified cache TraceAdd
+SlashBase 9f4b7bade8f96b8b0720469bafb8e3a67ec2d53e747031e148a9bf7ca96cb446
+verified cache SlashBase
+AOrderCompact 6abd362e768cfb4d29906e98217ca6e4db6e1639fe7a70a247b9bc84f466fadc
+verified cache AOrderCompact
+MetricBounds 94d822571ab7f1887e69c7a7b6cbbbb0c616c24b363f6ec88bdc23d5166adcb5
+verified cache MetricBounds
+SplitBranch 08158f5818ad709894f34a9dc5f298de3fe3e64bae6e3a1328c38076c03adb64
+verified cache SplitBranch
+SlashPerm 1e9dd975b93c092be36c52241bcf04bfb48a8795ae9beb604ad354edac75a4d8
+verified cache SlashPerm
+SystoleMinimum ea32903073d7452e2c6dca3658f9b02a7b87f88f5a7f242475c4b09b125e7f84
+verified cache SystoleMinimum
+TraceAction 3aa3fe1ec039e333075ada27674f1db8b873d1bc8139542bcfc3983c5f861f69
+verified cache TraceAction
+SlashPull 8ff1a2fe1986d48a956af111e4018e0dbde37fd6528b9a8888fbbcc96d6eb2fd
+verified cache SlashPull
+  exit 0, 10.83 s
+Primitive 235c39ccba2106394eb85c936ff3aefbb87198738b18a9fb01444b440bcfd0f1
+verified cache Primitive
+Sharp 152b6aa779b94d09fa58b3ac269a6c5e66b479cb5ea254692d6afea4f6394459
+verified cache Sharp
+TwistedRegular 97b80e3e70eeada8e32edacaa8768578f800ea17a99959b92033595fd3a3cc34
+verified cache TwistedRegular
+SlashWeight 88e33ea59d16dc8acdf90d4c7de2604a908dcae2b6c8fde96d2da314bc8a9dd3
+verified cache SlashWeight
+SystoleTrace f0eb801253528467a0f1014884beef0f0f5390c6305d3478f012778914b09b7e
+verified cache SystoleTrace
+Fricke a7d4259277791eb8cd462d5bcc92cf00d93fe64d333b7e92fb66d1127d5ca898
+verified cache Fricke
+Coordinates 0d58b9dae39d3f3eda0a90cfdf28aeca577a389a2fac95652405c5c37aad8e88
+verified cache Coordinates
+  exit 0, 11.17 s
+TheoremB a0e0484e82ab0fc76a65f0569cec0defe54e2652465becdafae6f973d73435f6
+verified cache TheoremB
+AOrderExistence 8ff731fa2ddbdb37d0cb13ec7171fa229825ef968e1d9dc6aa47ba67b0e4c4aa
+TwistedFinite d2cfc848a679e326697afddf2a3ae212825739e83dfaa2433a284ed86cf0309d
+verified cache TwistedFinite
+TwistedCusps 41939e3cd4b5ec365db59c12a89bf06c4248fc03cf0546a4014b3d528b73527d
+verified cache TwistedCusps
+SlashOperators 931bb5f940d5d03677a4e958587415d3c4c50f7aeddcd28977a453bab75b27f8
+verified cache SlashOperators
+SystoleProduct c516e4214157bfea5b2f6ae77719b7754c74aedd90b42422f3ea734f1806f62e
+FiniteCuspTransport 775150822b0572f1dbe7a1c591fa3620cb5b81c5cae4e9de50f91ce21320f77e
+verified cache FiniteCuspTransport
+TraceEndpoint 2fc955deac3427d6549815c1e29d881c043d5e24453267c2ccf941bd029ea869
+verified cache TraceEndpoint
+Signs cc7fa6060cbad5cab8d182c6756eee57d5ca8e5c083f17f8557a3ade9cd5d53b
+verified cache Signs
+Convergence 25f0606478a6e5974389133fd26dfd8ccc33e02a5380114f17efab86e26335ef
+verified cache Convergence
+FiniteCuspTail 934ec7c620b6c47192ec96ad829f9aa030d164472c4e6b19e9696dfb0745a5ca
+verified cache FiniteCuspTail
+SlashMixed dfaf1d947ae7706a93567b5aea10cb41f8a99c975ab9ce22bc359986415fa346
+verified cache SlashMixed
+L3Digits 7b4ba97cfaf48bd7b1cb95bcf9c151a8d0307800f3a7cc8eab82990f78831754
+  exit 0, 11.92 s
+ABridge bed0eb4315cc5bf922243fd97802e0f6ea3036ec58192fb83d31e5fb9ff06868
+verified cache ABridge
+Invariance b9c7c77955ab7ffa2bb03b5369b092c12016578e7b4bec65a6097b6238fba10b
+verified cache Invariance
+TwistedFormula 916c8894618b0ccc18bc4ca016381571ac61687b065f91e618ae32d7cbfc09ef
+verified cache TwistedFormula
+Orbifold 87fe21169a864eb4bf4de8c078ae0a62370e0f28d9ec0e84a5ad04f3932b134f
+verified cache Orbifold
+TwistedAction 55bad9222054d043e2149171a82310af82a1482df0ec1594fb9aadfb61cce2c7
+verified cache TwistedAction
+SystoleSequence 52f429ef23e49a0dc4959a82b6628cfbe20b61c50f855baf6204e16dc8b1c13e
+verified cache SystoleSequence
+Gauge 658233845886b4004d3936f293179630371f9c26d584604690305a06c697a720
+verified cache Gauge
+TwistedHecke fa0eea84c21676fc34c0f5aff02b95392238e288e3fa2b02b268f36d70e98f70
+verified cache TwistedHecke
+RankinRows a9add8fdc719eca0ad41de239be71a94233024809a772d58ad4ff0bf20d62ccf
+verified cache RankinRows
+  exit 0, 12.08 s
+Densities d24e04775e6e6c7638876ae2fffb54b27220422329a8697c5c5b6845ccf88919
+verified cache Densities
+FiniteCusp 53e3e23119c4573b135eb722db9e91aa63cbebde9027421f5640dd804ce3fb6c
+  exit 0, 13.02 s
+SystolePaper 4d0776c3cb49240783f2f7cba22cbb2b4a2f1748b435fac52a9766f7c2b6b560
+SquarePairBase 679ffa514e76a4c7f03f35fb648f08721ede3766d360da27bbed456ecec08367
+verified cache SquarePairBase
+SquareSumShell fce241f9244c4cc1fc623eeb6fffb5a02a5da345b4c90bac80098805ef8f3e91
+verified cache SquareSumShell
+Tiles 7c272c432e4ffecc768922a31f58a2da07fbc4afe41954027ff7be423fe77f9e
+verified cache Tiles
+AtlasDisk 288e3c82cfe0a72dffb2399c276a804fdba537cf97d68b6a454ef5ca6f35d741
+verified cache AtlasDisk
+CurvatureLocal ce34d566504dddacd59641f8a3855affb56c906a31b96ab42516f6afd92cee53
+verified cache CurvatureLocal
+SquarePair 45a35fdb56a348d5ece53ab3d49154d121b96ca559675c1e25333cd9f36aaab5
+verified cache SquarePair
+SquareSum 687521ce3021e67b9cf0a3a3754ec22e165825567ec02d3b665fa8d6be3053f0
+verified cache SquareSum
+Area 2bb7b78430ec2c87c6bf903dac7edb4a53090758ce2ce6d6039cebe2e6e329fa
+verified cache Area
+Forms 7e12b4adaf5deff9d2eb6276becbd01579e10bf1b4c27684e8bae18a21507801
+verified cache Forms
+Atlas c5fd819092893dca24ec02124bd906888799023a98eea1f950a233410a8ecd0b
+verified cache Atlas
+Curvature e396546a5487fe0c096e871efce443b53205dae536836c90efc85ed747e8b50f
+verified cache Curvature
+DomainIndex d9dacdb4f121372317b81d4f01e5f9655b7af385e435645ddc351e2b555ca0fc
+verified cache DomainIndex
+DomainBoundary 4d210fe95cc323dc4151bb8579c16bd1eb0ed7cd96f2399463bd1a1ba3704500
+verified cache DomainBoundary
+Consequences caae961a5996008f88cc9a6b03435142247b04a0d4396b5c136e01e55230d6ef
+verified cache Consequences
+AtlasEquivariance 989f935e1fecf708106680521e40bd8c185a34e7b239e0ce641a03eb3a714f59
+verified cache AtlasEquivariance
+Domain 7cdc432623fa664955f66c74bfdaee5c684957b07031d395d6955094c0d0cf6c
+verified cache Domain
+ModularIndex af6bfdefb6d9ea83dead54fdbe8e3c6ac4300a208857ee11f14210424c97dc79
+verified cache ModularIndex
+CuspsIndexWidth eb42d16e2e14a09adf1dc3b945c41a7550ae479b7da8e2d0610e93cd96d7a459
+verified cache CuspsIndexWidth
+CuspsIndexFree 1688a79504de0a13ada24f96e09e094d2fb740dd0fa5346900e044dd18f2ff6b
+verified cache CuspsIndexFree
+Step e4038aa44400f76c6eb4027cac89c75e7cd87f269230d504e9421fdd844dae25
+verified cache Step
+AtlasFilling 780eb405586ddf8950078d157dd3a060299b257584ea1fab1b16a0bf2019532f
+verified cache AtlasFilling
+DomainEnergy 9299711a740754d1a8d96c571db8e6c4391b2c50402879b08c043fa4ca980396
+verified cache DomainEnergy
+GenusGrowthBase fde393d32c2ea17a3accc1069dbe9b4bd52e916916e0cf80d03fb8b4eb4d79c6
+verified cache GenusGrowthBase
+RankinValue 8d159ab70d3772e5a68ebe08f4ec30bcd0bd479d02ce0ff6c9ac5b4986f418b9
+verified cache RankinValue
+CuspsIndexOrbits cf90f192b9374e999db5916527338a0c3627d36015aa049088fdd89f7a5fef01
+verified cache CuspsIndexOrbits
+DomainVolume 1ce1f4dad8a0630037dd2dfa413d0fd896c76366e733dd0f97d5372ba249b80c
+verified cache DomainVolume
+AtCusps 06e24851b92e7ab65d30da785742b41855b589882fc6b62d3783cdce79d8019d
+verified cache AtCusps
+Gradient 60ed3170ba0e4d411bd4845ca550bb9a5b7cff34388edca59cc27223d95d728c
+verified cache Gradient
+GenusGrowthIntegral e273a380dd2a5b4c66f1aa6f67a655dedf46493bdd354140033739af5b7570d2
+verified cache GenusGrowthIntegral
+RankinTriangle 83af889dcc41acfbc8a0e9da36c43ccc6d40bbac2329c5bd5337cae2c3cda71c
+verified cache RankinTriangle
+RankinArithmetic 1603277b52e3c4dcad9273dff498b5ce7322459cb5a73e6b389b1f2a24ed0d59
+verified cache RankinArithmetic
+CuspsIndexScaling cf795f8e4d8e1aef68bbab0f78e44505eef0504f6dd4a94ae6b30f775fbc3613
+verified cache CuspsIndexScaling
+DomainGap 78dc976737116147c364dcb27ffddd139d6c9629d7b93b12b232542dc4e38083
+verified cache DomainGap
+HexOrbit 59d6ab752d851a5bf8f6e9c717e206fd61ce709efa76f2b1e460dfcd28150f52
+verified cache HexOrbit
+UniformCoverLift fa16d0b11908fb2fef4088b1c27820d964b07c16de31f67cc5a6b7878961e975
+verified cache UniformCoverLift
+NonemptyTest 90a82d395603662971f4ed829a197199447fc107d1237bbcd4e98e993469fe1b
+verified cache NonemptyTest
+RankinRecurrence 47febc97c28bebac2082afa191365c8105f5f92e2baaa744fca26f55cf0b0279
+verified cache RankinRecurrence
+RankinPrimes 9382456573875491d2f7c6f6501fc33aa10963fc3b35009c9b0465f2ab52a420
+verified cache RankinPrimes
+DomainQuotient dbc62c067ae13f4104ace6d88e459f167e8829e9e39c5c516f2c19ff94273f93
+verified cache DomainQuotient
+UniformCoverMaps 678aa64132781f37e872048e191be10a5903e6467800499021d30cd7fe546d95
+verified cache UniformCoverMaps
+CuspEdgeHeight 91a59fcf894c5efd738c3a0a7b53cecb3f8926d91b07a62f0a6151a9c5e4d7e0
+verified cache CuspEdgeHeight
+Filling 08cb415a0071ab769ee99f69068524d39dc1185f0aef4c25a27dda1964d444cd
+verified cache Filling
+RankinFactors bf73ecabaf0e4f49735463799bba45840ec0bf38bc10f3cd9fbf1aab4ea0c1e1
+verified cache RankinFactors
+CuspsIndex c597b6aa75b537235b09d24abaecb20ba766cd290715920818f8effccf42ff6f
+verified cache CuspsIndex
+UniformCoverChart 91242ef6391b75ca1a01277646fcdbb1d9fde1ee7067d40be272a399e0f0093d
+  exit 0, 13.17 s
+CuspEdgeGradient 5cd868798d29c3f52ff9d2d7dce1a4af4480497c3a8725e4c7029687fe7eb9c6
+verified cache CuspEdgeGradient
+CuspEdgeMoments e15d7538e272b0c0eff502cedab322e7d1d49e1419dd8bb7eb92ce714ea62760
+verified cache CuspEdgeMoments
+Plancherel d3e2d0f6e2cf01acea2298c93723af86d76fe3963bc640665a10d12f7fd51a0e
+verified cache Plancherel
+RankinCount a173e7cb56af2eb398dca3d516c291e29a5d9032b197058f7588bedf8ab66577
+verified cache RankinCount
+  exit 0, 13.27 s
+CuspEdgeBound be98d0da130b8093d78d4983ba6f11028bf05c118becdc4ec9de86249d017352
+verified cache CuspEdgeBound
+RankinOrbit 55f82a730160634383a81466e7cff367031fc294858c653a7cdbc85cab7736d7
+verified cache RankinOrbit
+Completion e87262b6cefc92905959562a8d837f70ebd0d444e9d2ee9f9e7d86dacf2a3788
+verified cache Completion
+DomainCuspDeriv b9753d9287e1b8509ba7160eaf2ec138062548f8efd7e799b7c6f5973e3f9593
+verified cache DomainCuspDeriv
+  exit 0, 13.45 s
+UniformCover 3b896c40025737e68fd4fc297a79f6c0980a8cd015a821207c7ff10dd4ae1b2e
+CuspEdge 0cf4af3fd4145dc977e30979a8b399e5cb9d8eb9969a49352fff1e7a4ecbdd12
+verified cache CuspEdge
+RankinMinimum d52d0a2f70e6c4d20704fc9ef770702bb402aef6ad5ff3dcce79ba05ece4334c
+verified cache RankinMinimum
+DomainMass 7df38e3e3484a3f64b67371f570e4f863356b662f1d4a9369c7ff6c5d2fd8821
+verified cache DomainMass
+LocalHecke 01945c7b2e26617f42637356edabc690ae01d16e2c522f9ad8ac9e546312ce10
+  exit 0, 12.09 s
+UniformCoverIntrinsic 7eb47f240bb59476d47cc67ed6bc302f55422d182a64ab00195ac1a576ee5b89
+RankinConsequences 9c88b2d0dc6e50f82f1b491ea261a51037f38e2e568ec0f34a7c8438b290457c
+verified cache RankinConsequences
+GenusGrowth f4f4b68d23c79f71b7b4e53e07266f9bb20128c54cfea8d6ba650fb183242575
+verified cache GenusGrowth
+WeakSpectrum 0a299cb276f81a4dd2ad5a1729f48448d202ea4f11aaa492ea729c8af1bfe42d
+verified cache WeakSpectrum
+  exit 0, 12.27 s
+TrivialLevel 0983c247e65d72031e111825ae191ecbea6ff9b8ba84fd2433597e3e796a3244
+Rellich c1be9838bb6b71d40c368351d34589c6180402c5fe19feb4fb43f42e880cedb6
+verified cache Rellich
+ClosedBounds bfd62493f11c356c450122c1beb96d2606f3ef4e7db35fd7e3d4827fc1ca9175
+  exit 0, 12.58 s
+  exit 0, 13.69 s
+  exit 0, 13.89 s
+Compilation PASS after 86.22s
+replay confirmed Maass
+replay confirmed Hecke
+replay confirmed Triangles
+replay confirmed Dilation
+replay confirmed InterfaceCore
+replay confirmed InterfaceCusp
+replay confirmed InterfaceHecke
+replay confirmed Interface
+replay confirmed TraceCosets
+replay confirmed Diamonds
+replay confirmed TraceAdd
+replay confirmed FrickeBase
+replay confirmed TraceAction
+replay confirmed FrickeAction
+replay confirmed CommutingBase
+replay confirmed CommutingSums
+replay confirmed Commuting
+replay confirmed SlashRows
+replay confirmed SlashBranches
+replay confirmed SlashBase
+replay confirmed SlashLaplace
+replay confirmed SlashPull
+replay confirmed Fricke
+replay confirmed LocalArithmetic
+replay confirmed Geometry
+replay confirmed PrimeGenus
+replay confirmed LargeTrace
+replay confirmed Displacement
+replay confirmed AOrderPacking
+replay confirmed AOrderAlgebra
+replay confirmed AOrderReal
+replay confirmed AOrderLocal
+replay confirmed CuspTransfer
+replay confirmed AOrder
+replay confirmed AOrderColours
+replay confirmed AOrderCompact
+replay confirmed TraceEndpoint
+replay confirmed AOrderDiscrete
+replaying ABridge
+  exit 0, 17.69 s
+replay confirmed ABridge
+replaying Weyl
+  exit 0, 19.56 s
+replay confirmed Weyl
+replaying AOrderConic
+  exit 0, 19.64 s
+replay confirmed AOrderConic
+replaying AOrderTrace
+  exit 0, 18.62 s
+replay confirmed AOrderTrace
+replaying AOrderUnits
+  exit 0, 19.66 s
+replay confirmed AOrderUnits
+replaying AOrderDeterminant
+  exit 0, 19.70 s
+replay confirmed AOrderDeterminant
+replaying AOrderIntegral
+  exit 0, 19.38 s
+replay confirmed AOrderIntegral
+replaying AOrderMaximal
+  exit 0, 20.17 s
+replay confirmed AOrderMaximal
+replaying AOrderSplitting
+  exit 0, 20.28 s
+replay confirmed AOrderSplitting
+replaying AOrderHilbert
+  exit 0, 21.62 s
+replay confirmed AOrderHilbert
+replaying AOrderPrimitive
+  exit 0, 22.28 s
+replay confirmed AOrderPrimitive
+replay confirmed Profile
+replay confirmed Barrier
+replay confirmed Jets
+replay confirmed Comparison
+replay confirmed SeriesData
+replay confirmed CuspGeometry
+replay confirmed Kernel
+replay confirmed Smooth
+replay confirmed Orbit
+replay confirmed Variational
+replay confirmed Lattice
+replay confirmed MetricBounds
+replay confirmed Primitive
+replay confirmed Coordinates
+replay confirmed Signs
+replay confirmed Invariance
+replay confirmed Convergence
+replay confirmed Disk
+replay confirmed Orbifold
+replay confirmed Gauge
+replay confirmed Densities
+replay confirmed Infimum
+replay confirmed Sharp
+replay confirmed TheoremB
+replay confirmed Tiles
+replay confirmed Area
+replay confirmed Forms
+replay confirmed Consequences
+replay confirmed Step
+replay confirmed AtCusps
+replay confirmed AtlasDisk
+replay confirmed Atlas
+replaying AOrderExistence
+  exit 0, 22.81 s
+replay confirmed AOrderExistence
+replaying AOrderRamified
+  exit 0, 21.36 s
+replay confirmed AOrderRamified
+replaying AtlasEquivariance
+  exit 0, 20.95 s
+replay confirmed AtlasEquivariance
+replaying CurvatureLocal
+  exit 0, 20.80 s
+replay confirmed CurvatureLocal
+replaying Curvature
+  exit 0, 20.19 s
+replay confirmed Curvature
+replaying FiniteCuspBase
+  exit 0, 20.84 s
+replay confirmed FiniteCuspBase
+replaying AtlasFilling
+  exit 0, 21.06 s
+replay confirmed AtlasFilling
+replaying FiniteCuspTransport
+  exit 0, 20.72 s
+replay confirmed FiniteCuspTransport
+replaying TwistedFinite
+  exit 0, 21.12 s
+replay confirmed TwistedFinite
+replaying TwistedRegular
+  exit 0, 21.38 s
+replay confirmed TwistedRegular
+replaying FiniteCuspTail
+  exit 0, 19.19 s
+replay confirmed FiniteCuspTail
+replaying InteriorMaximum
+  exit 0, 19.47 s
+replay confirmed InteriorMaximum
+replaying InteriorLines
+  exit 0, 19.83 s
+replay confirmed InteriorLines
+replaying InteriorDisk
+  exit 0, 16.81 s
+replay confirmed InteriorDisk
+replaying SplitDefs
+  exit 0, 16.48 s
+replay confirmed SplitDefs
+replaying Interior
+  exit 0, 16.73 s
+replay confirmed Interior
+replaying SplitBranch
+  exit 0, 15.84 s
+replay confirmed SplitBranch
+replaying SlashOperators
+  exit 0, 15.80 s
+replay confirmed SlashOperators
+replaying TwistedCusps
+  exit 0, 16.00 s
+replay confirmed TwistedCusps
+replaying SlashMixed
+  exit 0, 15.61 s
+replay confirmed SlashMixed
+replaying TwistedFormula
+  exit 0, 16.81 s
+replay confirmed TwistedFormula
+replaying SlashPerm
+  exit 0, 16.75 s
+replay confirmed SlashPerm
+replaying SlashWeight
+  exit 0, 16.05 s
+replay confirmed SlashWeight
+replaying TwistedAction
+  exit 0, 17.22 s
+replay confirmed TwistedAction
+replay confirmed DomainIndex
+replay confirmed DomainBoundary
+replay confirmed Domain
+replay confirmed DomainEnergy
+replay confirmed Gradient
+replay confirmed NonemptyTest
+replaying TwistedHecke
+  exit 0, 17.28 s
+replay confirmed TwistedHecke
+replaying FiniteCusp
+  exit 0, 16.69 s
+replay confirmed FiniteCusp
+replaying CuspEdgeGradient
+  exit 0, 17.09 s
+replay confirmed CuspEdgeGradient
+replaying CuspEdgeHeight
+  exit 0, 17.33 s
+replay confirmed CuspEdgeHeight
+replaying CuspEdgeMoments
+  exit 0, 17.76 s
+replay confirmed CuspEdgeMoments
+replay confirmed Filling
+replaying CuspEdge
+  exit 0, 17.58 s
+replay confirmed CuspEdge
+replaying CuspEdgeBound
+  exit 0, 17.86 s
+replay confirmed CuspEdgeBound
+replay confirmed ModularIndexLift
+replay confirmed ModularIndexCount
+replay confirmed ModularIndex
+replaying Plancherel
+  exit 0, 15.84 s
+replay confirmed Plancherel
+replaying GenusGrowthBase
+  exit 0, 17.30 s
+replay confirmed GenusGrowthBase
+replay confirmed RankinRows
+replay confirmed RankinValue
+replay confirmed RankinTriangle
+replay confirmed RankinArithmetic
+replay confirmed RankinRecurrence
+replay confirmed RankinPrimes
+replay confirmed RankinFactors
+replay confirmed RankinCount
+replay confirmed RankinOrbit
+replay confirmed RankinMinimum
+replay confirmed RankinConsequences
+replaying LocalHecke
+  exit 0, 17.78 s
+replay confirmed LocalHecke
+replaying GenusGrowthIntegral
+  exit 0, 18.16 s
+replay confirmed GenusGrowthIntegral
+replaying CuspsIndexWidth
+  exit 0, 18.69 s
+replay confirmed CuspsIndexWidth
+replaying GenusGrowth
+  exit 0, 19.16 s
+replay confirmed GenusGrowth
+replaying CuspsIndexOrbits
+  exit 0, 18.53 s
+replay confirmed CuspsIndexOrbits
+replay confirmed DomainGap
+replay confirmed DomainVolume
+replay confirmed DomainQuotient
+replaying CuspsIndexScaling
+  exit 0, 19.84 s
+replay confirmed CuspsIndexScaling
+replaying CuspsIndexFree
+  exit 0, 19.84 s
+replay confirmed CuspsIndexFree
+replaying CuspsIndex
+  exit 0, 24.26 s
+replay confirmed CuspsIndex
+replaying Completion
+  exit 0, 37.44 s
+replay confirmed Completion
+replaying WeakSpectrum
+  exit 0, 38.22 s
+replay confirmed WeakSpectrum
+replaying DomainCuspDeriv
+  exit 0, 35.14 s
+replay confirmed DomainCuspDeriv
+replaying DomainMass
+  exit 0, 26.08 s
+replay confirmed DomainMass
+replaying Rellich
+  exit 0, 25.94 s
+replay confirmed Rellich
+replaying ClosedBounds
+  exit 0, 26.30 s
+replay confirmed ClosedBounds
+replaying L3Digits
+  exit 0, 21.61 s
+replay confirmed L3Digits
+replaying HexOrbit
+  exit 0, 23.09 s
+replay confirmed HexOrbit
+replaying SquarePairBase
+  exit 0, 19.86 s
+replay confirmed SquarePairBase
+replaying SquarePair
+  exit 0, 19.66 s
+replay confirmed SquarePair
+replaying SquareSumShell
+  exit 0, 19.69 s
+replay confirmed SquareSumShell
+replaying SquareSum
+  exit 0, 18.91 s
+replay confirmed SquareSum
+replaying SystoleCover
+  exit 0, 18.74 s
+replay confirmed SystoleCover
+replaying SystoleMetric
+  exit 0, 18.69 s
+replay confirmed SystoleMetric
+replaying SystoleGeodesic
+  exit 0, 17.94 s
+replay confirmed SystoleGeodesic
+replaying SystoleAttainment
+  exit 0, 17.36 s
+replay confirmed SystoleAttainment
+replaying SystoleLoops
+  exit 0, 17.25 s
+replay confirmed SystoleLoops
+replaying SystoleMinimum
+  exit 0, 17.00 s
+replay confirmed SystoleMinimum
+replaying SystoleTrace
+  exit 0, 16.95 s
+replay confirmed SystoleTrace
+replaying SystoleProduct
+  exit 0, 16.97 s
+replay confirmed SystoleProduct
+replaying SystoleSequence
+  exit 0, 16.22 s
+replay confirmed SystoleSequence
+replaying SystolePaper
+  exit 0, 16.27 s
+replay confirmed SystolePaper
+replaying TrivialLevel
+  exit 0, 16.28 s
+replay confirmed TrivialLevel
+replaying UniformCoverLift
+  exit 0, 15.75 s
+replay confirmed UniformCoverLift
+replaying UniformCoverMaps
+  exit 0, 16.42 s
+replay confirmed UniformCoverMaps
+replaying UniformCoverChart
+  exit 0, 17.12 s
+replay confirmed UniformCoverChart
+replaying UniformCover
+  exit 0, 20.69 s
+replay confirmed UniformCover
+replaying UniformCoverIntrinsic
+  exit 0, 33.23 s
+replay confirmed UniformCoverIntrinsic
+Kernel replay PASS 174 local modules
+Done after 633.42s

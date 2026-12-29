@@ -1,0 +1,2401 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+  exit 0, 0.08 s
+Checking 193 modules under tmp/proof-check
+Maass 89a420073b4289332bdf512462dec81191c5a6c9d2e155154436e75a06d70f00
+LocalArithmetic b26f103edb3ff56d7838a32ce351ad8837cf0e2e0e44321560890dc49cd956db
+Hecke 92964e21dec8b03a0a31ac65b5ab1687f68e3c533364a00e77725aeae7634be8
+verified cache Maass
+verified cache Hecke
+verified cache LocalArithmetic
+Profile 6f3139357e30684585ade2457e8ca1d99a03fd01330c84e3700ac0198328ec84
+ModularIndexLift a0468e8f4cde2bce098d80846351d18fb0e014afdabed644111ae063b11283ac
+verified cache ModularIndexLift
+verified cache Profile
+Dilation 9e46ac423d9aa7163367c9490301a6b8d1c51e5092e26a5c1558beb9f1456e18
+Geometry c0843ca46b05ccacd3797ad15b8135056c0c63cbb1dd5115e664bc10c54f59fc
+verified cache Dilation
+verified cache Geometry
+Jets e98a85698dab4651b9679f983832712c245130b438cddf20c6e6116eb44a32c0
+Barrier 70789eeb1af02a72aa7215c275dec046a64bb4c85a85b9dd4e7e55d39ed69136
+verified cache Jets
+verified cache Barrier
+Variational 934ed2303f293105c609c5698758f3a14d27817858724276b685e3aa6620f34d
+Lattice 31d791cd5a1a00f39b1baa4a68fa57be7d40b76994e45d35167967be7781ff83
+verified cache Variational
+ModularIndexCount 8522a7c8f2ef3b08cb09c384fb6dd9b1faa0d116d57b83d5b4daa0a7689faddc
+verified cache Lattice
+verified cache ModularIndexCount
+Triangles a1814917f77679353728ee62a6ec7fe139dc9a4451cc07ff88187ce2eab2e40a
+FrickeBase 45f40de56c60e9417888cf62a5a219faa8d9dac4c879711890c76cdc533fe4c6
+verified cache Triangles
+verified cache FrickeBase
+PrimeGenus 87fd96a38b5699650a05474d341d743030a5c21178805393a81da47e4910e97f
+verified cache PrimeGenus
+AOrderAlgebra d8c9c2dd57e4b5b705318b373ec7a03cce946e319503954f83b59db5b22c2b8f
+Weyl 8e25a0300ca6c73ba7e88c60399e5de5fa7ac0b7b3730eaa6f452a5bcce6d030
+HilbertPrime 555ae2aabed356da552fb9ae5146580688c77ca3c5c12c0e3612d67a1df42b54
+verified cache AOrderAlgebra
+verified cache Weyl
+verified cache HilbertPrime
+Comparison 450889d0bdeef26dd4029d655a5026b090383ae8430f940cb47e264c477ac55f
+Infimum 6de5a4e8356e969aea52c0924d113fa8e0988f8570138a2c4034142a6b3ec6ff
+FiniteCuspBase f1a8cd838a9a7e045c97e8ebb3240567059b5089d301890c2c40bc2cca6701d7
+verified cache FiniteCuspBase
+verified cache Comparison
+verified cache Infimum
+CuspTransfer 4e40602bf4dfb72334b37fbd15d6797908e49dc184ccd41d22f50be45fec365d
+FrickeAction d1af7d1065f7abdfcef1e2449f0d9ac3d968874548a3f897bbc6fd8c49b918be
+LargeTrace b8fc9a2e7625cc8e209d22127a97421cb315627fab1746cf6dc35523d51eecad
+verified cache CuspTransfer
+verified cache FrickeAction
+verified cache LargeTrace
+AOrderReal b033679c6b149ecba1a26b430dba0d5aa2831ade2d2f7a8cf367999f23bf73a2
+AOrderLocal 7bf414769ea97d48d9f07fec9d797c51055f6d0c19c81a2bb7de8051bc735e67
+verified cache AOrderReal
+AOrderConic 8a89f9b1f2c36a442651e16b6d18d767dd8fda4103c5da33c52085dded4bd283
+verified cache AOrderLocal
+verified cache AOrderConic
+AOrderTrace ab598d23f3ddd4f416dd2d75b1b1915310810fdd643f8001f0f1b16ae2d6e033
+SeriesData e09566e2938269f08f0892b404cd914619d39a520f90daeb52574ad82a2629ff
+verified cache AOrderTrace
+InteriorLines 471929519003931a52137bb854f521934b68f538bcc2f3159894651b6993e9ee
+verified cache SeriesData
+verified cache InteriorLines
+InterfaceCore 3fd66b5ad79dd6715e9a8c2ea84d41a754961a021108a74c0b17e61cd839a49f
+Diamonds f83c04a46a581dbaed8eca654c525629f53e759496be6db45a77f53ef27f1a18
+verified cache InterfaceCore
+Displacement b17fe66d475c40d12f6eb4360f9748b2c3bfa0dc2211d5b39269a535f44259ed
+verified cache Diamonds
+AOrderUnits 320c29e2d4e7b3e449395c24e547e2e899fabe247e99b4b9a27b2349c75d704d
+verified cache Displacement
+verified cache AOrderUnits
+AOrderIntegral 95e215568765fd748034dfdbc3e3ffd28c41715a1380f07c11626cd71afa9294
+AOrderSplitting e62095b63f49120b75ba21109bd8a897f475ae703bf83bc5e8661420241718b5
+verified cache AOrderIntegral
+AOrderPrimitive 1f370d9a9f59c6c2cc3d8db937890389276db147b80e8250baa14162b97b6fd0
+verified cache AOrderPrimitive
+verified cache AOrderSplitting
+CuspGeometry ddc10ed9eabf1e0a8b04aa17db479d6483c46e711a4c8a822d94480247ebd54c
+Disk 33c2dd795e4cc81a1f6172ac393903c0faf09fd7d5444dd4729ef51d692a711c
+verified cache CuspGeometry
+verified cache Disk
+SobolevGraphData 5b1b15a303fa9bd4f395a3f1e606191e54a9b8152f6459952448d39f2ddb6257
+InteriorMaximum afacf5ee77d2ac442bcb5e841cfe5fe9fa64dad0aa0e1c7291d6629082f43ffd
+verified cache SobolevGraphData
+verified cache InteriorMaximum
+InterfaceCusp 207772ed75681e631ca1f43d8ab853014bfe30fe3ab4bd47017774062581a95d
+CommutingBase 4df916d61d7c68ea5354875999cd2d3a0010a8aa39e4ce6e2b15f22671c09dce
+verified cache InterfaceCusp
+verified cache CommutingBase
+SlashRows 0e500c1330748b9e8a35836e5c2be53ddce0c9be3cc6ba2a7d3e9c37c8da2c7b
+SlashLaplace 4bb34f78509c99616b871449d5b14eeaf2d94052533f2f949e63dfed445dfaac
+verified cache SlashRows
+verified cache SlashLaplace
+AOrder 760f45485a78c5e83ae92abb0c4146c6666400126b3694c65ae6af1dc5937e2c
+AOrderPacking 9d418b5eff986282b547ff1f8649f186275d2e3fee28d7c0568774dfc98955b3
+verified cache AOrder
+verified cache AOrderPacking
+AOrderDeterminant e1ff0c4d5cd0f588816781e44329d8eee44029d2fa045d0475b3ed3ceaf9fc81
+AOrderMaximal 26cc90736d1523c2d84c9c4a014689bc700540dae1542dc24fa7efb337362e8f
+verified cache AOrderMaximal
+verified cache AOrderDeterminant
+AOrderHilbert 467b76d62f2697bd27bbb17c29169f2ee7cda2708637f672caf7e137373bc4d4
+SobolevGraphClosure 1728cee024f86027cb689959c00b4eb30eb7fd196f564d0836231ae05d266623
+AOrderRamified e44f75577f458e8a983b902f750f87e13f48cbd047279245427764676d068ae9
+verified cache AOrderHilbert
+verified cache AOrderRamified
+verified cache SobolevGraphClosure
+Kernel 08d776489e8d16ee2fc0798a91787e61dc4fdb640ca8e62c66584d13b2e3cf95
+InteriorDisk 68c9b98dee260c3bdb830778ddd1d660d6b13691965e35ed5cc3883a2b45c913
+verified cache InteriorDisk
+verified cache Kernel
+SystoleCover fa5398aa99afe967d9cd1f8140ad74ae48b9d58a4337d11881ad2540fa2dd637
+verified cache SystoleCover
+InterfaceHecke c7d3ee9ef9199f36270fe99936fcb1dbb20b14df5bd8ac304f73532f2dd389c0
+verified cache InterfaceHecke
+CommutingSums cdbe91727266e7d9e3be6dbfceb715b86a45692ffb8a726e78e405c4a28d34fc
+verified cache CommutingSums
+SlashBranches 1d0e642eb782bde6d917b1c27f7d4bbc65bb13d4d956ee1f77b3700f5c82e251
+verified cache SlashBranches
+AOrderDiscrete 9a558454520e7abd3450d5b3968fcd2fad85062e207b9dbed39be64af2096eca
+verified cache AOrderDiscrete
+QTwo 6a0bd20e3b9a00ea1d6f664f7c261586e4843d534aae29fddfd8dd337389fefa
+verified cache QTwo
+SobolevGraphLinear 816e34f3cccef09378a2a202e109ed6fc020dc6b8ada5f3d45467dcf0b8fcef5
+Smooth 6f70d138ef99b0887e6141a41f1033997f8cbb356ea34dca9b80b04dbab081b9
+verified cache SobolevGraphLinear
+verified cache Smooth
+Interior 03d6bd98aac67e607391b43d73a142a8cedf801aa672bf81ae6ccffbbfb95129
+SystoleMetric b193f147e8e373ef6dce7307768121928c35900941f4576ff040fc2df5750ef9
+verified cache Interior
+verified cache SystoleMetric
+SystoleGeodesic 1eb59b65ca2142f5887c9d4d349ec18609b70e2b9f1d0142a50a4939622af63a
+Interface 64dc0434bbf6c6950550d30a052b202f6a768b2197f84e2ee9c92b33a8425e55
+verified cache SystoleGeodesic
+verified cache Interface
+AOrderColours 593132f41c0b84d749df0912b3410037251d06fc4f748d9245f2db9276c17c4a
+AOrderOdd 037c4f6743f7c688ccfd7cd9fbdb180991da1dd603bae7c56494f5e4564d017c
+Commuting 190cd94e2935fb10e425dd341e0d4717ab7375772a7ea5c0b89feecf7e72c76e
+verified cache AOrderOdd
+verified cache Commuting
+verified cache AOrderColours
+SplitDefs a22e2816fd9c2a713dff7ba27eaa69ccd3b7dc11b9488f87df4ee86c8d239f70
+SystoleLoops 5f60d4c0d1758cad917501d5ee4c83c0e7a6c7db7b2d5ef56ac4946d169315d0
+Orbit 116bfad576e7b2e6f73439b8340c54ff5da31ebf13a97323205ce70bf73f93e7
+verified cache SplitDefs
+verified cache SystoleLoops
+verified cache Orbit
+TraceCosets 4f3a3ee445a41d492022a48c87985dbbd54be1652063fa7e040d4939e0d5576d
+SystoleAttainment 1ddd83bce8e76ac35ead9e14a67830a84d09acf3ee595e82bd7f4781857d653b
+verified cache TraceCosets
+verified cache SystoleAttainment
+TraceAdd c04424a5b56b4fc0abf36ee3b1aba4a38432f582b042977b17f4828252fe95e4
+verified cache TraceAdd
+SlashBase 9f4b7bade8f96b8b0720469bafb8e3a67ec2d53e747031e148a9bf7ca96cb446
+AOrderCompact 6abd362e768cfb4d29906e98217ca6e4db6e1639fe7a70a247b9bc84f466fadc
+verified cache SlashBase
+MetricBounds 94d822571ab7f1887e69c7a7b6cbbbb0c616c24b363f6ec88bdc23d5166adcb5
+verified cache AOrderCompact
+verified cache MetricBounds
+SplitBranch 08158f5818ad709894f34a9dc5f298de3fe3e64bae6e3a1328c38076c03adb64
+SlashPerm 1e9dd975b93c092be36c52241bcf04bfb48a8795ae9beb604ad354edac75a4d8
+SystoleMinimum ea32903073d7452e2c6dca3658f9b02a7b87f88f5a7f242475c4b09b125e7f84
+verified cache SlashPerm
+verified cache SystoleMinimum
+verified cache SplitBranch
+TraceAction 3aa3fe1ec039e333075ada27674f1db8b873d1bc8139542bcfc3983c5f861f69
+SlashPull 8ff1a2fe1986d48a956af111e4018e0dbde37fd6528b9a8888fbbcc96d6eb2fd
+verified cache TraceAction
+AOrderExistence 8ff731fa2ddbdb37d0cb13ec7171fa229825ef968e1d9dc6aa47ba67b0e4c4aa
+verified cache SlashPull
+verified cache AOrderExistence
+Primitive 235c39ccba2106394eb85c936ff3aefbb87198738b18a9fb01444b440bcfd0f1
+Sharp 152b6aa779b94d09fa58b3ac269a6c5e66b479cb5ea254692d6afea4f6394459
+verified cache Primitive
+TwistedRegular 97b80e3e70eeada8e32edacaa8768578f800ea17a99959b92033595fd3a3cc34
+verified cache Sharp
+SlashWeight 88e33ea59d16dc8acdf90d4c7de2604a908dcae2b6c8fde96d2da314bc8a9dd3
+verified cache TwistedRegular
+verified cache SlashWeight
+SystoleTrace f0eb801253528467a0f1014884beef0f0f5390c6305d3478f012778914b09b7e
+Fricke a7d4259277791eb8cd462d5bcc92cf00d93fe64d333b7e92fb66d1127d5ca898
+Coordinates 0d58b9dae39d3f3eda0a90cfdf28aeca577a389a2fac95652405c5c37aad8e88
+verified cache SystoleTrace
+verified cache Fricke
+verified cache Coordinates
+FiniteCuspTransport 775150822b0572f1dbe7a1c591fa3620cb5b81c5cae4e9de50f91ce21320f77e
+TheoremB a0e0484e82ab0fc76a65f0569cec0defe54e2652465becdafae6f973d73435f6
+TwistedFinite d2cfc848a679e326697afddf2a3ae212825739e83dfaa2433a284ed86cf0309d
+verified cache FiniteCuspTransport
+verified cache TheoremB
+verified cache TwistedFinite
+SlashOperators 931bb5f940d5d03677a4e958587415d3c4c50f7aeddcd28977a453bab75b27f8
+TwistedCusps 41939e3cd4b5ec365db59c12a89bf06c4248fc03cf0546a4014b3d528b73527d
+verified cache SlashOperators
+verified cache TwistedCusps
+SystoleProduct c516e4214157bfea5b2f6ae77719b7754c74aedd90b42422f3ea734f1806f62e
+TraceEndpoint 2fc955deac3427d6549815c1e29d881c043d5e24453267c2ccf941bd029ea869
+verified cache SystoleProduct
+verified cache TraceEndpoint
+Signs cc7fa6060cbad5cab8d182c6756eee57d5ca8e5c083f17f8557a3ade9cd5d53b
+Convergence 25f0606478a6e5974389133fd26dfd8ccc33e02a5380114f17efab86e26335ef
+verified cache Signs
+verified cache Convergence
+FiniteCuspTail 934ec7c620b6c47192ec96ad829f9aa030d164472c4e6b19e9696dfb0745a5ca
+SlashMixed dfaf1d947ae7706a93567b5aea10cb41f8a99c975ab9ce22bc359986415fa346
+verified cache FiniteCuspTail
+verified cache SlashMixed
+L3Digits 7b4ba97cfaf48bd7b1cb95bcf9c151a8d0307800f3a7cc8eab82990f78831754
+ABridge bed0eb4315cc5bf922243fd97802e0f6ea3036ec58192fb83d31e5fb9ff06868
+verified cache ABridge
+verified cache L3Digits
+Invariance b9c7c77955ab7ffa2bb03b5369b092c12016578e7b4bec65a6097b6238fba10b
+TwistedFormula 916c8894618b0ccc18bc4ca016381571ac61687b065f91e618ae32d7cbfc09ef
+verified cache Invariance
+verified cache TwistedFormula
+HilbertConstruction c385a52e89d4b9a567bac921eac864159e19e429714c2cb36a0b6d0007a04a2e
+verified cache HilbertConstruction
+Orbifold 87fe21169a864eb4bf4de8c078ae0a62370e0f28d9ec0e84a5ad04f3932b134f
+TwistedAction 55bad9222054d043e2149171a82310af82a1482df0ec1594fb9aadfb61cce2c7
+verified cache Orbifold
+SystoleSequence 52f429ef23e49a0dc4959a82b6628cfbe20b61c50f855baf6204e16dc8b1c13e
+verified cache TwistedAction
+verified cache SystoleSequence
+Gauge 658233845886b4004d3936f293179630371f9c26d584604690305a06c697a720
+TwistedHecke fa0eea84c21676fc34c0f5aff02b95392238e288e3fa2b02b268f36d70e98f70
+verified cache TwistedHecke
+verified cache Gauge
+RankinRows a9add8fdc719eca0ad41de239be71a94233024809a772d58ad4ff0bf20d62ccf
+verified cache RankinRows
+SystolePaper 4d0776c3cb49240783f2f7cba22cbb2b4a2f1748b435fac52a9766f7c2b6b560
+Densities d24e04775e6e6c7638876ae2fffb54b27220422329a8697c5c5b6845ccf88919
+verified cache SystolePaper
+FiniteCusp 53e3e23119c4573b135eb722db9e91aa63cbebde9027421f5640dd804ce3fb6c
+verified cache Densities
+verified cache FiniteCusp
+SquarePairBase 679ffa514e76a4c7f03f35fb648f08721ede3766d360da27bbed456ecec08367
+SquareSumShell fce241f9244c4cc1fc623eeb6fffb5a02a5da345b4c90bac80098805ef8f3e91
+Tiles 7c272c432e4ffecc768922a31f58a2da07fbc4afe41954027ff7be423fe77f9e
+verified cache SquarePairBase
+verified cache SquareSumShell
+verified cache Tiles
+AtlasDisk 288e3c82cfe0a72dffb2399c276a804fdba537cf97d68b6a454ef5ca6f35d741
+CurvatureLocal ce34d566504dddacd59641f8a3855affb56c906a31b96ab42516f6afd92cee53
+SquarePair 45a35fdb56a348d5ece53ab3d49154d121b96ca559675c1e25333cd9f36aaab5
+verified cache AtlasDisk
+verified cache CurvatureLocal
+SquareSum 687521ce3021e67b9cf0a3a3754ec22e165825567ec02d3b665fa8d6be3053f0
+verified cache SquarePair
+Area 2bb7b78430ec2c87c6bf903dac7edb4a53090758ce2ce6d6039cebe2e6e329fa
+Forms 7e12b4adaf5deff9d2eb6276becbd01579e10bf1b4c27684e8bae18a21507801
+verified cache SquareSum
+verified cache Area
+verified cache Forms
+Atlas c5fd819092893dca24ec02124bd906888799023a98eea1f950a233410a8ecd0b
+Curvature e396546a5487fe0c096e871efce443b53205dae536836c90efc85ed747e8b50f
+DomainIndex d9dacdb4f121372317b81d4f01e5f9655b7af385e435645ddc351e2b555ca0fc
+verified cache Atlas
+verified cache DomainIndex
+verified cache Curvature
+DomainBoundary 4d210fe95cc323dc4151bb8579c16bd1eb0ed7cd96f2399463bd1a1ba3704500
+Consequences caae961a5996008f88cc9a6b03435142247b04a0d4396b5c136e01e55230d6ef
+verified cache DomainBoundary
+AtlasEquivariance 989f935e1fecf708106680521e40bd8c185a34e7b239e0ce641a03eb3a714f59
+verified cache Consequences
+verified cache AtlasEquivariance
+Domain 7cdc432623fa664955f66c74bfdaee5c684957b07031d395d6955094c0d0cf6c
+ModularIndex af6bfdefb6d9ea83dead54fdbe8e3c6ac4300a208857ee11f14210424c97dc79
+verified cache Domain
+CuspsIndexWidth eb42d16e2e14a09adf1dc3b945c41a7550ae479b7da8e2d0610e93cd96d7a459
+verified cache ModularIndex
+CuspsIndexFree 1688a79504de0a13ada24f96e09e094d2fb740dd0fa5346900e044dd18f2ff6b
+verified cache CuspsIndexWidth
+Step e4038aa44400f76c6eb4027cac89c75e7cd87f269230d504e9421fdd844dae25
+verified cache CuspsIndexFree
+AtlasFilling 780eb405586ddf8950078d157dd3a060299b257584ea1fab1b16a0bf2019532f
+verified cache Step
+verified cache AtlasFilling
+DomainEnergy 9299711a740754d1a8d96c571db8e6c4391b2c50402879b08c043fa4ca980396
+GenusGrowthBase fde393d32c2ea17a3accc1069dbe9b4bd52e916916e0cf80d03fb8b4eb4d79c6
+verified cache DomainEnergy
+RankinValue 8d159ab70d3772e5a68ebe08f4ec30bcd0bd479d02ce0ff6c9ac5b4986f418b9
+verified cache GenusGrowthBase
+verified cache RankinValue
+CuspsIndexOrbits cf90f192b9374e999db5916527338a0c3627d36015aa049088fdd89f7a5fef01
+DomainVolume 1ce1f4dad8a0630037dd2dfa413d0fd896c76366e733dd0f97d5372ba249b80c
+AtCusps 06e24851b92e7ab65d30da785742b41855b589882fc6b62d3783cdce79d8019d
+verified cache CuspsIndexOrbits
+verified cache AtCusps
+verified cache DomainVolume
+Gradient 60ed3170ba0e4d411bd4845ca550bb9a5b7cff34388edca59cc27223d95d728c
+RankinTriangle 83af889dcc41acfbc8a0e9da36c43ccc6d40bbac2329c5bd5337cae2c3cda71c
+GenusGrowthIntegral e273a380dd2a5b4c66f1aa6f67a655dedf46493bdd354140033739af5b7570d2
+verified cache Gradient
+verified cache GenusGrowthIntegral
+RankinArithmetic 1603277b52e3c4dcad9273dff498b5ce7322459cb5a73e6b389b1f2a24ed0d59
+CuspsIndexScaling cf795f8e4d8e1aef68bbab0f78e44505eef0504f6dd4a94ae6b30f775fbc3613
+verified cache RankinTriangle
+verified cache CuspsIndexScaling
+verified cache RankinArithmetic
+HexOrbit 59d6ab752d851a5bf8f6e9c717e206fd61ce709efa76f2b1e460dfcd28150f52
+UniformCoverLift fa16d0b11908fb2fef4088b1c27820d964b07c16de31f67cc5a6b7878961e975
+DomainGap 78dc976737116147c364dcb27ffddd139d6c9629d7b93b12b232542dc4e38083
+verified cache UniformCoverLift
+verified cache DomainGap
+NonemptyTest 90a82d395603662971f4ed829a197199447fc107d1237bbcd4e98e993469fe1b
+RankinRecurrence 47febc97c28bebac2082afa191365c8105f5f92e2baaa744fca26f55cf0b0279
+verified cache NonemptyTest
+verified cache RankinRecurrence
+RankinPrimes 9382456573875491d2f7c6f6501fc33aa10963fc3b35009c9b0465f2ab52a420
+DomainQuotient dbc62c067ae13f4104ace6d88e459f167e8829e9e39c5c516f2c19ff94273f93
+verified cache DomainQuotient
+verified cache RankinPrimes
+UniformCoverMaps 678aa64132781f37e872048e191be10a5903e6467800499021d30cd7fe546d95
+verified cache UniformCoverMaps
+CuspEdgeHeight 91a59fcf894c5efd738c3a0a7b53cecb3f8926d91b07a62f0a6151a9c5e4d7e0
+Filling 08cb415a0071ab769ee99f69068524d39dc1185f0aef4c25a27dda1964d444cd
+verified cache CuspEdgeHeight
+verified cache Filling
+RankinFactors bf73ecabaf0e4f49735463799bba45840ec0bf38bc10f3cd9fbf1aab4ea0c1e1
+CuspsIndex c597b6aa75b537235b09d24abaecb20ba766cd290715920818f8effccf42ff6f
+verified cache RankinFactors
+verified cache CuspsIndex
+UniformCoverChart 91242ef6391b75ca1a01277646fcdbb1d9fde1ee7067d40be272a399e0f0093d
+verified cache UniformCoverChart
+CuspEdgeGradient 5cd868798d29c3f52ff9d2d7dce1a4af4480497c3a8725e4c7029687fe7eb9c6
+verified cache CuspEdgeGradient
+CuspEdgeMoments e15d7538e272b0c0eff502cedab322e7d1d49e1419dd8bb7eb92ce714ea62760
+verified cache HexOrbit
+verified cache CuspEdgeMoments
+Plancherel d3e2d0f6e2cf01acea2298c93723af86d76fe3963bc640665a10d12f7fd51a0e
+RankinCount a173e7cb56af2eb398dca3d516c291e29a5d9032b197058f7588bedf8ab66577
+verified cache Plancherel
+verified cache RankinCount
+UniformCover 3b896c40025737e68fd4fc297a79f6c0980a8cd015a821207c7ff10dd4ae1b2e
+verified cache UniformCover
+OrthogonalTraceArea 34b7a6ef71fdda4eea4b2f9b097e05a98cd7b58202cb4ccfd77ec67099884d9f
+verified cache OrthogonalTraceArea
+CuspEdgeBound be98d0da130b8093d78d4983ba6f11028bf05c118becdc4ec9de86249d017352
+verified cache CuspEdgeBound
+RankinOrbit 55f82a730160634383a81466e7cff367031fc294858c653a7cdbc85cab7736d7
+SobolevGraph 538c0fa222d6cdacabc1025dc75d9970bf26ea28d0a05b88e7981f75380eac46
+verified cache SobolevGraph
+verified cache RankinOrbit
+Completion e87262b6cefc92905959562a8d837f70ebd0d444e9d2ee9f9e7d86dacf2a3788
+verified cache Completion
+DomainCuspDeriv b9753d9287e1b8509ba7160eaf2ec138062548f8efd7e799b7c6f5973e3f9593
+UniformCoverIntrinsic 7eb47f240bb59476d47cc67ed6bc302f55422d182a64ab00195ac1a576ee5b89
+verified cache DomainCuspDeriv
+verified cache UniformCoverIntrinsic
+CuspEdge 0cf4af3fd4145dc977e30979a8b399e5cb9d8eb9969a49352fff1e7a4ecbdd12
+OrthogonalTracePair 3b6ac8dd41ac146a8e9469b9ddb748c91d83a9cec4e82702c9146fd2f9e2fca1
+verified cache CuspEdge
+verified cache OrthogonalTracePair
+RankinMinimum d52d0a2f70e6c4d20704fc9ef770702bb402aef6ad5ff3dcce79ba05ece4334c
+DomainMass 7df38e3e3484a3f64b67371f570e4f863356b662f1d4a9369c7ff6c5d2fd8821
+verified cache RankinMinimum
+verified cache DomainMass
+LocalHecke 01945c7b2e26617f42637356edabc690ae01d16e2c522f9ad8ac9e546312ce10
+verified cache LocalHecke
+RankinConsequences 9c88b2d0dc6e50f82f1b491ea261a51037f38e2e568ec0f34a7c8438b290457c
+verified cache RankinConsequences
+OrthogonalTraceKernel 012221d64ea8ee3899971174ca56619e09173b7a27dfeb71e9a61f28d085b020
+verified cache OrthogonalTraceKernel
+GenusGrowth f4f4b68d23c79f71b7b4e53e07266f9bb20128c54cfea8d6ba650fb183242575
+verified cache GenusGrowth
+WeakSpectrum 0a299cb276f81a4dd2ad5a1729f48448d202ea4f11aaa492ea729c8af1bfe42d
+verified cache WeakSpectrum
+TrivialLevel 0983c247e65d72031e111825ae191ecbea6ff9b8ba84fd2433597e3e796a3244
+verified cache TrivialLevel
+Rellich c1be9838bb6b71d40c368351d34589c6180402c5fe19feb4fb43f42e880cedb6
+verified cache Rellich
+OrthogonalTraceCusp 89ff590538184d837890ace7c794c6f1f75963639a745bae9ed532412c6df3d8
+verified cache OrthogonalTraceCusp
+ClosedBounds bfd62493f11c356c450122c1beb96d2606f3ef4e7db35fd7e3d4827fc1ca9175
+verified cache ClosedBounds
+PrimeResults e43effc0e1de8fff9afb24dc06ca7e8ecee83af8ff6144d4db1c70e0afe83b7c
+verified cache PrimeResults
+PrincipalMetric ab61fbbec8f9e2d0031326bc32626ebdc34ca970d0638d59f39af0732695bbf8
+verified cache PrincipalMetric
+OrthogonalTrace e96ea46b9f8280ebf26cee9d238debc7826d2570473183fcfd1380184a89dfff
+verified cache OrthogonalTrace
+PrincipalResults 88750d6d73b7e15f6c0b62997aaa1dc548b2ad7c8fa3b009c737a34ac7691aff
+verified cache PrincipalResults
+MetricLimit d728293618c3664fe1d5f37c20feed7f39c38c63cd7f4cac7165962014f94acd
+  exit 0, 12.42 s
+SelbergResults 41772ec1eccb8b06687d4d537b9746f75e2e6f1bc9ade0995dcd25fb048cff58
+  exit 0, 12.38 s
+Audit 3d6ddc663b419b854870b31597464d590a906d5cb5a9c8ae23414467b47fa103
+Selberg.constructed_orders : Selberg.OrderExistence Selberg.orderFamily
+Selberg.prime_geometric (vol : Selberg.CovolumeFormula) (gb : Selberg.GaussBonnet) {p : ℕ} (hp : Nat.Prime p) :
+  ∃ Γ, Selberg.ClosedSurface Γ ∧ Selberg.HasGenus Γ p
+Selberg.original_question (vol : Selberg.CovolumeFormula) (gb : Selberg.GaussBonnet) (sp : Selberg.CompactSpectrum)
+  (jl : Selberg.NewTrace.Correspondence) (hs : {p | Nat.Prime p ∧ Interface.EigenformsClause 1}.Infinite) (B : ℕ) :
+  ∃ p, B < p ∧ Nat.Prime p ∧ Selberg.HasGap p fun μ => 1 / 4 ≤ μ
+Selberg.theorem_A_weak (vol : Selberg.CovolumeFormula) (gb : Selberg.GaussBonnet) (sp : Selberg.CompactSpectrum)
+  (jl : Selberg.NewTrace.Correspondence) (s : Interface.FirstClause) {p : ℕ} (hp : Nat.Prime p) :
+  Selberg.HasGap p fun μ => 1 / 4 ≤ μ
+Selberg.theorem_A (vol : Selberg.CovolumeFormula) (gb : Selberg.GaussBonnet) (sp : Selberg.CompactSpectrum)
+  (jl : Selberg.NewTrace.Correspondence) (gln : Interface.Forms) {p : ℕ} (hp : Nat.Prime p) :
+  ∃ Γ μ, Selberg.ClosedSurface Γ ∧ Selberg.HasGenus Γ p ∧ IsLeast (Selberg.PosSpectrum Γ) μ ∧ 1 / 4 < μ
+Selberg.A_sequence (vol : Selberg.CovolumeFormula) (gb : Selberg.GaussBonnet) (sp : Selberg.CompactSpectrum)
+  (jl : Selberg.NewTrace.Correspondence) (gln : Interface.Forms) :
+  Nonempty (Selberg.DiscriminantSequence fun μ => 1 / 4 < μ)
+Selberg.A_unbounded (vol : Selberg.CovolumeFormula) (gb : Selberg.GaussBonnet) (sp : Selberg.CompactSpectrum)
+  (jl : Selberg.NewTrace.Correspondence) (gln : Interface.Forms) (B : ℕ) (R : ℝ) :
+  ∃ p Γ μ,
+    B < p ∧
+      Nat.Prime p ∧
+        Selberg.ClosedSurface Γ ∧ Selberg.HasGenus Γ p ∧ Selberg.First Γ μ ∧ 1 / 4 < μ ∧ R < Selberg.systole Γ
+Fill.Lift.Slash.eigenspace_finite {M : ℕ} (hM : 0 < M) (μ : ℝ) : FiniteDimensional ℂ ↥(Fill.Lift.Slash.eigenspace M μ)
+Fill.Surface.rankinValue : Fill.Surface.RankinValue
+Fill.Surface.cusp_exact (N : ℕ) [NeZero N] (s : Interface.FirstClause) (pl : Fill.Surface.Plancherel N) :
+  Fill.Surface.cuspGap (Fill.Surface.area N) N = 1 / 4
+Fill.Surface.theorem_B {N : ℕ} [NeZero N] (hn : 7 ≤ N) (m : Fill.Surface.ModularCover N) :
+  (⨅ z, m.squaredRatio z) * Fill.Surface.cuspH1Gap (Fill.Surface.area N) N ≤
+      Fill.Surface.filledH1Gap (Fill.Surface.area N) hn ⋯ ∧
+    Fill.factor N Fill.L₃ ≤ ⨅ z, m.squaredRatio z ∧ 1 + 45 * Fill.L₃ / ↑N ^ 2 < Fill.factor N Fill.L₃
+Fill.Surface.B_under_S {N : ℕ} [NeZero N] (hn : 7 ≤ N) (m : Fill.Surface.ModularCover N) (s : Interface.FirstClause)
+  (pl : Fill.Surface.Plancherel N) :
+  Fill.Surface.cuspH1Gap (Fill.Surface.area N) N = 1 / 4 ∧
+    1 / 4 + 45 * Fill.L₃ / (4 * ↑N ^ 2) < Fill.Surface.filledH1Gap (Fill.Surface.area N) hn ⋯ ∧
+      ∀ μ ∈ Fill.Surface.positiveValues N m.F, 1 / 4 + 45 * Fill.L₃ / (4 * ↑N ^ 2) < μ
+Fill.Surface.B_least {N : ℕ} [NeZero N] (hn : 7 ≤ N) (m : Fill.Surface.ModularCover N)
+  (spec : Fill.Surface.CompactResolution hn ⋯) :
+  IsLeast (Fill.Surface.positiveValues N m.F) (Fill.Surface.filledH1Gap (Fill.Surface.area N) hn ⋯)
+Fill.Surface.B_closed {N : ℕ} [NeZero N] (hn : 7 ≤ N) (m : Fill.Surface.ModularCover N) (s : Interface.FirstClause)
+  (pl : Fill.Surface.Plancherel N) (spec : Fill.Surface.CompactResolution hn ⋯) :
+  ∃ μ,
+    IsLeast (Fill.Surface.positiveValues N m.F) μ ∧
+      (⨅ z, m.squaredRatio z) * Fill.Surface.cuspH1Gap (Fill.Surface.area N) N ≤ μ ∧
+        1 / 4 + 45 * Fill.L₃ / (4 * ↑N ^ 2) < μ
+Fill.Surface.family_sharp (M : (n : ℕ) → 7 ≤ n → Fill.Surface.ModularCover n) :
+  (fun n => Fill.metric (Fill.Surface.familyRatio M n) - (1 + 45 * Fill.L₃ / ↑n ^ 2)) =O[Filter.atTop] fun n =>
+    (↑n)⁻¹ ^ 4
+Fill.Surface.B_example (m : Fill.Surface.ModularCover 101) {g : ℕ}
+  (gb :
+    (Fill.Surface.quotientArea 101).real Set.univ =
+      2 * Real.pi * (2 * ↑g - 2 + ↑(Nat.card (Fill.Surface.PrincipalCusps 101))))
+  (s : Interface.FirstClause) (pl : Fill.Surface.Plancherel 101) :
+  Nat.card (Fill.Surface.Sheets 101) = 515100 ∧
+    Nat.card (Fill.Surface.PrincipalCusps 101) = 5100 ∧
+      g = 40376 ∧ 0.25086 < Fill.Surface.filledH1Gap (Fill.Surface.area 101) ⋯ ⋯
+Fill.Surface.infinitely_often (M : (n : ℕ) → 7 ≤ n → Fill.Surface.ModularCover n)
+  (h : Fill.Surface.relaxedLevels.Infinite) (B : ℝ) :
+  ∃ n,
+    ∃ (hn : 7 ≤ n),
+      have x := ⋯;
+      B < Fill.Surface.compactGenus n ∧ 1 / 4 ≤ Fill.Surface.filledH1Gap (Fill.Surface.area n) hn ⋯
+Fill.L3Digits.interval : 8.78965214 < 45 * Fill.L₃ / 4 ∧ 45 * Fill.L₃ / 4 < 8.78965215
+def Selberg.CovolumeFormula : Prop :=
+∀ (q r : ℕ) (Γ : Selberg.Lattice),
+  Selberg.orderFamily q r Γ → Selberg.Area Γ (Real.pi / 3 * ∏ p ∈ (q * r).primeFactors, (↑p - 1))
+def Selberg.GaussBonnet : Prop :=
+∀ (Γ : Selberg.Lattice) (a : ℝ), Selberg.ClosedSurface Γ → Selberg.Area Γ a → a = 2 * Real.pi * (↑(Selberg.betti Γ) - 2)
+def Selberg.CompactSpectrum : Prop :=
+∀ (Γ : Selberg.Lattice), Selberg.ClosedSurface Γ → ∃ a, Selberg.Exhausts (Selberg.PosSpectrum Γ) a
+def Selberg.NewTrace.Correspondence : Prop :=
+∀ (q r : ℕ) (Γ : Selberg.Lattice), Selberg.orderFamily q r Γ → Selberg.PosSpectrum Γ = Selberg.NewTrace.NewSpectrum q r
+def Interface.Forms : Prop :=
+∀ N > 0, ∀ (χ : DirichletCharacter ℂ N), Interface.EigenformsClause χ ∧ Interface.Eigenvalues χ
+def Interface.FirstClause : Prop :=
+∀ N > 0, ∀ (χ : DirichletCharacter ℂ N), Interface.EigenformsClause χ
+def Fill.Surface.Plancherel : (N : ℕ) → [NeZero N] → Prop :=
+fun N [NeZero N] =>
+  ∀ (u : UpperHalfPlane → ℝ),
+    Fill.Q.Test (Fill.Surface.cuspArea (Fill.Surface.area N)) Fill.Surface.coords (Fill.Surface.tests N) u →
+      Nonempty
+        (Fill.Surface.Expansion N (Fill.Q.mass2 (Fill.Surface.cuspArea (Fill.Surface.area N)) u)
+          (Fill.Q.energy Fill.Surface.coords (Fill.Surface.cuspArea (Fill.Surface.area N)) u))
+def Fill.Surface.CompactResolution : {N : ℕ} →
+  [NeZero N] → {F : Fill.Surface.X → ℝ} → 7 ≤ N → Fill.Surface.Uniformized N F → Prop :=
+fun {N} [NeZero N] {F} hn h =>
+  ∃ a,
+    Selberg.Exhausts (Fill.Surface.positiveValues N F) a ∧
+      ∀ (u : UpperHalfPlane → ℝ),
+        Fill.Q.Test (Fill.Surface.filledArea (Fill.Surface.area N) hn h) Fill.Surface.coords
+            (Fill.Surface.filledTests N) u →
+          ∃ c,
+            (∀ (n : ℕ), c n ≠ 0 → 0 < a n) ∧
+              HasSum (fun n => c n ^ 2) (Fill.Q.mass2 (Fill.Surface.filledArea (Fill.Surface.area N) hn h) u) ∧
+                HasSum (fun n => a n * c n ^ 2)
+                  (Fill.Q.energy Fill.Surface.coords (Fill.Surface.filledArea (Fill.Surface.area N) hn h) u)
+structure Fill.Surface.ModularCover (N : ℕ) : Type 1
+number of parameters: 1
+parents:
+  Fill.Surface.ModularCover.toModularCompactification : Fill.Surface.ModularCompactification N
+fields:
+  Fill.Surface.ModularCompactification.Curve : Type
+  Fill.Surface.ModularCompactification.top : TopologicalSpace self.Curve
+  Fill.Surface.ModularCompactification.hausdorff : T2Space self.Curve
+  Fill.Surface.ModularCompactification.compact : CompactSpace self.Curve
+  Fill.Surface.ModularCompactification.charts : ChartedSpace ℂ self.Curve
+  Fill.Surface.ModularCompactification.complex : IsManifold (modelWithCornersSelf ℂ ℂ) ⊤ self.Curve
+  Fill.Surface.ModularCompactification.proj : UpperHalfPlane → self.Curve
+  Fill.Surface.ModularCompactification.fibres : ∀ (z w : UpperHalfPlane),
+      self.proj z = self.proj w ↔ ∃ γ ∈ CongruenceSubgroup.Gamma N, z = γ • w
+  Fill.Surface.ModularCompactification.interior : ∀ (z : UpperHalfPlane),
+      Fill.Surface.UniformCover.RegularAt (self.proj ∘ ↑UpperHalfPlane.ofComplex) ↑z
+  Fill.Surface.ModularCompactification.cusp : ℂ → self.Curve
+  Fill.Surface.ModularCompactification.center : Fill.Surface.UniformCover.RegularAt self.cusp 0
+  Fill.Surface.ModularCompactification.agreement : ∀ᶠ (w : ℂ) in nhds 0,
+      ∀ (z : UpperHalfPlane), Fill.Surface.qmap N ↑z = w → self.cusp w = self.proj z
+  Fill.Surface.ModularCompactification.act : Fill.Surface.G → self.Curve ≃ₜ self.Curve
+  Fill.Surface.ModularCompactification.hol : ∀ (g : Fill.Surface.G), MDiff ⇑(self.act g)
+  Fill.Surface.ModularCompactification.induced : ∀ (g : Fill.Surface.G) (z : UpperHalfPlane),
+      self.proj (g • z) = (self.act g) (self.proj z)
+  Fill.Surface.ModularCompactification.boundary : (Set.range self.proj)ᶜ = Set.range fun g => (self.act g) (self.cusp 0)
+  Fill.Surface.ModularCover.p : Fill.Surface.UniformCover.D → self.Curve
+  Fill.Surface.ModularCover.covering : IsCoveringMap self.p
+  Fill.Surface.ModularCover.onto : Function.Surjective self.p
+  Fill.Surface.ModularCover.unramified : ∀ (x : Fill.Surface.UniformCover.D),
+      deriv (Fill.Surface.UniformCover.coord self.p x) ↑x ≠ 0
+constructor:
+  Fill.Surface.ModularCover.mk {N : ℕ} (toModularCompactification : Fill.Surface.ModularCompactification N)
+    (p : Fill.Surface.UniformCover.D → toModularCompactification.Curve) (covering : IsCoveringMap p)
+    (onto : Function.Surjective p)
+    (unramified : ∀ (x : Fill.Surface.UniformCover.D), deriv (Fill.Surface.UniformCover.coord p x) ↑x ≠ 0) :
+    Fill.Surface.ModularCover N
+field notation resolution order:
+  Fill.Surface.ModularCover, Fill.Surface.ModularCompactification
+structure Fill.Surface.ModularCompactification (N : ℕ) : Type 1
+number of parameters: 1
+fields:
+  Fill.Surface.ModularCompactification.Curve : Type
+  Fill.Surface.ModularCompactification.top : TopologicalSpace self.Curve
+  Fill.Surface.ModularCompactification.hausdorff : T2Space self.Curve
+  Fill.Surface.ModularCompactification.compact : CompactSpace self.Curve
+  Fill.Surface.ModularCompactification.charts : ChartedSpace ℂ self.Curve
+  Fill.Surface.ModularCompactification.complex : IsManifold (modelWithCornersSelf ℂ ℂ) ⊤ self.Curve
+  Fill.Surface.ModularCompactification.proj : UpperHalfPlane → self.Curve
+  Fill.Surface.ModularCompactification.fibres : ∀ (z w : UpperHalfPlane),
+      self.proj z = self.proj w ↔ ∃ γ ∈ CongruenceSubgroup.Gamma N, z = γ • w
+  Fill.Surface.ModularCompactification.interior : ∀ (z : UpperHalfPlane),
+      Fill.Surface.UniformCover.RegularAt (self.proj ∘ ↑UpperHalfPlane.ofComplex) ↑z
+  Fill.Surface.ModularCompactification.cusp : ℂ → self.Curve
+  Fill.Surface.ModularCompactification.center : Fill.Surface.UniformCover.RegularAt self.cusp 0
+  Fill.Surface.ModularCompactification.agreement : ∀ᶠ (w : ℂ) in nhds 0,
+      ∀ (z : UpperHalfPlane), Fill.Surface.qmap N ↑z = w → self.cusp w = self.proj z
+  Fill.Surface.ModularCompactification.act : Fill.Surface.G → self.Curve ≃ₜ self.Curve
+  Fill.Surface.ModularCompactification.hol : ∀ (g : Fill.Surface.G), MDiff ⇑(self.act g)
+  Fill.Surface.ModularCompactification.induced : ∀ (g : Fill.Surface.G) (z : UpperHalfPlane),
+      self.proj (g • z) = (self.act g) (self.proj z)
+  Fill.Surface.ModularCompactification.boundary : (Set.range self.proj)ᶜ = Set.range fun g => (self.act g) (self.cusp 0)
+constructor:
+  Fill.Surface.ModularCompactification.mk {N : ℕ} (Curve : Type) [top : TopologicalSpace Curve]
+    [hausdorff : T2Space Curve] [compact : CompactSpace Curve] [charts : ChartedSpace ℂ Curve]
+    [complex : IsManifold (modelWithCornersSelf ℂ ℂ) ⊤ Curve] (proj : UpperHalfPlane → Curve)
+    (fibres : ∀ (z w : UpperHalfPlane), proj z = proj w ↔ ∃ γ ∈ CongruenceSubgroup.Gamma N, z = γ • w)
+    (interior : ∀ (z : UpperHalfPlane), Fill.Surface.UniformCover.RegularAt (proj ∘ ↑UpperHalfPlane.ofComplex) ↑z)
+    (cusp : ℂ → Curve) (center : Fill.Surface.UniformCover.RegularAt cusp 0)
+    (agreement : ∀ᶠ (w : ℂ) in nhds 0, ∀ (z : UpperHalfPlane), Fill.Surface.qmap N ↑z = w → cusp w = proj z)
+    (act : Fill.Surface.G → Curve ≃ₜ Curve) (hol : ∀ (g : Fill.Surface.G), MDiff ⇑(act g))
+    (induced : ∀ (g : Fill.Surface.G) (z : UpperHalfPlane), proj (g • z) = (act g) (proj z))
+    (boundary : (Set.range proj)ᶜ = Set.range fun g => (act g) (cusp 0)) : Fill.Surface.ModularCompactification N
+Selberg.NewTrace.newAt_iff_orthogonal {q r : ℕ} {μ : ℝ} {f : Selberg.TestFn} (hq : Nat.Prime q) (hr : Nat.Prime r)
+  (hne : q ≠ r) (hf : Selberg.Cusp (q * r) f μ) : Selberg.NewTrace.NewAt q r f ↔ Selberg.NewTrace.OrthogonalAt q r f μ
+Selberg.NewTrace.correspondence_iff_orthogonal :
+  Selberg.NewTrace.Correspondence ↔
+    ∀ (q r : ℕ) (Γ : Selberg.Lattice),
+      Selberg.orderFamily q r Γ → Selberg.PosSpectrum Γ = Selberg.NewTrace.OrthogonalSpectrum q r
+Selberg.prime_and_sequence (vol : Selberg.CovolumeFormula) (gb : Selberg.GaussBonnet) (sp : Selberg.CompactSpectrum)
+  (jl : Selberg.SpectralTransfer) (gln : Interface.Forms) :
+  (∀ (p : ℕ),
+      Nat.Prime p →
+        ∃ Γ μ, Selberg.ClosedSurface Γ ∧ Selberg.HasGenus Γ p ∧ IsLeast (Selberg.PosSpectrum Γ) μ ∧ 1 / 4 < μ) ∧
+    Nonempty (Selberg.DiscriminantSequence fun μ => 1 / 4 < μ)
+Fill.Surface.B_unbounded (M : (n : ℕ) → 7 ≤ n → Fill.Surface.ModularCover n) (g : ℕ → ℕ)
+  (gb :
+    ∀ (n : ℕ),
+      7 ≤ n →
+        (Fill.Surface.quotientArea n).real Set.univ =
+          2 * Real.pi * (2 * ↑(g n) - 2 + ↑(Nat.card (Fill.Surface.PrincipalCusps n))))
+  (s : Interface.FirstClause) (pl : ∀ (n : ℕ) [inst : NeZero n], 7 ≤ n → Fill.Surface.Plancherel n)
+  (sp : ∀ (n : ℕ) [inst : NeZero n] (h : 7 ≤ n), Fill.Surface.CompactResolution h ⋯) (B : ℕ) :
+  ∃ n,
+    ∃ (h : 7 ≤ n),
+      have x := ⋯;
+      B < g n ∧ ∃ μ, IsLeast (Fill.Surface.positiveValues n (M n h).F) μ ∧ 1 / 4 + 45 * Fill.L₃ / (4 * ↑n ^ 2) < μ
+Fill.Surface.normalized_limit (M : (n : ℕ) → 7 ≤ n → Fill.Surface.ModularCover n) :
+  Filter.Tendsto (fun n => ↑n ^ 2 * (Fill.Surface.comparisonSequence M n - 1)) Filter.atTop (nhds (45 * Fill.L₃))
+Fill.Surface.unique_coefficient (M : (n : ℕ) → 7 ≤ n → Fill.Surface.ModularCover n) {c : ℝ}
+  (hc : Filter.Tendsto (fun n => ↑n ^ 2 * (Fill.Surface.comparisonSequence M n - 1)) Filter.atTop (nhds c)) :
+  c = 45 * Fill.L₃
+def Selberg.SpectralTransfer : Prop :=
+∀ (q r : ℕ) (Γ : Selberg.Lattice),
+  Selberg.orderFamily q r Γ → Selberg.PosSpectrum Γ ⊆ Selberg.NewTrace.OrthogonalSpectrum q r
+def Selberg.NewTrace.OrthogonalSpectrum : ℕ → ℕ → Set ℝ :=
+fun q r =>
+  {μ |
+    0 < μ ∧
+      ∃ f, Selberg.Cusp (q * r) f μ ∧ Selberg.NewTrace.OrthogonalAt q r f μ ∧ Selberg.NewTrace.OrthogonalAt r q f μ}
+def Selberg.NewTrace.OrthogonalAt : ℕ → ℕ → Selberg.TestFn → ℝ → Prop :=
+fun q r f μ =>
+  (Selberg.NewTrace.CuspOrthogonal q r μ fun z => f ↑z) ∧
+    ∃ a b,
+      ∃ (h : ↑q * a - ↑r * b = 1) (hq : 0 < q),
+        Selberg.NewTrace.CuspOrthogonal q r μ fun z => f ↑(Selberg.Fricke.w q r a b h hq z)
+def Selberg.NewTrace.CuspOrthogonal : ℕ → ℕ → ℝ → (UpperHalfPlane → ℂ) → Prop :=
+fun q r μ F => ∀ (u : Selberg.TestFn), Selberg.Cusp r u μ → (Selberg.NewTrace.petersson (q * r) F fun z => u ↑z) = 0
+structure Selberg.ClosedSurface (Γ : Selberg.Lattice) : Prop
+number of parameters: 1
+fields:
+  Selberg.ClosedSurface.discrete : DiscreteTopology ↥Γ
+  Selberg.ClosedSurface.proper : ProperlyDiscontinuousSMul (↥Γ) UpperHalfPlane
+  Selberg.ClosedSurface.compact : CompactSpace (Selberg.OrbitSurface Γ)
+  Selberg.ClosedSurface.connected : ConnectedSpace (Selberg.OrbitSurface Γ)
+  Selberg.ClosedSurface.smooth : Selberg.NoCone Γ
+constructor:
+  Selberg.ClosedSurface.mk {Γ : Selberg.Lattice} (discrete : DiscreteTopology ↥Γ)
+    (proper : ProperlyDiscontinuousSMul (↥Γ) UpperHalfPlane) (compact : CompactSpace (Selberg.OrbitSurface Γ))
+    (connected : ConnectedSpace (Selberg.OrbitSurface Γ)) (smooth : Selberg.NoCone Γ) : Selberg.ClosedSurface Γ
+def Selberg.HasGenus : Selberg.Lattice → ℕ → Prop :=
+fun Γ g => Selberg.betti Γ = 2 * g
+def Selberg.PosSpectrum : Selberg.Lattice → Set ℝ :=
+fun Γ => {μ | 0 < μ ∧ ∃ f, Selberg.Eigen f μ ∧ ∀ g ∈ Γ, ∀ (z : UpperHalfPlane), f ↑(g • z) = f ↑z}
+structure Fill.Surface.Expansion (N : ℕ) (mass dir : ℝ) : Type
+number of parameters: 3
+fields:
+  Fill.Surface.Expansion.mu : ℕ → ℝ
+  Fill.Surface.Expansion.coeff : ℕ → ℂ
+  Fill.Surface.Expansion.cusp : ∀ (j : ℕ), self.coeff j ≠ 0 → ∃ f, Fill.Lift.principalForm N f (self.mu j)
+  Fill.Surface.Expansion.density : ℝ → ℝ
+  Fill.Surface.Expansion.pos : ∀ᵐ (t : ℝ), 0 ≤ self.density t
+  Fill.Surface.Expansion.sq : Summable fun j => ‖self.coeff j‖ ^ 2
+  Fill.Surface.Expansion.sq' : Summable fun j => self.mu j * ‖self.coeff j‖ ^ 2
+  Fill.Surface.Expansion.integrable : MeasureTheory.Integrable self.density MeasureTheory.volume
+  Fill.Surface.Expansion.moment : MeasureTheory.Integrable (fun t => (1 / 4 + t ^ 2) * self.density t)
+      MeasureTheory.volume
+  Fill.Surface.Expansion.parseval : mass = ∑' (j : ℕ), ‖self.coeff j‖ ^ 2 + ∫ (t : ℝ), self.density t
+  Fill.Surface.Expansion.dirichlet : dir =
+      ∑' (j : ℕ), self.mu j * ‖self.coeff j‖ ^ 2 + ∫ (t : ℝ), (1 / 4 + t ^ 2) * self.density t
+constructor:
+  Fill.Surface.Expansion.mk {N : ℕ} {mass dir : ℝ} (mu : ℕ → ℝ) (coeff : ℕ → ℂ)
+    (cusp : ∀ (j : ℕ), coeff j ≠ 0 → ∃ f, Fill.Lift.principalForm N f (mu j)) (density : ℝ → ℝ)
+    (pos : ∀ᵐ (t : ℝ), 0 ≤ density t) (sq : Summable fun j => ‖coeff j‖ ^ 2)
+    (sq' : Summable fun j => mu j * ‖coeff j‖ ^ 2) (integrable : MeasureTheory.Integrable density MeasureTheory.volume)
+    (moment : MeasureTheory.Integrable (fun t => (1 / 4 + t ^ 2) * density t) MeasureTheory.volume)
+    (parseval : mass = ∑' (j : ℕ), ‖coeff j‖ ^ 2 + ∫ (t : ℝ), density t)
+    (dirichlet : dir = ∑' (j : ℕ), mu j * ‖coeff j‖ ^ 2 + ∫ (t : ℝ), (1 / 4 + t ^ 2) * density t) :
+    Fill.Surface.Expansion N mass dir
+def Fill.Surface.Weak : ℕ → (Fill.Surface.X → ℝ) → (UpperHalfPlane → ℝ) → ℝ → Prop :=
+fun N F u μ =>
+  u ∈ Fill.Surface.filledTests N ∧
+    u ≠ 0 ∧
+      ∀ v ∈ Fill.Surface.filledTests N,
+        ∫ (z : UpperHalfPlane), Fill.Surface.pairing u v z ∂Fill.Surface.area N =
+          μ * ∫ (z : UpperHalfPlane), Fill.Surface.ratio F z * u z * v z ∂Fill.Surface.area N
+def Fill.Surface.positiveValues : ℕ → (Fill.Surface.X → ℝ) → Set ℝ :=
+fun N F => {μ | 0 < μ ∧ ∃ u, Fill.Surface.Weak N F u μ}
+def Interface.EigenformsClause : {N : ℕ} → DirichletCharacter ℂ N → Prop :=
+fun {N} χ =>
+  ∀ (f : UpperHalfPlane → ℂ) (a : ℕ → ℂ) (μ : ℂ),
+    Interface.FiniteCoverTheory.Statement.IsMaassEigenform χ μ f a ↔
+      ∃ t,
+        μ = 1 / 4 + ↑t ^ 2 ∧
+          Interface.GeneralLinearForms.MainStatements₂.Classical2.IsEigenform
+            (Interface.GeneralLinearForms.MainStatements₂.Classical2.Kind.maass t) χ f a
+def Interface.Eigenvalues : {N : ℕ} → DirichletCharacter ℂ N → Prop :=
+fun {N} χ =>
+  ∀ (f : UpperHalfPlane → ℂ),
+    Interface.GeneralLinearForms.MainStatements₂.Classical2.IsMaassForm χ (1 / 4) f →
+      f ≠ 0 →
+        ∃ M > 0,
+          (∀ (p : ℕ) (c : ℂ),
+              Nat.Prime p →
+                Interface.Quarter.maassHecke χ p f = c • f →
+                  c ∈ Interface.cyclotomicIntegers M ∧ (p ∣ N → c = 0 ∨ c ^ M = 1)) ∧
+            ∀ (a : ℕ → ℂ),
+              (∀ n > 0, Interface.Quarter.maassHecke χ n f = a n • f) → ∀ n > 0, a n ∈ Interface.cyclotomicIntegers M
+Maass  Selberg.spectral_lower  [propext, Classical.choice, Quot.sound]
+Maass  Selberg.bad_prime_non_torsion  [propext, Classical.choice, Quot.sound]
+Maass  Selberg.spectral_strict  [propext, Classical.choice, Quot.sound]
+Hecke  Fill.Packet.mk.inj  [propext, Classical.choice, Quot.sound]
+Hecke  Fill.Packet.comm  [propext, Classical.choice, Quot.sound]
+Hecke  Fill.Packet.mk.injEq  [propext, Classical.choice, Quot.sound]
+Hecke  Fill.Packet.hecke  [propext, Classical.choice, Quot.sound]
+Hecke  Fill.packet_bound  [propext, Classical.choice, Quot.sound]
+Hecke  Fill.Packet.nt  [propext, Classical.choice, Quot.sound]
+Hecke  Fill.simultaneous  [propext, Classical.choice, Quot.sound]
+Hecke  Fill.Packet.cusp  [propext, Classical.choice, Quot.sound]
+Hecke  Fill.gap_lower  [propext, Classical.choice, Quot.sound]
+Hecke  Fill.Packet.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+Hecke  Fill.Packet.finite  [propext, Classical.choice, Quot.sound]
+Dilation  Fill.Lift.nz_scale  [propext, Classical.choice, Quot.sound]
+Dilation  Fill.Lift.dilate.congr_simp  [propext, Classical.choice, Quot.sound]
+Dilation  Fill.Lift.rescale.eq_1  [propext, Classical.choice, Quot.sound]
+Dilation  Fill.Lift.dilate.eq_1  [propext, Classical.choice, Quot.sound]
+Dilation  Fill.Lift.smooth_scale  [propext, Classical.choice, Quot.sound]
+Dilation  Fill.Lift.change_level  [propext, Classical.choice, Quot.sound]
+Dilation  Fill.Lift.eigen_scale  [propext, Classical.choice, Quot.sound]
+Dilation  Fill.Lift.action  [propext, Classical.choice, Quot.sound]
+Dilation  Fill.Lift.lap_scale  [propext, Classical.choice, Quot.sound]
+Dilation  Fill.Lift.conjugate  [propext, Classical.choice, Quot.sound]
+Dilation  Fill.Lift.openH  [propext, Classical.choice, Quot.sound]
+Triangles  Fill.Lift.triangle  [propext, Classical.choice, Quot.sound]
+Triangles  Fill.Lift.affine  [propext, Classical.choice, Quot.sound]
+Triangles  Fill.Lift.frac  [propext, Classical.choice, Quot.sound]
+Triangles  Fill.point.eq_1  [propext, Classical.choice, Quot.sound]
+CuspTransfer  Fill.Lift.periodic  [propext, Classical.choice, Quot.sound]
+CuspTransfer  Fill.Lift.normal_translate  [propext, Classical.choice, Quot.sound]
+CuspTransfer  Fill.point.congr_simp  [propext, Classical.choice, Quot.sound]
+CuspTransfer  Fill.Lift.tau.eq_1  [propext, Classical.choice, Quot.sound]
+CuspTransfer  Fill.Lift.principal.eq_1  [propext, Classical.choice, Quot.sound]
+CuspTransfer  Fill.Lift.slice_cont  [propext, Classical.choice, Quot.sound]
+CuspTransfer  Fill.Lift.vanish_scale  [propext, Classical.choice, Quot.sound]
+CuspTransfer  Fill.Lift.rescale_cusp  [propext, Classical.choice, Quot.sound]
+InterfaceCore  Interface.FiniteCoverTheory.Statement.IsMaassEigenform.toIsMaassForm  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceCore  Interface.GeneralLinearForms.MainStatements₂.Classical2.IsMaassForm.cuspidal  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceCore  Interface.GeneralLinearForms.MainStatements₂.Classical2.IsMaassForm.laplace  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceCore  Interface.GeneralLinearForms.MainStatements₂.Classical2.IsMaassForm.growth  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceCore  Interface.GeneralLinearForms.MainStatements₂.Classical2.IsEigenform.form  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceCore  Interface.GeneralLinearForms.MainStatements₂.Classical2.Kind.maass.sizeOf_spec  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceCore  Interface.FiniteCoverTheory.Statement.IsMaassForm.laplace  [propext, Classical.choice, Quot.sound]
+InterfaceCore  Interface.FiniteCoverTheory.Statement.IsMaassForm.growth  [propext, Classical.choice, Quot.sound]
+InterfaceCore  Interface.FiniteCoverTheory.Statement.IsMaassForm.cuspidal  [propext, Classical.choice, Quot.sound]
+InterfaceCore  Interface.FiniteCoverTheory.Statement.IsMaassForm.modular  [propext, Classical.choice, Quot.sound]
+InterfaceCore  Interface.GeneralLinearForms.MainStatements₂.Classical2.IsEigenform.eigen  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceCore  Interface.GeneralLinearForms.MainStatements₂.Classical2.Kind.hol.injEq  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceCore  Interface.FiniteCoverTheory.Statement.IsMaassForm.smooth  [propext, Classical.choice, Quot.sound]
+InterfaceCore  Interface.GeneralLinearForms.MainStatements₂.Classical2.IsMaassForm.modular  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceCore  Interface.GeneralLinearForms.MainStatements₂.Classical2.IsMaassForm.smooth  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceCore  Interface.GeneralLinearForms.MainStatements₂.Classical2.IsEigenform.ne  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceCore  Interface.GeneralLinearForms.MainStatements₂.Classical2.Kind.hol.inj  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceCore  Interface.FiniteCoverTheory.Statement.IsMaassEigenform.hecke  [propext, Classical.choice, Quot.sound]
+InterfaceCore  Interface.GeneralLinearForms.MainStatements₂.Classical2.IsEigenform.pos  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceCore  Interface.FiniteCoverTheory.Statement.IsMaassEigenform.ne_zero  [propext, Classical.choice, Quot.sound]
+InterfaceCore  Interface.GeneralLinearForms.MainStatements₂.Classical2.Kind.maass.injEq  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceCore  Interface.alg  [propext, Classical.choice, Quot.sound]
+InterfaceCore  Interface.GeneralLinearForms.MainStatements₂.Classical2.Kind.hol.sizeOf_spec  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceCore  Interface.GeneralLinearForms.MainStatements₂.Classical2.Kind.maass.inj  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceCusp  Interface.laplace_restrict  [propext, Classical.choice, Quot.sound]
+InterfaceCusp  Interface.cusp_restrict  [propext, Classical.choice, Quot.sound]
+InterfaceCusp  Interface.trivial_cusp  [propext, Classical.choice, Quot.sound]
+InterfaceCusp  Interface.restrict_apply  [propext, Classical.choice, Quot.sound]
+InterfaceCusp  Interface.principal_invariant  [propext, Classical.choice, Quot.sound]
+InterfaceCusp  Interface.restrict_ne  [propext, Classical.choice, Quot.sound]
+InterfaceCusp  Interface.restrict.eq_1  [propext, Classical.choice, Quot.sound]
+InterfaceCusp  Interface.cusp_translate  [propext, Classical.choice, Quot.sound]
+InterfaceCusp  Interface.gamma_unit  [propext, Classical.choice, Quot.sound]
+InterfaceHecke  Interface.Quarter.maassHecke.eq_1  [propext, Classical.choice, Quot.sound]
+InterfaceHecke  Interface.classical_prime  [propext, Classical.choice, Quot.sound]
+InterfaceHecke  Interface.prime_equation  [propext, Classical.choice, Quot.sound]
+InterfaceHecke  Interface.GeneralLinearForms.MainStatements₂.Classical2.Kind.k.eq_1  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceHecke  Interface.char_bad  [propext, Classical.choice, Quot.sound]
+InterfaceHecke  Interface.maassHecke_prime  [propext, Classical.choice, Quot.sound]
+InterfaceHecke  Interface.bad_prime  [propext, Classical.choice, Quot.sound]
+InterfaceHecke  Interface.normalized.eq_1  [propext, Classical.choice, Quot.sound]
+InterfaceHecke  Interface.restrict_mul  [propext, Classical.choice, Quot.sound]
+InterfaceHecke  Interface.GeneralLinearForms.MainStatements₂.Classical2.hecke.eq_1  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceHecke  Interface.GeneralLinearForms.MainStatements₂.Classical2.Kind.k.eq_2  [propext,
+ Classical.choice,
+ Quot.sound]
+InterfaceHecke  Interface.divided_prime  [propext, Classical.choice, Quot.sound]
+InterfaceHecke  Interface.prime_pairs  [propext, Classical.choice, Quot.sound]
+InterfaceHecke  Interface.good_prime  [propext, Classical.choice, Quot.sound]
+InterfaceHecke  Interface.trivial_prime  [propext, Classical.choice, Quot.sound]
+InterfaceHecke  Interface.restrict_div  [propext, Classical.choice, Quot.sound]
+Interface  Interface.inputS  [propext, Classical.choice, Quot.sound]
+Interface  Interface.fillInputS  [propext, Classical.choice, Quot.sound]
+Interface  Interface.inputU  [propext, Classical.choice, Quot.sound]
+Interface  Interface.inputs  [propext, Classical.choice, Quot.sound]
+Interface  Interface.endpoint  [propext, Classical.choice, Quot.sound]
+Interface  Interface.spectral  [propext, Classical.choice, Quot.sound]
+Interface  Interface.eigenform_restrict  [propext, Classical.choice, Quot.sound]
+TraceCosets  Selberg.NewTrace.lower  [propext, Classical.choice, Quot.sound]
+TraceCosets  Selberg.NewTrace.representatives  [propext, Classical.choice, Quot.sound]
+TraceCosets  Selberg.NewTrace.rep.eq_2  [propext, Classical.choice, Quot.sound]
+TraceCosets  Selberg.NewTrace.rep.congr_simp  [propext, Classical.choice, Quot.sound]
+TraceCosets  Selberg.NewTrace.two_places  [propext, Classical.choice, Quot.sound]
+TraceCosets  Selberg.NewTrace.rep_mem  [propext, Classical.choice, Quot.sound]
+TraceCosets  Selberg.NewTrace.rep.eq_1  [propext, Classical.choice, Quot.sound]
+Diamonds  Fill.Lift.Space.comm  [propext, Classical.choice, Quot.sound]
+Diamonds  Fill.Lift.Space.hecke  [propext, Classical.choice, Quot.sound]
+Diamonds  Fill.Lift.Space.mk.injEq  [propext, Classical.choice, Quot.sound]
+Diamonds  Fill.Lift.select  [propext, Classical.choice, Quot.sound]
+Diamonds  Fill.Lift.Space.mk.inj  [propext, Classical.choice, Quot.sound]
+Diamonds  Fill.Lift.Space.mixed  [propext, Classical.choice, Quot.sound]
+Diamonds  Fill.Lift.Space.cusp  [propext, Classical.choice, Quot.sound]
+Diamonds  Fill.Lift.primeUnit.eq_1  [propext, Classical.choice, Quot.sound]
+Diamonds  Fill.Lift.spectral  [propext, Classical.choice, Quot.sound]
+Diamonds  Fill.Lift.Space.complete  [propext, Classical.choice, Quot.sound]
+Diamonds  Fill.Lift.Space.finite  [propext, Classical.choice, Quot.sound]
+Diamonds  Fill.Lift.Space.slash  [propext, Classical.choice, Quot.sound]
+Diamonds  Fill.Lift.Space.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+TraceAdd  Selberg.NewTrace.add_cusp  [propext, Classical.choice, Quot.sound]
+TraceAdd  Selberg.NewTrace.one_form  [propext, Classical.choice, Quot.sound]
+TraceAdd  Selberg.NewTrace.weak  [propext, Classical.choice, Quot.sound]
+FrickeBase  Selberg.Fricke.g.eq_1  [propext, Classical.choice, Quot.sound]
+FrickeBase  Selberg.Fricke.w.eq_1  [propext, Classical.choice, Quot.sound]
+FrickeBase  Selberg.Fricke.action  [propext, Classical.choice, Quot.sound]
+TraceAction  Selberg.Fricke.w.congr_simp  [propext, Classical.choice, Quot.sound]
+TraceAction  Selberg.NewTrace.trace_relation  [propext, Classical.choice, Quot.sound]
+TraceAction  Selberg.NewTrace.branch.congr_simp  [propext, Classical.choice, Quot.sound]
+TraceAction  Selberg.NewTrace.branch_action  [propext, Classical.choice, Quot.sound]
+TraceAction  Selberg.NewTrace.bad_vector  [propext, Classical.choice, Quot.sound]
+FrickeAction  Selberg.Fricke.normalizes  [propext, Classical.choice, Quot.sound]
+FrickeAction  Selberg.Fricke.g.congr_simp  [propext, Classical.choice, Quot.sound]
+FrickeAction  Selberg.Fricke.square  [propext, Classical.choice, Quot.sound]
+CommutingBase  Fill.Lift.PreSpace.finite  [propext, Classical.choice, Quot.sound]
+CommutingBase  Fill.Lift.PreSpace.slash  [propext, Classical.choice, Quot.sound]
+CommutingBase  Fill.Lift.PreSpace.complete  [propext, Classical.choice, Quot.sound]
+CommutingBase  Fill.Lift.PreSpace.cusp  [propext, Classical.choice, Quot.sound]
+CommutingBase  Fill.Lift.PreSpace.mixed  [propext, Classical.choice, Quot.sound]
+CommutingBase  Fill.Lift.PreSpace.mk.inj  [propext, Classical.choice, Quot.sound]
+CommutingBase  Fill.Lift.PreSpace.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+CommutingBase  Fill.Lift.PreSpace.mk.injEq  [propext, Classical.choice, Quot.sound]
+CommutingBase  Fill.Lift.PreSpace.hecke  [propext, Classical.choice, Quot.sound]
+CommutingSums  Fill.Lift.PreSpace.lower_lower  [propext, Classical.choice, Quot.sound]
+CommutingSums  Fill.Lift.PreSpace.upper_lower  [propext, Classical.choice, Quot.sound]
+Commuting  Fill.Lift.PreSpace.composed  [propext, Classical.choice, Quot.sound]
+Commuting  Fill.Lift.PreSpace.form_period  [propext, Classical.choice, Quot.sound]
+Commuting  Fill.Lift.PreSpace.form_ext  [propext, Classical.choice, Quot.sound]
+Commuting  Fill.Lift.PreSpace.down.eq_1  [propext, Classical.choice, Quot.sound]
+Commuting  Fill.Lift.PreSpace.comm  [propext, Classical.choice, Quot.sound]
+Commuting  Fill.Lift.gammaOne.eq_1  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.Slash.Rep.a  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.Slash.Rep.mul  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.Slash.one_rep  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.Slash.gamma_iff  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.Slash.Rep.same  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.Slash.Rep.dval  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.Slash.exists_compatible  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.Slash.Rep.inv  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.Slash.crt  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.Slash.repr_spec  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.Slash.liftMat_rep  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.Slash.rep_of_c  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.Slash.Rep.c  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.Slash.liftMat.eq_1  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.gammaOne.eq_1  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.Slash.det_mod  [propext, Classical.choice, Quot.sound]
+SlashRows  Fill.Lift.Slash.exists_rep  [propext, Classical.choice, Quot.sound]
+SlashBranches  Fill.Lift.Slash.split_small  [propext, Classical.choice, Quot.sound]
+SlashBranches  Fill.Lift.Slash.split_big  [propext, Classical.choice, Quot.sound]
+SlashBranches  Fill.Lift.Slash.denom  [propext, Classical.choice, Quot.sound]
+SlashBranches  Fill.Lift.Slash.branch.eq_1  [propext, Classical.choice, Quot.sound]
+SlashBase  Fill.Lift.Slash.Base.complete  [propext, Classical.choice, Quot.sound]
+SlashBase  Fill.Lift.Slash.Base.finite  [propext, Classical.choice, Quot.sound]
+SlashBase  Fill.Lift.Slash.Base.same  [propext, Classical.choice, Quot.sound]
+SlashBase  Fill.Lift.Slash.Base.ext_on  [propext, Classical.choice, Quot.sound]
+SlashBase  Fill.Lift.Slash.Base.mk.injEq  [propext, Classical.choice, Quot.sound]
+SlashBase  Fill.Lift.Slash.Base.mk.inj  [propext, Classical.choice, Quot.sound]
+SlashBase  Fill.Lift.Slash.Base.invariant  [propext, Classical.choice, Quot.sound]
+SlashBase  Fill.Lift.Slash.Base.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+SlashBase  Fill.Lift.Slash.Base.cusp  [propext, Classical.choice, Quot.sound]
+SlashLaplace  Fill.Lift.Slash.hess_comp  [propext, Classical.choice, Quot.sound]
+SlashLaplace  Fill.Lift.Slash.hess_scale  [propext, Classical.choice, Quot.sound]
+SlashLaplace  Fill.Lift.Slash.hol_laplace  [propext, Classical.choice, Quot.sound]
+SlashPull  Fill.Lift.Slash.smooth_pull  [propext, Classical.choice, Quot.sound]
+SlashPull  Fill.Lift.Slash.pull  [propext, Classical.choice, Quot.sound]
+SlashPull  Fill.Lift.slice.eq_1  [propext, Classical.choice, Quot.sound]
+SlashPull  Fill.Lift.Slash.mob_an  [propext, Classical.choice, Quot.sound]
+SlashPull  Fill.Lift.Slash.eigen_pull  [propext, Classical.choice, Quot.sound]
+SlashPull  Fill.Lift.Slash.mob_eq  [propext, Classical.choice, Quot.sound]
+SlashPull  Fill.Lift.Slash.mob_deriv  [propext, Classical.choice, Quot.sound]
+Fricke  Selberg.Fricke.cusp  [propext, Classical.choice, Quot.sound]
+LocalArithmetic  Selberg.trace_sq_of_root  [propext, Classical.choice, Quot.sound]
+LocalArithmetic  Selberg.LocalUnit.mk.injEq  [propext, Classical.choice, Quot.sound]
+LocalArithmetic  Selberg.choose_pair  [propext, Classical.choice, Quot.sound]
+LocalArithmetic  Selberg.LocalUnit.trace_eq  [propext, Classical.choice, Quot.sound]
+LocalArithmetic  Selberg.LocalUnit.mk.inj  [propext, Classical.choice, Quot.sound]
+LocalArithmetic  Selberg.squarefree_level  [propext, Classical.choice, Quot.sound]
+LocalArithmetic  Selberg.small_trace_root  [propext, Classical.choice, Quot.sound]
+LocalArithmetic  Selberg.LocalUnit.characteristic  [propext, Classical.choice, Quot.sound]
+LocalArithmetic  Selberg.LocalUnit.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+LocalArithmetic  Selberg.LocalUnit.scalar  [propext, Classical.choice, Quot.sound]
+LocalArithmetic  Selberg.no_small_trace  [propext, Classical.choice, Quot.sound]
+LocalArithmetic  Selberg.lift_root  [propext, Classical.choice, Quot.sound]
+LocalArithmetic  Selberg.scalar_of_split  [propext, Classical.choice, Quot.sound]
+Geometry  Selberg.ClosedSurface.smooth  [propext, Classical.choice, Quot.sound]
+Geometry  Selberg.ClosedSurface.proper  [propext, Classical.choice, Quot.sound]
+Geometry  Selberg.ClosedSurface.discrete  [propext, Classical.choice, Quot.sound]
+Geometry  Selberg.ClosedSurface.connected  [propext, Classical.choice, Quot.sound]
+Geometry  Selberg.ClosedSurface.compact  [propext, Classical.choice, Quot.sound]
+Geometry  Selberg.no_cone_of_trace  [propext, Classical.choice, Quot.sound]
+Geometry  Selberg.closed_of_trace  [propext, Classical.choice, Quot.sound]
+Geometry  Selberg.genus_of_pair  [propext, Classical.choice, Quot.sound]
+PrimeGenus  Selberg.unbounded_weak  [propext, Classical.choice, Quot.sound]
+PrimeGenus  Selberg.spectrum_strict  [propext, Classical.choice, Quot.sound]
+PrimeGenus  Selberg.spectrum_weak  [propext, Classical.choice, Quot.sound]
+PrimeGenus  Selberg.prime_quotient  [propext, Classical.choice, Quot.sound]
+PrimeGenus  Selberg.prime_weak  [propext, Classical.choice, Quot.sound]
+PrimeGenus  Selberg.prime_strict  [propext, Classical.choice, Quot.sound]
+PrimeGenus  Selberg.unbounded_strict  [propext, Classical.choice, Quot.sound]
+PrimeGenus  Selberg.unbounded_of_prime  [propext, Classical.choice, Quot.sound]
+LargeTrace  Selberg.square_mod_prime  [propext, Classical.choice, Quot.sound]
+LargeTrace  Selberg.trace_escape  [propext, Classical.choice, Quot.sound]
+LargeTrace  Selberg.lift_of_discriminant  [propext, Classical.choice, Quot.sound]
+Displacement  Selberg.large_strict  [propext, Classical.choice, Quot.sound]
+Displacement  Selberg.trace_displacement  [propext, Classical.choice, Quot.sound]
+Displacement  Selberg.large_weak  [propext, Classical.choice, Quot.sound]
+Displacement  Selberg.large_quotient  [propext, Classical.choice, Quot.sound]
+Displacement  Selberg.large_displacement  [propext, Classical.choice, Quot.sound]
+AOrderPacking  Selberg.BallPacking.ball_positive  [propext, Classical.choice, Quot.sound]
+AOrderPacking  Selberg.BallPacking.ball_volume  [propext, Classical.choice, Quot.sound]
+AOrderPacking  Selberg.BallPacking.tail_small  [propext, Classical.choice, Quot.sound]
+AOrderPacking  Selberg.BallPacking.compact_of_packing  [propext, Classical.choice, Quot.sound]
+AOrderPacking  Selberg.BallPacking.smul_volume  [propext, Classical.choice, Quot.sound]
+AOrderPacking  Selberg.BallPacking.packing_bound  [propext, Classical.choice, Quot.sound]
+AOrderAlgebra  Selberg.QuaternionOrder.extend_injective  [propext, Classical.choice, Quot.sound]
+AOrderAlgebra  Selberg.QuaternionOrder.extend_scalar  [propext, Classical.choice, Quot.sound]
+AOrderAlgebra  Selberg.QuaternionOrder.integral_reduced_trace  [propext, Classical.choice, Quot.sound]
+AOrderAlgebra  Selberg.QuaternionOrder.add_conjugate  [propext, Classical.choice, Quot.sound]
+AOrderAlgebra  Selberg.QuaternionOrder.scalar_descends  [propext, Classical.choice, Quot.sound]
+AOrderAlgebra  Selberg.QuaternionOrder.extend.eq_1  [propext, Classical.choice, Quot.sound]
+AOrderAlgebra  Selberg.QuaternionOrder.unit_characteristic  [propext, Classical.choice, Quot.sound]
+AOrderAlgebra  Selberg.QuaternionOrder.integral_scalar  [propext, Classical.choice, Quot.sound]
+AOrderReal  Selberg.QuaternionOrder.realRep_injective  [propext, Classical.choice, Quot.sound]
+AOrderReal  Selberg.QuaternionOrder.scalar_fixed  [propext, Classical.choice, Quot.sound]
+AOrderReal  Selberg.QuaternionOrder.realRep_scalar  [propext, Classical.choice, Quot.sound]
+AOrderReal  Selberg.QuaternionOrder.trace_eq_sum_inv  [propext, Classical.choice, Quot.sound]
+AOrderReal  Selberg.QuaternionOrder.moving_nonscalar  [propext, Classical.choice, Quot.sound]
+AOrderReal  Selberg.QuaternionOrder.trace_lift  [propext, Classical.choice, Quot.sound]
+AOrderReal  Selberg.QuaternionOrder.realRep_conjugate  [propext, Classical.choice, Quot.sound]
+AOrderReal  Selberg.QuaternionOrder.real_trace  [propext, Classical.choice, Quot.sound]
+AOrderLocal  Selberg.QuaternionOrder.local_characteristic  [propext, Classical.choice, Quot.sound]
+AOrderLocal  Selberg.QuaternionOrder.extend.congr_simp  [propext, Classical.choice, Quot.sound]
+AOrderLocal  Selberg.QuaternionOrder.local_trace_eq  [propext, Classical.choice, Quot.sound]
+AOrder  Selberg.OrderModels.faithful  [propext, Classical.choice, Quot.sound]
+AOrder  Selberg.order_models  [propext, Classical.choice, Quot.sound]
+AOrder  Selberg.order_faithful  [propext, Classical.choice, Quot.sound]
+AOrder  Selberg.order_trace  [propext, Classical.choice, Quot.sound]
+AOrder  Selberg.OrderModels.trace  [propext, Classical.choice, Quot.sound]
+AOrderDiscrete  Selberg.OrderModels.trace_two  [propext, Classical.choice, Quot.sound]
+AOrderDiscrete  Selberg.OrderModels.discrete  [propext, Classical.choice, Quot.sound]
+AOrderColours  Selberg.QuaternionOrder.ratio_norm  [propext, Classical.choice, Quot.sound]
+AOrderColours  Selberg.QuaternionOrder.trace_congruence  [propext, Classical.choice, Quot.sound]
+AOrderColours  Selberg.OrderModels.colours  [propext, Classical.choice, Quot.sound]
+AOrderColours  Selberg.QuaternionOrder.residue_colours  [propext, Classical.choice, Quot.sound]
+AOrderCompact  Selberg.OrderModels.compact  [propext, Classical.choice, Quot.sound]
+AOrderCompact  Selberg.OrderModels.construction  [propext, Classical.choice, Quot.sound]
+AOrderCompact  Selberg.BallPacking.small_radius  [propext, Classical.choice, Quot.sound]
+AOrderCompact  Selberg.BallPacking.trace_near_identity  [propext, Classical.choice, Quot.sound]
+AOrderCompact  Selberg.order_construction  [propext, Classical.choice, Quot.sound]
+TraceEndpoint  Selberg.NewTrace.at_bad_prime  [propext, Classical.choice, Quot.sound]
+TraceEndpoint  Selberg.NewTrace.exclude_endpoint  [propext, Classical.choice, Quot.sound]
+TraceEndpoint  Selberg.NewTrace.gap_strict  [propext, Classical.choice, Quot.sound]
+Weyl  Selberg.first_of_discrete  [propext, Classical.choice, Quot.sound]
+Weyl  Selberg.least_of_exhausts  [propext, Classical.choice, Quot.sound]
+ABridge  Selberg.prime_reduced  [propext, Classical.choice, Quot.sound]
+ABridge  Selberg.large_reduced  [propext, Classical.choice, Quot.sound]
+ABridge  Selberg.all_positive  [propext, Classical.choice, Quot.sound]
+ABridge  Selberg.factor_volume  [propext, Classical.choice, Quot.sound]
+ABridge  Selberg.from_spectrum  [propext, Classical.choice, Quot.sound]
+ABridge  Selberg.prime_reduced_weak  [propext, Classical.choice, Quot.sound]
+AOrderConic  Selberg.QuaternionOrder.eq_zero_of_norm_eq_zero  [propext, Quot.sound]
+AOrderConic  Selberg.QuaternionOrder.norm_formula  [propext, Quot.sound]
+AOrderConic  Selberg.QuaternionOrder.conic_nonzero  [propext, Classical.choice, Quot.sound]
+AOrderConic  Selberg.QuaternionOrder.domain_iff_conic  [propext, Classical.choice, Quot.sound]
+AOrderTrace  Selberg.QuaternionOrder.trace_integral  [propext, Classical.choice, Quot.sound]
+AOrderTrace  Selberg.QuaternionOrder.conjugate_mem  [propext, Classical.choice, Quot.sound]
+AOrderUnits  Selberg.QuaternionOrder.unitMatrices_realizes  [propext, Classical.choice, Quot.sound]
+AOrderDeterminant  Selberg.QuaternionOrder.realRep_norm_one  [propext, Classical.choice, Quot.sound]
+AOrderDeterminant  Selberg.QuaternionOrder.realRep_invariants  [propext, Classical.choice, Quot.sound]
+AOrderDeterminant  Selberg.QuaternionOrder.normOneMatrix_mem  [propext, Classical.choice, Quot.sound]
+AOrderIntegral  Selberg.QuaternionOrder.stepJ_mem  [propext, Classical.choice, Quot.sound]
+AOrderIntegral  Selberg.QuaternionOrder.basic_isOrder  [propext, Classical.choice, Quot.sound]
+AOrderIntegral  Selberg.QuaternionOrder.stepJ.eq_1  [propext, Quot.sound]
+AOrderIntegral  Selberg.QuaternionOrder.stepK_mem  [propext, Classical.choice, Quot.sound]
+AOrderIntegral  Selberg.QuaternionOrder.basic_mul  [propext, Classical.choice, Quot.sound]
+AOrderIntegral  Selberg.QuaternionOrder.stepI_mem  [propext, Classical.choice, Quot.sound]
+AOrderIntegral  Selberg.QuaternionOrder.coordinateLattice_finite  [propext, Classical.choice, Quot.sound]
+AOrderIntegral  Selberg.QuaternionOrder.stepI.eq_1  [propext, Quot.sound]
+AOrderIntegral  Selberg.QuaternionOrder.basic_one  [propext, Classical.choice, Quot.sound]
+AOrderIntegral  Selberg.QuaternionOrder.coordinateMap.eq_1  [propext, Classical.choice, Quot.sound]
+AOrderIntegral  Selberg.QuaternionOrder.stepK.eq_1  [propext, Classical.choice, Quot.sound]
+AOrderMaximal  Selberg.QuaternionOrder.trace_bound  [propext, Classical.choice, Quot.sound]
+AOrderMaximal  Selberg.QuaternionOrder.exists_maximal_order  [propext, Classical.choice, Quot.sound]
+AOrderSplitting  Selberg.QuaternionOrder.swapIJ  [propext, Classical.choice, Quot.sound]
+AOrderSplitting  Selberg.QuaternionOrder.squareSplit  [propext, Classical.choice, Quot.sound]
+AOrderSplitting  Selberg.QuaternionOrder.splitFirst  [propext, Classical.choice, Quot.sound]
+AOrderSplitting  Selberg.QuaternionOrder.splitting_of_pos  [propext, Classical.choice, Quot.sound]
+AOrderHilbert  Selberg.QuaternionOrder.pos_of_real_conic  [propext, Classical.choice, Quot.sound]
+AOrderHilbert  Selberg.QuaternionOrder.splitting_iff_real_conic  [propext, Classical.choice, Quot.sound]
+AOrderExistence  Selberg.orderFamily_of_symbol  [propext, Classical.choice, Quot.sound]
+AOrderExistence  Selberg.order_existence_iff  [propext, Classical.choice, Quot.sound]
+AOrderExistence  Selberg.order_existence_of_conics  [propext, Classical.choice, Quot.sound]
+AOrderExistence  Selberg.order_construction_of_classification  [propext, Classical.choice, Quot.sound]
+AOrderExistence  Selberg.classification_iff_conics  [propext, Classical.choice, Quot.sound]
+AOrderExistence  Selberg.order_existence  [propext, Classical.choice, Quot.sound]
+AOrderPrimitive  Selberg.QuaternionOrder.primitive_triple  [propext, Classical.choice, Quot.sound]
+AOrderRamified  Selberg.QuaternionOrder.odd_ram  [propext, Classical.choice, Quot.sound]
+AOrderOdd  Selberg.QuaternionOrder.odd_square  [propext, Classical.choice, Quot.sound]
+AOrderOdd  Selberg.QuaternionOrder.odd_units  [propext, Classical.choice, Quot.sound]
+AOrderOdd  Selberg.QuaternionOrder.lift_odd_square  [propext, Classical.choice, Quot.sound]
+Profile  Fill.coth_aux  [propext, Classical.choice, Quot.sound]
+Profile  Fill.err_large  [propext, Classical.choice, Quot.sound]
+Profile  Fill.b_h  [propext, Classical.choice, Quot.sound]
+Profile  Fill.b_change  [propext, Classical.choice, Quot.sound]
+Profile  Fill.dd.eq_1  [propext, Classical.choice, Quot.sound]
+Profile  Fill.h_deriv  [propext, Classical.choice, Quot.sound]
+Profile  Fill.b_mono  [propext, Classical.choice, Quot.sound]
+Profile  Fill.from_zero  [propext, Classical.choice, Quot.sound]
+Profile  Fill.strict_gain  [propext, Classical.choice, Quot.sound]
+Profile  Fill.err_aux  [propext, Classical.choice, Quot.sound]
+Profile  Fill.d_le  [propext, Classical.choice, Quot.sound]
+Profile  Fill.td_small  [propext, Classical.choice, Quot.sound]
+Profile  Fill.err_nonneg  [propext, Classical.choice, Quot.sound]
+Profile  Fill.h_lip  [propext, Classical.choice, Quot.sound]
+Profile  Fill.b.eq_1  [propext, Classical.choice, Quot.sound]
+Profile  Fill.ode  [propext, Classical.choice, Quot.sound]
+Profile  Fill.mono_pos  [propext, Classical.choice, Quot.sound]
+Profile  Fill.lin_aux  [propext, Classical.choice, Quot.sound]
+Profile  Fill.d.eq_1  [propext, Classical.choice, Quot.sound]
+Profile  Fill.err.eq_1  [propext, Classical.choice, Quot.sound]
+Profile  Fill.h.eq_1  [propext, Classical.choice, Quot.sound]
+Profile  Fill.cubic  [propext, Classical.choice, Quot.sound]
+Profile  Fill.exp_h  [propext, Classical.choice, Quot.sound]
+Profile  Fill.err_small  [propext, Classical.choice, Quot.sound]
+Profile  Fill.h_pos  [propext, Classical.choice, Quot.sound]
+Profile  Fill.h_quadratic  [propext, Classical.choice, Quot.sound]
+Profile  Fill.h_le  [propext, Classical.choice, Quot.sound]
+Profile  Fill.d_deriv  [propext, Classical.choice, Quot.sound]
+Profile  Fill.b_gain  [propext, Classical.choice, Quot.sound]
+Barrier  Fill.lower_op  [propext, Classical.choice, Quot.sound]
+Barrier  Fill.bump_deriv  [propext, Classical.choice, Quot.sound]
+Barrier  Fill.deep_bend  [propext, Classical.choice, Quot.sound]
+Barrier  Fill.slope_le  [propext, Classical.choice, Quot.sound]
+Barrier  Fill.bump_small  [propext, Classical.choice, Quot.sound]
+Barrier  Fill.cap_op  [propext, Classical.choice, Quot.sound]
+Barrier  Fill.near_bound  [propext, Classical.choice, Quot.sound]
+Barrier  Fill.slope_deriv  [propext, Classical.choice, Quot.sound]
+Barrier  Fill.far_bound  [propext, Classical.choice, Quot.sound]
+Jets  Fill.Axes.x0  [propext, Classical.choice, Quot.sound]
+Jets  Fill.ChartJet.post  [propext, Classical.choice, Quot.sound]
+Jets  Fill.Axes.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+Jets  Fill.ChartJet.y  [propext, Classical.choice, Quot.sound]
+Jets  Fill.Axes.mk.injEq  [propext, Classical.choice, Quot.sound]
+Jets  Fill.Jet.sub  [propext, Classical.choice, Quot.sound]
+Jets  Fill.ChartJet.compare  [propext, Classical.choice, Quot.sound]
+Jets  Fill.global_compare  [propext, Classical.choice, Quot.sound]
+Jets  Fill.Data.mk.injEq  [propext, Classical.choice, Quot.sound]
+Jets  Fill.Jet.first  [propext, Classical.choice, Quot.sound]
+Jets  Fill.Data.mk.inj  [propext, Classical.choice, Quot.sound]
+Jets  Fill.Jet.max_nonpos  [propext, Classical.choice, Quot.sound]
+Jets  Fill.Jet.second  [propext, Classical.choice, Quot.sound]
+Jets  Fill.Jet.post  [propext, Classical.choice, Quot.sound]
+Jets  Fill.Jet.near  [propext, Classical.choice, Quot.sound]
+Jets  Fill.ChartJet.x  [propext, Classical.choice, Quot.sound]
+Jets  Fill.Jet.compare  [propext, Classical.choice, Quot.sound]
+Jets  Fill.Axes.y0  [propext, Classical.choice, Quot.sound]
+Jets  Fill.Data.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+Jets  Fill.Data.post_lap  [propext, Classical.choice, Quot.sound]
+Jets  Fill.Axes.mk.inj  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.radial_lap  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.Model.yt  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.Model.cb  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.cap_second  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.Model.fc  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.h_mono  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.Model.proper  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.radial.eq_1  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.Model.tc  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.Model.lower  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.Model.tp  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.cap_deriv  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.Model.upper  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.Model.yp  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.Model.apos  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.local_err  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.Model.regular  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.Model.schwarz  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.Model.jets  [propext, Classical.choice, Quot.sound]
+Comparison  Fill.Model.cusp  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.Expansion.nn  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.tail_control  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.Expansion.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.Expansion.mk.injEq  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.Expansion.reverse  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.Expansion.term  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.Expansion.grad_le  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.Expansion.error  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.Expansion.eigen  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.Expansion.vertical  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.Expansion.vert  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.Expansion.horizontal  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.Expansion.deficit  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.Expansion.laplace  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.Expansion.value  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.Expansion.main  [propext, Classical.choice, Quot.sound]
+SeriesData  Fill.Expansion.mk.inj  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Density.mk.inj  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.disk_bounds  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Density.y0  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Density.mk.injEq  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Density.lap  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Inputs.model  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Curvature.mk.inj  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Jet.change  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Inputs.tc  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Inputs.disk  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Density.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Curvature.mk.injEq  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Inputs.tp  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Density.jx  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Inputs.fc  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Curvature.alongX  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Inputs.proper  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Curvature.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Inputs.height  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Inputs.apos  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.disk_identity  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Inputs.charts  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Density.jy  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Curvature.alongY  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Inputs.tail  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Density.x0  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Curvature.normalized  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Curvature.equation  [propext, Classical.choice, Quot.sound]
+CuspGeometry  Fill.Inputs.cb  [propext, Classical.choice, Quot.sound]
+Kernel  Fill.Kernel.dq  [propext, Classical.choice, Quot.sound]
+Kernel  Fill.Kernel.du  [propext, Classical.choice, Quot.sound]
+Kernel  Fill.Kernel.w.eq_1  [propext, Classical.choice, Quot.sound]
+Kernel  Fill.Kernel.df  [propext, Classical.choice, Quot.sound]
+Kernel  Fill.Kernel.d1.eq_1  [propext, Classical.choice, Quot.sound]
+Kernel  Fill.Kernel.q_ne  [propext, Classical.choice, Quot.sound]
+Kernel  Fill.Kernel.bounds  [propext, Classical.choice, Quot.sound]
+Kernel  Fill.Kernel.dw  [propext, Classical.choice, Quot.sound]
+Kernel  Fill.Kernel.ddf  [propext, Classical.choice, Quot.sound]
+Smooth  Fill.Kernel.u.eq_1  [propext, Classical.choice, Quot.sound]
+Smooth  Fill.Kernel.q.eq_1  [propext, Classical.choice, Quot.sound]
+Smooth  Fill.Kernel.smooth_sum  [propext, Classical.choice, Quot.sound]
+Smooth  Fill.Kernel.f.eq_1  [propext, Classical.choice, Quot.sound]
+Smooth  Fill.sqrt_jet  [propext, Classical.choice, Quot.sound]
+Orbit  Fill.Orbit.idv  [propext, Classical.choice, Quot.sound]
+Orbit  Fill.Orbit.pos  [propext, Classical.choice, Quot.sound]
+Orbit  Fill.Orbit.identity  [propext, Classical.choice, Quot.sound]
+Orbit  Fill.byCoord.eq_1  [propext, Classical.choice, Quot.sound]
+Orbit  Fill.Orbit.nonneg  [propext, Classical.choice, Quot.sound]
+Orbit  Fill.Orbit.vert  [propext, Classical.choice, Quot.sound]
+Orbit  Fill.Kernel.d2.eq_1  [propext, Classical.choice, Quot.sound]
+Orbit  Fill.coord  [propext, Classical.choice, Quot.sound]
+Orbit  Fill.Orbit.expand  [propext, Classical.choice, Quot.sound]
+Orbit  Fill.Orbit.mk.inj  [propext, Classical.choice, Quot.sound]
+Orbit  Fill.Orbit.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+Orbit  Fill.Orbit.mk.injEq  [propext, Classical.choice, Quot.sound]
+Orbit  Fill.Orbit.sum  [propext, Classical.choice, Quot.sound]
+Orbit  Fill.Orbit.horiz  [propext, Classical.choice, Quot.sound]
+Variational  Fill.Rayleigh.mk.inj  [propext, Classical.choice, Quot.sound]
+Variational  Fill.center_cost  [propext, Classical.choice, Quot.sound]
+Variational  Fill.Rayleigh.squared  [propext, Classical.choice, Quot.sound]
+Variational  Fill.Rayleigh.weighted  [propext, Classical.choice, Quot.sound]
+Variational  Fill.Rayleigh.mk.injEq  [propext, Classical.choice, Quot.sound]
+Variational  Fill.Rayleigh.finite  [propext, Classical.choice, Quot.sound]
+Variational  Fill.Rayleigh.mean  [propext, Classical.choice, Quot.sound]
+Variational  Fill.Rayleigh.poincare  [propext, Classical.choice, Quot.sound]
+Variational  Fill.Rayleigh.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+Variational  Fill.metric_nonneg  [propext, Classical.choice, Quot.sound]
+Variational  Fill.Rayleigh.nonzero  [propext, Classical.choice, Quot.sound]
+Variational  Fill.Rayleigh.gpos  [propext, Classical.choice, Quot.sound]
+Variational  Fill.comparison  [propext, Classical.choice, Quot.sound]
+Variational  Fill.metric_le  [propext, Classical.choice, Quot.sound]
+Variational  Fill.Rayleigh.integrable  [propext, Classical.choice, Quot.sound]
+Variational  Fill.Rayleigh.eigen  [propext, Classical.choice, Quot.sound]
+Lattice  Fill.scaled_bound  [propext, Classical.choice, Quot.sound]
+Lattice  Fill.K_ge  [propext, Classical.choice, Quot.sound]
+Lattice  Fill.majorant  [propext, Classical.choice, Quot.sound]
+Lattice  Fill.lattice_bound  [propext, Classical.choice, Quot.sound]
+Lattice  Fill.telescope  [propext, Classical.choice, Quot.sound]
+Lattice  Fill.weight_nonneg  [propext, Classical.choice, Quot.sound]
+Lattice  Fill.row  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.Level.disk  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.Level.model  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.radius_pos  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.Level.minimum  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.Level.tp  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.Level.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.Level.rankin  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.Level.scaled  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.Level.tc  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.Level.proper  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.Level.fc  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.Level.mk.injEq  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.Level.charts  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.factor.eq_1  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.metric_lower  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.theoremB  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.Level.mk.inj  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.Level.yr  [propext, Classical.choice, Quot.sound]
+MetricBounds  Fill.radius_sq  [propext, Classical.choice, Quot.sound]
+Primitive  Fill.Rows.term.eq_1  [propext, Classical.choice, Quot.sound]
+Primitive  Fill.Rows.series_eq  [propext, Classical.choice, Quot.sound]
+Primitive  Fill.Rows.majorizes  [propext, Classical.choice, Quot.sound]
+Primitive  Fill.Rows.signed_row  [propext, Classical.choice, Quot.sound]
+Primitive  Fill.Rows.sum_all  [propext, Classical.choice, Quot.sound]
+Coordinates  Fill.Rows.keep.eq_1  [propext, Classical.choice, Quot.sound]
+Coordinates  Fill.Rows.denom_pos  [propext, Classical.choice, Quot.sound]
+Coordinates  Fill.Rows.V.eq_1  [propext, Classical.choice, Quot.sound]
+Coordinates  Fill.Rows.d.eq_1  [propext, Classical.choice, Quot.sound]
+Coordinates  Fill.Rows.shift  [propext, Classical.choice, Quot.sound]
+Coordinates  Fill.Rows.stretch  [propext, Classical.choice, Quot.sound]
+Coordinates  Fill.Rows.c.eq_1  [propext, Classical.choice, Quot.sound]
+Coordinates  Fill.weight.eq_1  [propext, Classical.choice, Quot.sound]
+Coordinates  Fill.Rows.U.eq_1  [propext, Classical.choice, Quot.sound]
+Coordinates  Fill.Rows.den.eq_1  [propext, Classical.choice, Quot.sound]
+Coordinates  Fill.Rows.formula  [propext, Classical.choice, Quot.sound]
+Signs  Fill.Rows.E.eq_1  [propext, Classical.choice, Quot.sound]
+Signs  Fill.Rows.total.eq_1  [propext, Classical.choice, Quot.sound]
+Signs  Fill.Rows.parity  [propext, Classical.choice, Quot.sound]
+Signs  Fill.Rows.both.eq_1  []
+Signs  Fill.Rows.encode.eq_1  []
+Signs  Fill.Rows.represented  [propext, Classical.choice, Quot.sound]
+Signs  Fill.Rows.on_encode  [propext, Classical.choice, Quot.sound]
+Signs  Fill.Rows.hits  [propext, Classical.choice, Quot.sound]
+Signs  Fill.Rows.both_inj  [propext, Classical.choice, Quot.sound]
+Invariance  Fill.Rows.coprime_act  [propext, Classical.choice, Quot.sound]
+Invariance  Fill.Rows.bottom.eq_1  [propext, Classical.choice, Quot.sound]
+Invariance  Fill.Rows.act.eq_1  [propext, Classical.choice, Quot.sound]
+Invariance  Fill.Rows.act_inv  [propext, Classical.choice, Quot.sound]
+Invariance  Fill.Rows.act_mul  [propext, Classical.choice, Quot.sound]
+Invariance  Fill.Rows.modular  [propext, Classical.choice, Quot.sound]
+Invariance  Fill.Rows.transform  [propext, Classical.choice, Quot.sound]
+Invariance  Fill.Rows.lift_row  [propext, Classical.choice, Quot.sound]
+Invariance  Fill.Rows.bottom_mul  [propext, Classical.choice, Quot.sound]
+Invariance  Fill.Rows.at_bottom  [propext, Classical.choice, Quot.sound]
+Convergence  Fill.Rows.control  [propext, Classical.choice, Quot.sound]
+Convergence  Fill.Rows.tnn  [propext, Classical.choice, Quot.sound]
+Convergence  Fill.Rows.cont_series  [propext, Classical.choice, Quot.sound]
+Disk  Fill.Disc.controls  [propext, Classical.choice, Quot.sound]
+Disk  Fill.Disc.pick  [propext, Classical.choice, Quot.sound]
+Disk  Fill.Disc.move.eq_1  [propext, Classical.choice, Quot.sound]
+Disk  Fill.Disc.move_data  [propext, Classical.choice, Quot.sound]
+Disk  Fill.Disc.Developing.localMap  [propext, Classical.choice, Quot.sound]
+Disk  Fill.Disc.Developing.pos  [propext, Classical.choice, Quot.sound]
+Disk  Fill.Disc.Developing.cont  [propext, Classical.choice, Quot.sound]
+Disk  Fill.Disc.move_deriv  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.series_rep  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.at_pr  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.compat  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.floor_bound  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.compact_base  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.height  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.cont_E  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.evaluation  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.base_cont  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.min_ge  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.pr_smul  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.representatives  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.pr_cont  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.above  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.good  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.constant_pos  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.section_eq  [propext, Classical.choice, Quot.sound]
+Orbifold  Fill.Surface.least  [propext, Classical.choice, Quot.sound]
+Gauge  Fill.Surface.local_height  [propext, Classical.choice, Quot.sound]
+Gauge  Fill.Surface.gauge_sq  [propext, Classical.choice, Quot.sound]
+Gauge  Fill.Surface.horiz_zero  [propext, Classical.choice, Quot.sound]
+Gauge  Fill.Surface.gauge_cont  [propext, Classical.choice, Quot.sound]
+Gauge  Fill.Surface.A_pos  [propext, Classical.choice, Quot.sound]
+Gauge  Fill.Surface.gauge.eq_1  [propext, Classical.choice, Quot.sound]
+Gauge  Fill.Surface.compact_gauge  [propext, Classical.choice, Quot.sound]
+Gauge  Fill.Surface.gauge_pos  [propext, Classical.choice, Quot.sound]
+Gauge  Fill.Surface.vert.eq_1  [propext, Classical.choice, Quot.sound]
+Gauge  Fill.Surface.horiz.eq_1  [propext, Classical.choice, Quot.sound]
+Gauge  Fill.Surface.vert_zero  [propext, Classical.choice, Quot.sound]
+Densities  Fill.Density.mk.congr_simp  [propext, Classical.choice, Quot.sound]
+Densities  Fill.Surface.log_jet  [propext, Classical.choice, Quot.sound]
+Densities  Fill.Surface.Uniformized.horizontal  [propext, Classical.choice, Quot.sound]
+Densities  Fill.Surface.qcoord.eq_1  [propext, Classical.choice, Quot.sound]
+Densities  Fill.Surface.disk_estimate  [propext, Classical.choice, Quot.sound]
+Densities  Fill.Surface.Uniformized.curvature  [propext, Classical.choice, Quot.sound]
+Densities  Fill.Surface.Uniformized.extension  [propext, Classical.choice, Quot.sound]
+Densities  Fill.Surface.Uniformized.continuous  [propext, Classical.choice, Quot.sound]
+Densities  Fill.Surface.Uniformized.vertical  [propext, Classical.choice, Quot.sound]
+Densities  Fill.Surface.relativeX.eq_1  [propext, Classical.choice, Quot.sound]
+Densities  Fill.Surface.relativeY.eq_1  [propext, Classical.choice, Quot.sound]
+Densities  Fill.Data.lap.eq_1  [propext, Classical.choice, Quot.sound]
+Densities  Fill.Surface.q_norm  [propext, Classical.choice, Quot.sound]
+Densities  Fill.Surface.classical_jet  [propext, Classical.choice, Quot.sound]
+Densities  Fill.Surface.punctured.eq_1  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.mean.eq_1  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.Test.zero  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.Test.square  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.unchanged  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.conformal  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.by_definition  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.Test.regX  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.recentre  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.Area.mk.inj  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.test_on_cusp  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.center  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.Area.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.Area.finite  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.Test.regY  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.Area.mk.injEq  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.Area.mass  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.Area.pos  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.compare_infima  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.Test.dir  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.mass2.eq_1  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.Test.integrable  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.Test.norm  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.quotients_nn  [propext, Classical.choice, Quot.sound]
+Infimum  Fill.Q.Test.mem  [propext, Classical.choice, Quot.sound]
+Sharp  Fill.exp_poly  [propext, Classical.choice, Quot.sound]
+Sharp  Fill.metric_upper  [propext, Classical.choice, Quot.sound]
+Sharp  Fill.sharp  [propext, Classical.choice, Quot.sound]
+Sharp  Fill.near_zero  [propext, Classical.choice, Quot.sound]
+Sharp  Fill.cap_bound  [propext, Classical.choice, Quot.sound]
+Sharp  Fill.shift.eq_1  [propext, Classical.choice, Quot.sound]
+Sharp  Fill.C₀_pos  [propext, Classical.choice, Quot.sound]
+Sharp  Fill.k.eq_1  [propext, Classical.choice, Quot.sound]
+Sharp  Fill.poly.eq_1  [propext, Classical.choice, Quot.sound]
+TheoremB  Fill.block.eq_1  [propext, Classical.choice, Quot.sound]
+TheoremB  Fill.filling_asymptotic  [propext, Classical.choice, Quot.sound]
+TheoremB  Fill.fill_cusps  [propext, Classical.choice, Quot.sound]
+TheoremB  Fill.L₃_series  [propext, Classical.choice, Quot.sound]
+Tiles  Fill.Surface.shifted  [propext, Classical.choice, Quot.sound]
+Tiles  Fill.Surface.signedGamma_finiteIndex  [propext, Classical.choice, Quot.sound]
+Tiles  Fill.Surface.gamma_le_signed  [propext, Classical.choice, Quot.sound]
+Tiles  Fill.Surface.regularity  [propext, Classical.choice, Quot.sound]
+Tiles  Fill.Surface.tile_vol  [propext, Classical.choice, Quot.sound]
+Tiles  Fill.Surface.cover  [propext, Classical.choice, Quot.sound]
+Area  Fill.Surface.fd_positive  [propext, Classical.choice, Quot.sound]
+Area  Fill.Surface.fd_finite  [propext, Classical.choice, Quot.sound]
+Area  Fill.Surface.area_finite  [propext, Classical.choice, Quot.sound]
+Area  Fill.Surface.area_nonzero  [propext, Classical.choice, Quot.sound]
+Area  Fill.Surface.area.eq_1  [propext, Classical.choice, Quot.sound]
+Forms  Fill.Surface.ratio.eq_1  [propext, Classical.choice, Quot.sound]
+Forms  Fill.Surface.explicit_gain  [propext, Classical.choice, Quot.sound]
+Forms  Fill.Surface.ratio_bound  [propext, Classical.choice, Quot.sound]
+Forms  Fill.Surface.positive_area  [propext, Classical.choice, Quot.sound]
+Forms  Fill.Surface.compare  [propext, Classical.choice, Quot.sound]
+Forms  Fill.Surface.pi_bound  [propext, Classical.choice, Quot.sound]
+Forms  Fill.Surface.metric_gain  [propext, Classical.choice, Quot.sound]
+Consequences  Fill.Surface.each_test  [propext, Classical.choice, Quot.sound]
+Consequences  Fill.Surface.filledGap.congr_simp  [propext, Classical.choice, Quot.sound]
+Consequences  Fill.Surface.precise_asymptotic  [propext, Classical.choice, Quot.sound]
+Consequences  Fill.Surface.from_cusp  [propext, Classical.choice, Quot.sound]
+Consequences  Fill.Surface.precise  [propext, Classical.choice, Quot.sound]
+Consequences  Fill.Surface.spectral_application  [propext, Classical.choice, Quot.sound]
+Consequences  Fill.Surface.strictly_above  [propext, Classical.choice, Quot.sound]
+Consequences  Fill.Surface.recover  [propext, Classical.choice, Quot.sound]
+Consequences  Fill.Surface.asymptotic  [propext, Classical.choice, Quot.sound]
+Consequences  Fill.Surface.expanded  [propext, Classical.choice, Quot.sound]
+Consequences  Fill.Surface.coefficient.eq_1  [propext, Classical.choice, Quot.sound]
+Step  Fill.Surface.Witness.invariant  [propext, Classical.choice, Quot.sound]
+Step  Fill.Surface.Witness.step.eq_1  [propext, Classical.choice, Quot.sound]
+Step  Fill.Surface.Witness.extend_eq  [propext, Classical.choice, Quot.sound]
+Step  Fill.Surface.Witness.cross  [propext, Classical.choice, Quot.sound]
+Step  Fill.Surface.Witness.high  [propext, Classical.choice, Quot.sound]
+Step  Fill.Surface.Witness.at_mob  [propext, Classical.choice, Quot.sound]
+Step  Fill.Surface.Witness.regular  [propext, Classical.choice, Quot.sound]
+Step  Fill.Surface.Witness.ext.eq_1  [propext, Classical.choice, Quot.sound]
+AtCusps  Fill.Surface.Witness.good_test  [propext, Classical.choice, Quot.sound]
+AtCusps  Fill.Surface.Witness.chart_smooth  [propext, Classical.choice, Quot.sound]
+AtCusps  Fill.Surface.Witness.period  [propext, Classical.choice, Quot.sound]
+AtCusps  Fill.Surface.Witness.agrees  [propext, Classical.choice, Quot.sound]
+AtCusps  Fill.Surface.Witness.chart.eq_1  [propext, Classical.choice, Quot.sound]
+AtCusps  Fill.Surface.Witness.arg_pos  [propext, Classical.choice, Quot.sound]
+AtCusps  Fill.Surface.Witness.arg_inv  [propext, Classical.choice, Quot.sound]
+AtCusps  Fill.Surface.Witness.arg.eq_1  [propext, Classical.choice, Quot.sound]
+AtlasDisk  Fill.Disc.move_center_deriv  [propext, Classical.choice, Quot.sound]
+AtlasDisk  Fill.Disc.den_pos  [propext, Classical.choice, Quot.sound]
+AtlasDisk  Fill.Disc.Immersion.unramified  [propext, Classical.choice, Quot.sound]
+AtlasDisk  Fill.Disc.pullback.eq_1  [propext, Classical.choice, Quot.sound]
+AtlasDisk  Fill.Disc.Immersion.developing  [propext, Classical.choice, Quot.sound]
+AtlasDisk  Fill.Disc.Immersion.maps  [propext, Classical.choice, Quot.sound]
+AtlasDisk  Fill.Disc.Immersion.image  [propext, Classical.choice, Quot.sound]
+AtlasDisk  Fill.Disc.Immersion.continuous  [propext, Classical.choice, Quot.sound]
+AtlasDisk  Fill.Disc.move_hol  [propext, Classical.choice, Quot.sound]
+AtlasDisk  Fill.Disc.normalized_map  [propext, Classical.choice, Quot.sound]
+AtlasDisk  Fill.Disc.Immersion.hol  [propext, Classical.choice, Quot.sound]
+AtlasDisk  Fill.Disc.move_inverse  [propext, Classical.choice, Quot.sound]
+AtlasDisk  Fill.Disc.move_maps  [propext, Classical.choice, Quot.sound]
+AtlasDisk  Fill.Disc.contracts  [propext, Classical.choice, Quot.sound]
+AtlasDisk  Fill.Disc.Immersion.positive  [propext, Classical.choice, Quot.sound]
+Atlas  Fill.Surface.diskLift_pullback  [propext, Classical.choice, Quot.sound]
+Atlas  Fill.Surface.qmap_deriv_norm  [propext, Classical.choice, Quot.sound]
+Atlas  Fill.Surface.diskLift_unramified  [propext, Classical.choice, Quot.sound]
+Atlas  Fill.Surface.qmap_mem  [propext, Classical.choice, Quot.sound]
+Atlas  Fill.Surface.diskLift_local  [propext, Classical.choice, Quot.sound]
+Atlas  Fill.Surface.logRatio.eq_1  [propext, Classical.choice, Quot.sound]
+Atlas  Fill.Surface.qmap_deriv  [propext, Classical.choice, Quot.sound]
+Atlas  Fill.Surface.diskLift_positive  [propext, Classical.choice, Quot.sound]
+Atlas  Fill.Surface.logRatio_density  [propext, Classical.choice, Quot.sound]
+Atlas  Fill.Surface.logRatio_extension  [propext, Classical.choice, Quot.sound]
+Atlas  Fill.Surface.diskLift_analytic  [propext, Classical.choice, Quot.sound]
+Atlas  Fill.Surface.diskLift_deriv  [propext, Classical.choice, Quot.sound]
+Atlas  Fill.Surface.ratioOnBase_pr  [propext, Classical.choice, Quot.sound]
+AtlasEquivariance  Fill.Surface.EquivariantDisk.modular  [propext, Classical.choice, Quot.sound]
+CurvatureLocal  Fill.Surface.Liouville.lap_potential  [propext, Classical.choice, Quot.sound]
+CurvatureLocal  Fill.Surface.Liouville.line_cont  [propext, Classical.choice, Quot.sound]
+CurvatureLocal  Fill.Surface.Liouville.line.eq_1  [propext, Classical.choice, Quot.sound]
+CurvatureLocal  Fill.Surface.Liouville.line_zero  [propext, Classical.choice, Quot.sound]
+CurvatureLocal  Fill.Surface.Liouville.line_smooth  [propext, Classical.choice, Quot.sound]
+CurvatureLocal  Fill.Surface.Liouville.second.eq_1  [propext, Classical.choice, Quot.sound]
+CurvatureLocal  Fill.Surface.Liouville.line_deriv  [propext, Classical.choice, Quot.sound]
+CurvatureLocal  Fill.Surface.Liouville.smooth_potential  [propext, Classical.choice, Quot.sound]
+Curvature  Fill.Surface.Liouville.smooth_log_norm  [propext, Classical.choice, Quot.sound]
+Curvature  Fill.Surface.Liouville.smooth_density  [propext, Classical.choice, Quot.sound]
+Curvature  Fill.Surface.Liouville.potential.eq_1  [propext, Classical.choice, Quot.sound]
+Curvature  Fill.Surface.Liouville.smooth_line  [propext, Classical.choice, Quot.sound]
+Curvature  Fill.Surface.Liouville.lap_density  [propext, Classical.choice, Quot.sound]
+Curvature  Fill.Surface.uniformized_of_developing  [propext, Classical.choice, Quot.sound]
+Curvature  Fill.Surface.Liouville.lap_log_norm  [propext, Classical.choice, Quot.sound]
+AtlasFilling  Fill.Surface.uniformized_disk  [propext, Classical.choice, Quot.sound]
+AtlasFilling  Fill.Surface.uniformized_equivariant  [propext, Classical.choice, Quot.sound]
+AtlasFilling  Fill.Surface.uniformized_of_disk  [propext, Classical.choice, Quot.sound]
+FiniteCuspTransport  Fill.Lift.Slash.GradientAtI.transport  [propext, Classical.choice, Quot.sound]
+FiniteCuspTransport  Fill.Lift.Slash.GradientControl.lipschitz  [propext, Classical.choice, Quot.sound]
+FiniteCuspTransport  Fill.Lift.Slash.GradientControl.pos  [propext, Classical.choice, Quot.sound]
+FiniteCuspTransport  Fill.Lift.Slash.GradientControl.bound  [propext, Classical.choice, Quot.sound]
+TwistedRegular  Fill.Lift.slice.eq_1  [propext, Classical.choice, Quot.sound]
+TwistedRegular  Fill.Lift.Slash.RegularAt.bd  [propext, Classical.choice, Quot.sound]
+TwistedRegular  Fill.Lift.Slash.RegularAt.zero  [propext, Classical.choice, Quot.sound]
+TwistedRegular  Fill.Lift.Slash.RegularAt.sum  [propext, Classical.choice, Quot.sound]
+TwistedRegular  Fill.Lift.Slash.RegularAt.sm  [propext, Classical.choice, Quot.sound]
+TwistedRegular  Fill.Lift.Slash.RegularAt.smul  [propext, Classical.choice, Quot.sound]
+TwistedRegular  Fill.Lift.Slash.RegularAt.eig  [propext, Classical.choice, Quot.sound]
+TwistedRegular  Fill.Lift.Slash.lower_eigen  [propext, Classical.choice, Quot.sound]
+TwistedRegular  Fill.Lift.Slash.RegularAt.cusp  [propext, Classical.choice, Quot.sound]
+TwistedRegular  Fill.Lift.Slash.lower_smooth  [propext, Classical.choice, Quot.sound]
+TwistedRegular  Fill.Lift.Slash.RegularAt.add  [propext, Classical.choice, Quot.sound]
+TwistedRegular  Fill.Lift.Slash.Base.regularAt  [propext, Classical.choice, Quot.sound]
+TwistedFinite  Fill.Lift.Slash.eigenspace_all  [propext, Classical.choice, Quot.sound]
+TwistedFinite  Fill.Lift.Slash.eigenspace_nonzero  [propext, Classical.choice, Quot.sound]
+FiniteCuspTail  Fill.Lift.Slash.eigenspace_invariant  [propext, Classical.choice, Quot.sound]
+FiniteCuspTail  Fill.Lift.Slash.GradientControl.cusp_decay  [propext, Classical.choice, Quot.sound]
+InteriorLines  Fill.Lift.Slash.Interior.path_tendsto  [propext, Classical.choice, Quot.sound]
+InteriorLines  Fill.Lift.Slash.Interior.hess_trace  [propext, Classical.choice, Quot.sound]
+InteriorLines  Fill.Lift.Slash.Interior.hess.eq_1  [propext, Classical.choice, Quot.sound]
+InteriorLines  Fill.Lift.Slash.Interior.path_jet  [propext, Classical.choice, Quot.sound]
+InteriorLines  Fill.Lift.Slash.Interior.path_zero  [propext, Classical.choice, Quot.sound]
+InteriorLines  Fill.Lift.Slash.Interior.path.eq_1  [propext, Classical.choice, Quot.sound]
+InteriorLines  Fill.Lift.Slash.Interior.hess_neg  [propext, Classical.choice, Quot.sound]
+InteriorLines  Fill.Lift.Slash.Interior.quadratic_jet  [propext, Classical.choice, Quot.sound]
+InteriorLines  Fill.Lift.Slash.Interior.path_deriv  [propext, Classical.choice, Quot.sound]
+InteriorMaximum  Fill.Lift.Slash.Interior.max_along  [propext, Classical.choice, Quot.sound]
+InteriorMaximum  Fill.Lift.Slash.Interior.penalty.eq_1  [propext, Classical.choice, Quot.sound]
+InteriorMaximum  Fill.Lift.Slash.Interior.max_laplacian  [propext, Classical.choice, Quot.sound]
+InteriorDisk  Fill.Lift.Slash.Interior.disk_nhds  [propext, Classical.choice, Quot.sound]
+InteriorDisk  Fill.Lift.Slash.Interior.height  [propext, Classical.choice, Quot.sound]
+InteriorDisk  Fill.Lift.Slash.Interior.derivative_bound  [propext, Classical.choice, Quot.sound]
+InteriorDisk  Fill.Lift.Slash.Interior.real_bound  [propext, Classical.choice, Quot.sound]
+InteriorDisk  Fill.Lift.Slash.Interior.score_nonpos  [propext, Classical.choice, Quot.sound]
+InteriorDisk  Fill.Lift.Slash.Interior.disk.eq_1  [propext, Classical.choice, Quot.sound]
+InteriorDisk  Fill.Lift.Slash.Interior.disk_compact  [propext, Classical.choice, Quot.sound]
+InteriorDisk  Fill.Lift.Slash.Interior.center_mem  [propext, Classical.choice, Quot.sound]
+InteriorDisk  Fill.Lift.Slash.Interior.score.eq_1  [propext, Classical.choice, Quot.sound]
+Interior  Fill.Lift.Slash.Interior.disk_subset  [propext, Classical.choice, Quot.sound]
+Interior  Fill.Lift.Slash.gradientAtI  [propext, Classical.choice, Quot.sound]
+Interior  Fill.Lift.Slash.Interior.eigen_bound  [propext, Classical.choice, Quot.sound]
+SplitDefs  Fill.Lift.Slash.α.eq_2  [propext, Quot.sound]
+SplitDefs  Fill.Lift.Slash.α.eq_1  [propext, Quot.sound]
+SplitDefs  Fill.Lift.Slash.det_α  [propext, Classical.choice, Quot.sound]
+SplitBranch  Fill.Lift.Slash.branchAt.eq_2  [propext, Classical.choice, Quot.sound]
+SplitBranch  Fill.Lift.Slash.branchAt.eq_1  [propext, Classical.choice, Quot.sound]
+SplitBranch  Fill.Lift.Slash.exists_split  [propext, Classical.choice, Quot.sound]
+TwistedCusps  Fill.Lift.Slash.Base.vanish_branch  [propext, Classical.choice, Quot.sound]
+TwistedCusps  Fill.Lift.Slash.Base.small_regular  [propext, Classical.choice, Quot.sound]
+TwistedCusps  Fill.Lift.Slash.Base.big_regular  [propext, Classical.choice, Quot.sound]
+TwistedCusps  Fill.Lift.Slash.short_period  [propext, Classical.choice, Quot.sound]
+SlashOperators  Fill.Lift.Slash.Base.slash  [propext, Classical.choice, Quot.sound]
+SlashOperators  Fill.Lift.Slash.Base.act  [propext, Classical.choice, Quot.sound]
+SlashOperators  Fill.Lift.Slash.Base.opD_act  [propext, Classical.choice, Quot.sound]
+SlashOperators  Fill.Lift.Slash.Base.pull_exists  [propext, Classical.choice, Quot.sound]
+SlashMixed  Fill.Lift.Slash.Base.mixed  [propext, Classical.choice, Quot.sound]
+TwistedFormula  Fill.Lift.Slash.Base.twist.eq_1  [propext, Classical.choice, Quot.sound]
+TwistedFormula  Fill.Lift.Slash.Base.twist_regular  [propext, Classical.choice, Quot.sound]
+TwistedFormula  Fill.Lift.Slash.Base.twist_add  [propext, Classical.choice, Quot.sound]
+TwistedFormula  Fill.Lift.Slash.lower.eq_1  [propext, Classical.choice, Quot.sound]
+TwistedFormula  Fill.Lift.Slash.Base.twist_apply  [propext, Classical.choice, Quot.sound]
+TwistedFormula  Fill.Lift.Slash.Base.twist_smul  [propext, Classical.choice, Quot.sound]
+SlashPerm  Fill.Lift.Slash.left_unique  [propext, Classical.choice, Quot.sound]
+SlashPerm  Fill.Lift.Slash.param_inj  [propext, Classical.choice, Quot.sound]
+SlashWeight  Fill.Lift.Slash.wt_c  [propext, Quot.sound]
+SlashWeight  Fill.Lift.Slash.wt_r  [propext, Classical.choice, Quot.sound]
+SlashWeight  Fill.Lift.Slash.weight.eq_2  [propext, Classical.choice, Quot.sound]
+SlashWeight  Fill.Lift.Slash.weight.eq_1  [propext, Classical.choice, Quot.sound]
+SlashWeight  Fill.Lift.Slash.wt_rep  [propext, Classical.choice, Quot.sound]
+SlashWeight  Fill.Lift.Slash.wt_l  [propext, Classical.choice, Quot.sound]
+TwistedAction  Fill.Lift.Slash.Base.as_sum  [propext, Classical.choice, Quot.sound]
+TwistedAction  Fill.Lift.Slash.Base.twist_invariant  [propext, Classical.choice, Quot.sound]
+TwistedAction  Fill.Lift.Slash.Base.termAt.eq_1  [propext, Classical.choice, Quot.sound]
+TwistedHecke  Fill.Lift.Slash.Base.twist_exists  [propext, Classical.choice, Quot.sound]
+TwistedHecke  Fill.Lift.Slash.Base.operator_formula  [propext, Classical.choice, Quot.sound]
+FiniteCusp  Fill.Lift.Slash.space_nonempty  [propext, Classical.choice, Quot.sound]
+FiniteCusp  Fill.Lift.Slash.finite_of_gradient  [propext, Classical.choice, Quot.sound]
+FiniteCusp  Fill.Lift.Slash.finite_samples  [propext, Classical.choice, Quot.sound]
+FiniteCusp  Fill.Lift.Slash.eigenspace_finite  [propext, Classical.choice, Quot.sound]
+DomainIndex  Fill.Surface.twice_card_sheets  [propext, Classical.choice, Quot.sound]
+DomainIndex  Fill.Surface.gamma_relIndex_signed  [propext, Classical.choice, Quot.sound]
+DomainIndex  Fill.Surface.neg_one_not_mem_gamma  [propext, Classical.choice, Quot.sound]
+DomainBoundary  Fill.Surface.modularContinuousConstSMul  [propext, Classical.choice, Quot.sound]
+DomainBoundary  Fill.Surface.measurableSet_region  [propext, Classical.choice, Quot.sound]
+DomainBoundary  Fill.Surface.modularInvariantVolume  [propext, Classical.choice, Quot.sound]
+DomainBoundary  Fill.Surface.smul_fd_sdiff_fdo_null  [propext, Classical.choice, Quot.sound]
+DomainBoundary  Fill.Surface.measurableSet_tile  [propext, Classical.choice, Quot.sound]
+DomainBoundary  Fill.Surface.fd_sdiff_fdo_null  [propext, Classical.choice, Quot.sound]
+Domain  Fill.Surface.modularCountable  [propext, Classical.choice, Quot.sound]
+Domain  Fill.Surface.tile_aedisjoint  [propext, Classical.choice, Quot.sound]
+Domain  Fill.Surface.area_univ  [propext, Classical.choice, Quot.sound]
+Domain  Fill.Surface.tile_unique  [propext, Classical.choice, Quot.sound]
+Domain  Fill.Surface.region.eq_1  [propext, Classical.choice, Quot.sound]
+Domain  Fill.Surface.area_eq_covolume  [propext, Classical.choice, Quot.sound]
+Domain  Fill.Surface.area_integral_eq  [propext, Classical.choice, Quot.sound]
+Domain  Fill.Surface.area.eq_1  [propext, Classical.choice, Quot.sound]
+Domain  Fill.Surface.region_fundamental  [propext, Classical.choice, Quot.sound]
+DomainEnergy  Fill.Q.grad.eq_1  [propext, Classical.choice, Quot.sound]
+DomainEnergy  Fill.Surface.grad_invariant  [propext, Classical.choice, Quot.sound]
+Gradient  Fill.Surface.Witness.dy  [propext, Classical.choice, Quot.sound]
+Gradient  Fill.Surface.Witness.ext_smooth  [propext, Classical.choice, Quot.sound]
+Gradient  Fill.Surface.Witness.region_meas  [propext, Classical.choice, Quot.sound]
+Gradient  Fill.Q.grad.eq_1  [propext, Classical.choice, Quot.sound]
+Gradient  Fill.Surface.Witness.energy_finite  [propext, Classical.choice, Quot.sound]
+Gradient  Fill.Surface.Witness.dx  [propext, Classical.choice, Quot.sound]
+Gradient  Fill.Surface.Witness.flat  [propext, Classical.choice, Quot.sound]
+Gradient  Fill.Surface.Witness.grad_cont  [propext, Classical.choice, Quot.sound]
+Gradient  Fill.Surface.Witness.act_cont  [propext, Classical.choice, Quot.sound]
+Gradient  Fill.Surface.Witness.line  [propext, Classical.choice, Quot.sound]
+NonemptyTest  Fill.Surface.Witness.available  [propext, Classical.choice, Quot.sound]
+NonemptyTest  Fill.Surface.Witness.centered_mem  [propext, Classical.choice, Quot.sound]
+NonemptyTest  Fill.Surface.Witness.continuous_u  [propext, Classical.choice, Quot.sound]
+NonemptyTest  Fill.Surface.Witness.exists_test  [propext, Classical.choice, Quot.sound]
+NonemptyTest  Fill.Surface.Witness.distinct  [propext, Classical.choice, Quot.sound]
+NonemptyTest  Fill.Surface.Witness.nonzero_square  [propext, Classical.choice, Quot.sound]
+NonemptyTest  UpperHalfPlane.re.eq_1  [propext, Classical.choice, Quot.sound]
+NonemptyTest  Fill.Surface.Witness.open_mass  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.step_smooth  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.H_cont  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.ambient_smooth  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.H.eq_1  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.H_high  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.ramp_low  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.H_invariant  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.slope  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.trial_test  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.ambient_eq  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.trial.eq_1  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.ramp.eq_1  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.ramp_smooth  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.H_pos  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.trial_cont  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.ramp_base  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.trial_pos  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.ambient.eq_1  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.square  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.H_base  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.ramp_upper  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.ramp_lower  [propext, Classical.choice, Quot.sound]
+CuspEdgeHeight  Fill.Surface.Edge.trial_invariant  [propext, Classical.choice, Quot.sound]
+CuspEdgeGradient  Fill.Surface.Edge.grad_bound  [propext, Classical.choice, Quot.sound]
+CuspEdgeGradient  Fill.Surface.Edge.frame_data  [propext, Classical.choice, Quot.sound]
+CuspEdgeMoments  Fill.Surface.Edge.integrable_iff  [propext, Classical.choice, Quot.sound]
+CuspEdgeBound  Fill.Surface.Edge.second_moment  [propext, Classical.choice, Quot.sound]
+CuspEdgeBound  Fill.Surface.cuspArea.eq_1  [propext, Classical.choice, Quot.sound]
+CuspEdgeBound  Fill.Q.Area.mk.congr_simp  [propext, Classical.choice, Quot.sound]
+CuspEdgeBound  Fill.Surface.cuspGap.congr_simp  [propext, Classical.choice, Quot.sound]
+CuspEdgeBound  Fill.Surface.Edge.uniform_bound  [propext, Classical.choice, Quot.sound]
+CuspEdge  Fill.Surface.Edge.endpoint_integrable  [propext, Classical.choice, Quot.sound]
+CuspEdge  Fill.Surface.cuspGap_upper  [propext, Classical.choice, Quot.sound]
+Filling  Fill.Surface.both_nonempty  [propext, Classical.choice, Quot.sound]
+Filling  Fill.Surface.comparison_at_level  [propext, Classical.choice, Quot.sound]
+Filling  Fill.Surface.quantitative_B  [propext, Classical.choice, Quot.sound]
+Filling  Fill.Surface.from_maass  [propext, Classical.choice, Quot.sound]
+Filling  Fill.Surface.cuspGap.congr_simp  [propext, Classical.choice, Quot.sound]
+Filling  Fill.Surface.explicit_bound  [propext, Classical.choice, Quot.sound]
+Plancherel  Fill.Surface.Expansion.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+Plancherel  Fill.Surface.Expansion.sq'  [propext, Classical.choice, Quot.sound]
+Plancherel  Fill.Surface.Expansion.pos  [propext, Classical.choice, Quot.sound]
+Plancherel  Fill.Surface.lower_series  [propext, Classical.choice, Quot.sound]
+Plancherel  Fill.Surface.lower_from_expansion  [propext, Classical.choice, Quot.sound]
+Plancherel  Fill.Surface.Expansion.dirichlet  [propext, Classical.choice, Quot.sound]
+Plancherel  Fill.Surface.Expansion.cusp  [propext, Classical.choice, Quot.sound]
+Plancherel  Fill.Surface.Expansion.moment  [propext, Classical.choice, Quot.sound]
+Plancherel  Fill.Surface.Expansion.mk.injEq  [propext, Classical.choice, Quot.sound]
+Plancherel  Fill.Surface.Expansion.mk.inj  [propext, Classical.choice, Quot.sound]
+Plancherel  Fill.Surface.on_fibres  [propext, Classical.choice, Quot.sound]
+Plancherel  Fill.Surface.Expansion.parseval  [propext, Classical.choice, Quot.sound]
+Plancherel  Fill.Surface.Expansion.integrable  [propext, Classical.choice, Quot.sound]
+Plancherel  Fill.Surface.Expansion.sq  [propext, Classical.choice, Quot.sound]
+LocalHecke  Interface.firstClause  [propext, Classical.choice, Quot.sound]
+LocalHecke  Fill.Surface.cusp_exact  [propext, Classical.choice, Quot.sound]
+LocalHecke  Selberg.NewTrace.all_fibres  [propext, Classical.choice, Quot.sound]
+LocalHecke  Interface.specOfFirst  [propext, Classical.choice, Quot.sound]
+LocalHecke  Fill.Surface.fibres  [propext, Classical.choice, Quot.sound]
+LocalHecke  Fill.Surface.principal_bound  [propext, Classical.choice, Quot.sound]
+ModularIndexLift  Fill.Surface.SLCount.det_eq  [propext, Classical.choice, Quot.sound]
+ModularIndexLift  Fill.Surface.SLCount.complete  [propext, Classical.choice, Quot.sound]
+ModularIndexLift  Fill.Surface.reduction_surjective  [propext, Classical.choice, Quot.sound]
+ModularIndexLift  Fill.Surface.SLCount.param.eq_1  [propext, Classical.choice, Quot.sound]
+ModularIndexLift  Fill.Surface.SLCount.shift_param  [propext, Classical.choice, Quot.sound]
+ModularIndexLift  Fill.Surface.SLCount.param_shift  [propext, Classical.choice, Quot.sound]
+ModularIndexLift  Fill.Surface.SLCount.primitive_lift  [propext, Classical.choice, Quot.sound]
+ModularIndexLift  Fill.Surface.SLCount.shift.eq_1  [propext, Classical.choice, Quot.sound]
+ModularIndexLift  Fill.Surface.gamma_index_primitive  [propext, Classical.choice, Quot.sound]
+ModularIndexLift  Fill.Surface.SLCount.shift_reduction  [propext, Classical.choice, Quot.sound]
+ModularIndexLift  Fill.Surface.gamma_index_card  [propext, Classical.choice, Quot.sound]
+ModularIndexCount  Fill.Surface.SLCount.primitive_prime_pow  [propext, Classical.choice, Quot.sound]
+ModularIndexCount  Fill.Surface.SLCount.jordan_prime_pow  [propext, Classical.choice, Quot.sound]
+ModularIndexCount  Fill.Surface.SLCount.nonunits_prime_pow  [propext, Classical.choice, Quot.sound]
+ModularIndexCount  Fill.Surface.SLCount.jordan_mul  [propext, Classical.choice, Quot.sound]
+ModularIndexCount  Fill.Surface.SLCount.jordan_prime_pow_real  [propext, Classical.choice, Quot.sound]
+ModularIndexCount  Fill.Surface.SLCount.jordan_prime_pow_add  [propext, Classical.choice, Quot.sound]
+ModularIndexCount  Fill.Surface.SLCount.jordan_prime  [propext, Classical.choice, Quot.sound]
+ModularIndexCount  Fill.Surface.SLCount.jordan_product  [propext, Classical.choice, Quot.sound]
+ModularIndexCount  Fill.Surface.SLCount.jordan_one  [propext, Classical.choice, Quot.sound]
+ModularIndex  Fill.Surface.gamma_index_formula  [propext, Classical.choice, Quot.sound]
+ModularIndex  Fill.Surface.gamma_index_bounds  [propext, Classical.choice, Quot.sound]
+ModularIndex  Fill.Surface.gamma_index_prime  [propext, Classical.choice, Quot.sound]
+ModularIndex  Fill.Surface.sheets_bounds  [propext, Classical.choice, Quot.sound]
+ModularIndex  Fill.Surface.gamma_index_nat_bounds  [propext, Classical.choice, Quot.sound]
+ModularIndex  Fill.Surface.level_dvd_sheets  [propext, Classical.choice, Quot.sound]
+ModularIndex  Fill.Surface.SLCount.telescope  [propext, Classical.choice, Quot.sound]
+ModularIndex  Fill.Surface.sheets_eq_jordan  [propext, Classical.choice, Quot.sound]
+ModularIndex  Fill.Surface.sheets_formula  [propext, Classical.choice, Quot.sound]
+ModularIndex  Fill.Surface.SLCount.jordan_even  [propext, Classical.choice, Quot.sound]
+ModularIndex  Fill.Surface.gamma_index_prime_pow  [propext, Classical.choice, Quot.sound]
+ModularIndex  Fill.Surface.SLCount.product_bounds  [propext, Classical.choice, Quot.sound]
+ModularIndex  Fill.Surface.sheets_prime  [propext, Classical.choice, Quot.sound]
+ModularIndex  Fill.Surface.gamma_index_jordan  [propext, Classical.choice, Quot.sound]
+GenusGrowthBase  Fill.Surface.compactGenus_101  [propext, Classical.choice, Quot.sound]
+GenusGrowthBase  Fill.Surface.compactGenus_bounds  [propext, Classical.choice, Quot.sound]
+GenusGrowthBase  Fill.Surface.compactGenus.eq_1  [propext, Classical.choice, Quot.sound]
+GenusGrowthBase  Fill.Surface.compactGenus_cubic  [propext, Classical.choice, Quot.sound]
+GenusGrowthBase  Fill.Surface.sheets_101  [propext, Classical.choice, Quot.sound]
+GenusGrowthBase  Fill.Surface.compactGenus_gt_two  [propext, Classical.choice, Quot.sound]
+GenusGrowthIntegral  Fill.Surface.compactGenus_integral  [propext, Classical.choice, Quot.sound]
+GenusGrowthIntegral  Fill.Surface.SLCount.twentyFour_dvd_jordan  [propext, Classical.choice, Quot.sound]
+RankinRows  Fill.Surface.Rankin.epstein_eq  [propext, Classical.choice, Quot.sound]
+RankinRows  Fill.Surface.Rankin.scale.eq_1  [propext]
+RankinRows  Fill.Surface.Rankin.scale_ne_zero  [propext, Classical.choice, Quot.sound]
+RankinRows  Fill.Surface.Rankin.gcd_scale  [propext, Classical.choice, Quot.sound]
+RankinRows  Fill.Surface.Rankin.scale_hits  [propext, Classical.choice, Quot.sound]
+RankinRows  Fill.Surface.Rankin.zeta_two  [propext, Classical.choice, Quot.sound]
+RankinRows  Fill.Surface.Rankin.signed_primitive  [propext, Classical.choice, Quot.sound]
+RankinRows  Fill.Surface.Rankin.scale_injective  [propext, Classical.choice, Quot.sound]
+RankinRows  Fill.Surface.Rankin.kernel.eq_1  [propext, Classical.choice, Quot.sound]
+RankinRows  Fill.Surface.Rankin.unrestricted_nonzero  [propext, Classical.choice, Quot.sound]
+RankinRows  Fill.Surface.Rankin.unrestricted  [propext, Classical.choice, Quot.sound]
+RankinRows  Fill.Surface.Rankin.kernel_zero  [propext, Classical.choice, Quot.sound]
+RankinRows  Fill.Surface.Rankin.zeta_four  [propext, Classical.choice, Quot.sound]
+RankinRows  Fill.Surface.Rankin.hasSum_fourth  [propext, Classical.choice, Quot.sound]
+RankinRows  Fill.Surface.Rankin.kernel_scale  [propext, Classical.choice, Quot.sound]
+RankinValue  Fill.Surface.Rankin.hexForm.eq_1  [propext, Classical.choice, Quot.sound]
+RankinValue  Fill.Surface.Rankin.hexTerm.eq_1  [propext, Classical.choice, Quot.sound]
+RankinValue  Fill.Surface.Rankin.hex_summable  [propext, Classical.choice, Quot.sound]
+RankinValue  Fill.Surface.Rankin.least_hex  [propext, Classical.choice, Quot.sound]
+RankinValue  Fill.Surface.Rankin.height_hex  [propext, Classical.choice, Quot.sound]
+RankinValue  Fill.Surface.Rankin.kernel_hex  [propext, Classical.choice, Quot.sound]
+RankinValue  Fill.Surface.Rankin.epstein_hex  [propext, Classical.choice, Quot.sound]
+RankinValue  Fill.Surface.Rankin.primitive_hex  [propext, Classical.choice, Quot.sound]
+RankinValue  Fill.Surface.rankinValue_of_epstein  [propext, Classical.choice, Quot.sound]
+RankinValue  Fill.Surface.Rankin.epstein.eq_1  [propext, Classical.choice, Quot.sound]
+RankinValue  Fill.Surface.Rankin.norm_hex  [propext, Classical.choice, Quot.sound]
+RankinTriangle  Fill.Surface.Rankin.Triple.sum  [propext, Classical.choice, Quot.sound]
+RankinTriangle  Fill.Surface.Rankin.Triple.cycle  [propext, Classical.choice, Quot.sound]
+RankinTriangle  Fill.Surface.Rankin.Triple.distance  [propext, Classical.choice, Quot.sound]
+RankinTriangle  Fill.Surface.Rankin.Triple.zp  [propext, Classical.choice, Quot.sound]
+RankinTriangle  Fill.Surface.Rankin.Triple.centered  [propext, Classical.choice, Quot.sound]
+RankinTriangle  Fill.Surface.Rankin.Triple.large_root  [propext, Classical.choice, Quot.sound]
+RankinTriangle  Fill.Surface.Rankin.Triple.xp  [propext, Classical.choice, Quot.sound]
+RankinTriangle  Fill.Surface.Rankin.Triple.yp  [propext, Classical.choice, Quot.sound]
+RankinTriangle  Fill.Surface.Rankin.Triple.far  [propext, Classical.choice, Quot.sound]
+RankinTriangle  Fill.Surface.Rankin.Triple.near  [propext, Classical.choice, Quot.sound]
+RankinTriangle  Fill.Surface.Rankin.Triple.sp  [propext, Classical.choice, Quot.sound]
+RankinTriangle  Fill.Surface.Rankin.Triple.pairs  [propext, Classical.choice, Quot.sound]
+RankinTriangle  Fill.Surface.Rankin.Triple.short  [propext, Classical.choice, Quot.sound]
+RankinTriangle  Fill.Surface.Rankin.Triple.product  [propext, Classical.choice, Quot.sound]
+RankinTriangle  Fill.Surface.Rankin.Triple.compare  [propext, Classical.choice, Quot.sound]
+RankinArithmetic  Fill.Surface.Rankin.index.eq_1  []
+RankinArithmetic  Fill.Surface.Rankin.chi.eq_1  [propext, Classical.choice, Quot.sound]
+RankinArithmetic  Fill.Surface.Rankin.squareTerm.eq_1  [propext, Classical.choice, Quot.sound]
+RankinArithmetic  Fill.Surface.Rankin.hexagonal_of_count  [propext, Classical.choice, Quot.sound]
+RankinArithmetic  Fill.Surface.Rankin.norm_fiber  [propext, Classical.choice, Quot.sound]
+RankinArithmetic  Fill.Surface.Rankin.hexForm_cast  [propext, Classical.choice, Quot.sound]
+RankinArithmetic  Fill.Surface.Rankin.prod_fiber  [propext, Classical.choice, Quot.sound]
+RankinArithmetic  Fill.Surface.Rankin.reps_finite  [propext, Classical.choice, Quot.sound]
+RankinArithmetic  Fill.Surface.rankinValue_of_count  [propext, Classical.choice, Quot.sound]
+RankinArithmetic  Fill.Surface.Rankin.chiTerm.eq_1  [propext, Classical.choice, Quot.sound]
+RankinArithmetic  Fill.Surface.Rankin.divSum_series  [propext, Classical.choice, Quot.sound]
+RankinArithmetic  Fill.Surface.Rankin.prodTerm.eq_1  [propext, Classical.choice, Quot.sound]
+RankinArithmetic  Fill.Surface.Rankin.prodIndex.eq_1  []
+RankinArithmetic  Fill.Surface.Rankin.chiSum  [propext, Classical.choice, Quot.sound]
+RankinArithmetic  Fill.Surface.Rankin.index_inj  [propext, Classical.choice, Quot.sound]
+RankinArithmetic  Fill.Surface.Rankin.normIndex_cast  [propext, Classical.choice, Quot.sound]
+RankinArithmetic  Fill.Surface.Rankin.reps.eq_1  [propext, Classical.choice, Quot.sound]
+RankinArithmetic  Fill.Surface.Rankin.divSum.eq_1  [propext, Classical.choice, Quot.sound]
+RankinRecurrence  Fill.Surface.Rankin.divSum_law  [propext, Classical.choice, Quot.sound]
+RankinRecurrence  Fill.Surface.Rankin.reps_eq  [propext, Classical.choice, Quot.sound]
+RankinRecurrence  Fill.Surface.Rankin.shell_finite  [propext, Classical.choice, Quot.sound]
+RankinRecurrence  Fill.Surface.Rankin.count.eq_1  [propext, Classical.choice, Quot.sound]
+RankinRecurrence  Fill.Surface.Rankin.shiftDown.eq_1  [propext, Classical.choice, Quot.sound]
+RankinRecurrence  Fill.Surface.Rankin.chi_mul  [propext, Classical.choice, Quot.sound]
+RankinRecurrence  Fill.Surface.Rankin.normIndex.eq_1  [propext]
+RankinRecurrence  Fill.Surface.Rankin.mem_shell  [propext]
+RankinRecurrence  Fill.Surface.Rankin.divisor_multiples  [propext, Classical.choice, Quot.sound]
+RankinRecurrence  Fill.Surface.Rankin.reps_one  [propext, Classical.choice, Quot.sound]
+RankinRecurrence  Fill.Surface.Rankin.shell_one  [propext, Classical.choice, Quot.sound]
+RankinRecurrence  Fill.Surface.Rankin.representation_of_law  [propext, Classical.choice, Quot.sound]
+RankinRecurrence  Fill.Surface.Rankin.divisor_nonmultiples  [propext, Classical.choice, Quot.sound]
+RankinPrimes  Fill.Surface.Rankin.norm_zero_mod  [propext, Classical.choice, Quot.sound]
+RankinPrimes  Fill.Surface.Rankin.split_root  [propext, Classical.choice, Quot.sound]
+RankinPrimes  Fill.Surface.Rankin.enlarge.eq_1  []
+RankinPrimes  Fill.Surface.Rankin.enlarged_iff  [propext, Classical.choice, Quot.sound]
+RankinPrimes  Fill.Surface.Rankin.four_dvd_even  [propext, Classical.choice, Quot.sound]
+RankinPrimes  Fill.Surface.Rankin.small_pair  [propext, Classical.choice, Quot.sound]
+RankinPrimes  Fill.Surface.Rankin.split_norm  [propext, Classical.choice, Quot.sound]
+RankinPrimes  Fill.Surface.Rankin.inert_pair  [propext, Classical.choice, Quot.sound]
+RankinPrimes  Fill.Surface.Rankin.cast_norm  [propext, Classical.choice, Quot.sound]
+RankinPrimes  Fill.Surface.Rankin.inert_root  [propext, Classical.choice, Quot.sound]
+RankinPrimes  Fill.Surface.Rankin.norm_enlarge  [propext, Classical.choice, Quot.sound]
+RankinPrimes  Fill.Surface.Rankin.norm_nonzero  [propext, Classical.choice, Quot.sound]
+RankinPrimes  Fill.Surface.Rankin.prime_sqrt_lt  [propext, Classical.choice, Quot.sound]
+RankinFactors  Fill.Surface.Rankin.shell_union  [propext, Classical.choice, Quot.sound]
+RankinFactors  Fill.Surface.Rankin.shell_inter  [propext, Classical.choice, Quot.sound]
+RankinFactors  Fill.Surface.Rankin.norm_times  [propext, Classical.choice, Quot.sound]
+RankinFactors  Fill.Surface.Rankin.times_multiple  [propext, Classical.choice, Quot.sound]
+RankinFactors  Fill.Surface.Rankin.times_cancel  [propext, Classical.choice, Quot.sound]
+RankinFactors  Fill.Surface.Rankin.bar.eq_1  []
+RankinFactors  Fill.Surface.Rankin.factor_bar_iff  [propext, Classical.choice, Quot.sound]
+RankinFactors  Fill.Surface.Rankin.times.eq_1  []
+RankinFactors  Fill.Surface.Rankin.enlarge_inj  [propext, Classical.choice, Quot.sound]
+RankinFactors  Fill.Surface.Rankin.trace_nonzero  [propext, Classical.choice, Quot.sound]
+RankinFactors  Fill.Surface.Rankin.norm_bar  [propext, Classical.choice, Quot.sound]
+RankinFactors  Fill.Surface.Rankin.factor_iff  [propext, Classical.choice, Quot.sound]
+RankinFactors  Fill.Surface.Rankin.times_inj  [propext, Classical.choice, Quot.sound]
+RankinFactors  Fill.Surface.Rankin.bar_bar  [propext]
+RankinFactors  Fill.Surface.Rankin.ramified_shell  [propext, Classical.choice, Quot.sound]
+RankinFactors  Fill.Surface.Rankin.second_nonzero  [propext, Classical.choice, Quot.sound]
+RankinCount  Fill.Surface.Rankin.count_split  [propext, Classical.choice, Quot.sound]
+RankinCount  Fill.Surface.Rankin.multiples_empty  [propext, Classical.choice, Quot.sound]
+RankinCount  Fill.Surface.Rankin.count_ramified  [propext, Classical.choice, Quot.sound]
+RankinCount  Fill.Surface.Rankin.hexagonal_value  [propext, Classical.choice, Quot.sound]
+RankinCount  Fill.Surface.Rankin.count_inert  [propext, Classical.choice, Quot.sound]
+RankinCount  Fill.Surface.Rankin.multiples_image  [propext, Classical.choice, Quot.sound]
+RankinCount  Fill.Surface.Rankin.count_multiples  [propext, Classical.choice, Quot.sound]
+RankinCount  Fill.Surface.rankinValue_of_minimal  [propext, Classical.choice, Quot.sound]
+RankinCount  Fill.Surface.Rankin.representation_count  [propext, Classical.choice, Quot.sound]
+RankinCount  Fill.Surface.Rankin.count_law  [propext, Classical.choice, Quot.sound]
+RankinOrbit  Fill.Surface.Rankin.len.eq_1  [propext, Classical.choice, Quot.sound]
+RankinOrbit  Fill.Surface.Rankin.short_le  [propext, Classical.choice, Quot.sound]
+RankinOrbit  Fill.Surface.Rankin.len_pos  [propext, Classical.choice, Quot.sound]
+RankinOrbit  Fill.Surface.Rankin.kernel_raw  [propext, Classical.choice, Quot.sound]
+RankinOrbit  Fill.Surface.Rankin.rot.eq_1  []
+RankinOrbit  Fill.Surface.Rankin.shape.eq_1  [propext, Classical.choice, Quot.sound]
+RankinOrbit  Fill.Surface.Rankin.rot_ne_zero  [propext, Quot.sound]
+RankinOrbit  Fill.Surface.Rankin.shape_pos  [propext, Classical.choice, Quot.sound]
+RankinOrbit  Fill.Surface.Rankin.raw.eq_1  [propext, Classical.choice, Quot.sound]
+RankinOrbit  Fill.Surface.Rankin.triple  [propext, Classical.choice, Quot.sound]
+RankinOrbit  Fill.Surface.Rankin.hex_pos  [propext, Classical.choice, Quot.sound]
+RankinOrbit  Fill.Surface.Rankin.raw_pos  [propext, Classical.choice, Quot.sound]
+RankinOrbit  Fill.Surface.Rankin.short_product  [propext, Classical.choice, Quot.sound]
+RankinOrbit  Fill.Surface.Rankin.normalized  [propext, Classical.choice, Quot.sound]
+RankinOrbit  Fill.Surface.Rankin.hex_rot  [propext, Classical.choice, Quot.sound]
+RankinOrbit  Fill.Surface.Rankin.orbitSum.eq_1  [propext, Classical.choice, Quot.sound]
+RankinOrbit  Fill.Surface.Rankin.orbit_normalized  [propext, Classical.choice, Quot.sound]
+RankinMinimum  Fill.L₃.eq_1  [propext, Classical.choice, Quot.sound]
+RankinMinimum  Fill.Surface.Rankin.credit.eq_1  [propext, Classical.choice, Quot.sound]
+RankinMinimum  Fill.Surface.Rankin.invariant  [propext, Classical.choice, Quot.sound]
+RankinMinimum  Fill.Surface.Rankin.coarse  [propext, Classical.choice, Quot.sound]
+RankinMinimum  Fill.Surface.Rankin.minimal  [propext, Classical.choice, Quot.sound]
+RankinMinimum  Fill.Surface.Rankin.orbit_lower  [propext, Classical.choice, Quot.sound]
+RankinMinimum  Fill.Surface.Rankin.on_strip  [propext, Classical.choice, Quot.sound]
+RankinMinimum  Fill.Surface.Rankin.hex_sum_bound  [propext, Classical.choice, Quot.sound]
+RankinMinimum  Fill.Surface.Rankin.credit_sum  [propext, Classical.choice, Quot.sound]
+RankinMinimum  Fill.Surface.Rankin.excess.eq_1  [propext, Classical.choice, Quot.sound]
+RankinMinimum  Fill.Surface.Rankin.orbit_sum  [propext, Classical.choice, Quot.sound]
+RankinMinimum  Fill.Surface.Rankin.L₃_le_one  [propext, Classical.choice, Quot.sound]
+RankinMinimum  Fill.Surface.rankinValue  [propext, Classical.choice, Quot.sound]
+RankinConsequences  Fill.Surface.quantitative_B_exact  [propext, Classical.choice, Quot.sound]
+RankinConsequences  Fill.Surface.coefficient_exact  [propext, Classical.choice, Quot.sound]
+RankinConsequences  Fill.Surface.asymptotic_B_exact  [propext, Classical.choice, Quot.sound]
+GenusGrowth  Fill.Surface.compactGenus_tendsto  [propext, Classical.choice, Quot.sound]
+GenusGrowth  Fill.Surface.L₃_lower  [propext, Classical.choice, Quot.sound]
+GenusGrowth  Fill.Surface.compactGenus_theta  [propext, Classical.choice, Quot.sound]
+GenusGrowth  Fill.Surface.gain_theta  [propext, Classical.choice, Quot.sound]
+GenusGrowth  Fill.Surface.gain_101  [propext, Classical.choice, Quot.sound]
+GenusGrowth  Fill.Surface.filledGap_101  [propext, Classical.choice, Quot.sound]
+CuspsIndexWidth  Fill.Surface.zpow_T_gamma_iff  [propext, Classical.choice, Quot.sound]
+CuspsIndexWidth  Fill.Surface.principal_cusp_width  [propext, Classical.choice, Quot.sound]
+CuspsIndexWidth  Fill.Surface.conjugate_gamma_iff  [propext, Classical.choice, Quot.sound]
+CuspsIndexWidth  Fill.Surface.zpow_T_signed_iff  [propext, Classical.choice, Quot.sound]
+CuspsIndexWidth  Fill.Surface.sheetCycle_surjective  [propext, Classical.choice, Quot.sound]
+CuspsIndexWidth  Fill.Surface.sheets_eq_cycles_mul  [propext, Classical.choice, Quot.sound]
+CuspsIndexWidth  Fill.Surface.sheetCycle.eq_1  [propext, Classical.choice, Quot.sound]
+CuspsIndexWidth  Fill.Surface.conjugate_signed_iff  [propext, Classical.choice, Quot.sound]
+CuspsIndexWidth  Fill.Surface.T_period  [propext, Classical.choice, Quot.sound]
+CuspsIndexWidth  Fill.Surface.principal_period_lattice  [propext, Classical.choice, Quot.sound]
+CuspsIndexWidth  Fill.Surface.card_cusp_double_cosets  [propext, Classical.choice, Quot.sound]
+CuspsIndexWidth  Fill.Surface.sheetCycle_eq_iff  [propext, Classical.choice, Quot.sound]
+CuspsIndexWidth  Fill.Surface.T_zpow_fix_iff  [propext, Classical.choice, Quot.sound]
+CuspsIndexOrbits  Fill.Surface.principalCusp_surjective  [propext, Classical.choice, Quot.sound]
+CuspsIndexOrbits  Fill.Surface.principalCusp_eq_iff  [propext, Classical.choice, Quot.sound]
+CuspsIndexOrbits  Fill.Surface.principal_cusp_stabilizer  [propext, Classical.choice, Quot.sound]
+CuspsIndexOrbits  Fill.Surface.cusp_eq_cycle_iff  [propext, Classical.choice, Quot.sound]
+CuspsIndexOrbits  Fill.Surface.principalCusp.eq_1  [propext, Classical.choice, Quot.sound]
+CuspsIndexOrbits  Fill.Surface.card_principal_cusps  [propext, Classical.choice, Quot.sound]
+CuspsIndexScaling  Fill.Surface.principal_periods  [propext, Classical.choice, Quot.sound]
+CuspsIndexScaling  Fill.Surface.principal_width_infty  [propext, Classical.choice, Quot.sound]
+CuspsIndexScaling  Fill.Surface.principal_scaled_width  [propext, Classical.choice, Quot.sound]
+CuspsIndexScaling  Fill.Surface.principal_width_at_cusp  [propext, Classical.choice, Quot.sound]
+CuspsIndexFree  Fill.Surface.gamma_stabilizer_bot  [propext, Classical.choice, Quot.sound]
+CuspsIndexFree  Fill.Surface.gamma_fixed_eq_one  [propext, Classical.choice, Quot.sound]
+CuspsIndexFree  Fill.Surface.not_elliptic_gamma  [propext, Classical.choice, Quot.sound]
+CuspsIndexFree  Fill.Surface.sl_finorder_trace_bound  [propext, Classical.choice, Quot.sound]
+CuspsIndexFree  Fill.Surface.gamma_torsion_free  [propext, Classical.choice, Quot.sound]
+CuspsIndexFree  Fill.Surface.trace_congruence  [propext, Classical.choice, Quot.sound]
+CuspsIndexFree  Fill.Surface.bounded_trace_eq_two  [propext, Classical.choice, Quot.sound]
+CuspsIndexFree  Fill.Surface.no_elliptic_trace  [propext, Classical.choice, Quot.sound]
+DomainGap  Fill.Surface.gaps_on_domain  [propext, Classical.choice, Quot.sound]
+DomainGap  Fill.Surface.gap_independent  [propext, Classical.choice, Quot.sound]
+DomainVolume  Fill.Surface.area_formula  [propext, Classical.choice, Quot.sound]
+DomainVolume  Fill.Surface.covolume_formula  [propext, Classical.choice, Quot.sound]
+DomainVolume  Fill.Surface.volume_fd  [propext, Classical.choice, Quot.sound]
+DomainQuotient  Fill.Surface.quotientArea_characterization  [propext, Classical.choice, Quot.sound]
+DomainQuotient  Fill.Surface.quotientArea_map  [propext, Classical.choice, Quot.sound]
+DomainQuotient  Fill.Surface.quotientArea_product  [propext, Classical.choice, Quot.sound]
+DomainQuotient  Fill.Surface.domain_measure  [propext, Classical.choice, Quot.sound]
+DomainQuotient  Fill.Surface.quotientArea_univ  [propext, Classical.choice, Quot.sound]
+DomainQuotient  Fill.Surface.quotientArea.eq_1  [propext, Classical.choice, Quot.sound]
+CuspsIndex  Fill.Surface.principal_cusps_jordan  [propext, Classical.choice, Quot.sound]
+CuspsIndex  Fill.Surface.sheets_eq_principal_cusps_mul  [propext, Classical.choice, Quot.sound]
+CuspsIndex  Fill.Surface.genus_integer_of_gaussBonnet  [propext, Classical.choice, Quot.sound]
+CuspsIndex  Fill.Surface.principal_cusps_101  [propext, Classical.choice, Quot.sound]
+CuspsIndex  Fill.Surface.genus_eq_of_gaussBonnet  [propext, Classical.choice, Quot.sound]
+CuspsIndex  Fill.Surface.principal_cusps_formula  [propext, Classical.choice, Quot.sound]
+CuspsIndex  Fill.Surface.genus_101_of_gaussBonnet  [propext, Classical.choice, Quot.sound]
+CuspsIndex  Fill.Surface.quotientArea_genus_identity  [propext, Classical.choice, Quot.sound]
+Completion  Fill.Q.gap_on_closure  [propext, Classical.choice, Quot.sound]
+Completion  Fill.Q.limit_rayleigh  [propext, Classical.choice, Quot.sound]
+Completion  Fill.Q.unchanged_by_completion  [propext, Classical.choice, Quot.sound]
+WeakSpectrum  Fill.Surface.Weak.identity  [propext, Classical.choice, Quot.sound]
+WeakSpectrum  Fill.Surface.pairing.eq_1  [propext, Classical.choice, Quot.sound]
+WeakSpectrum  Fill.Surface.filledArea.congr_simp  [propext, Classical.choice, Quot.sound]
+WeakSpectrum  Fill.Surface.Weak.centered  [propext, Classical.choice, Quot.sound]
+WeakSpectrum  Fill.Surface.constant_test  [propext, Classical.choice, Quot.sound]
+DomainCuspDeriv  Fill.Surface.filled_grad_integrable  [propext, Classical.choice, Quot.sound]
+DomainCuspDeriv  Fill.Surface.CuspDerivative.tile_bound  [propext, Classical.choice, Quot.sound]
+DomainMass  Fill.Surface.test_support_pos  [propext, Classical.choice, Quot.sound]
+DomainMass  Fill.Surface.filled_test_iff  [propext, Classical.choice, Quot.sound]
+DomainMass  Fill.Surface.filled_sum_mem  [propext, Classical.choice, Quot.sound]
+DomainMass  Fill.Surface.filled_mass2_pos  [propext, Classical.choice, Quot.sound]
+DomainMass  Fill.Surface.filled_product_integrable  [propext, Classical.choice, Quot.sound]
+DomainMass  Fill.Surface.filled_moments  [propext, Classical.choice, Quot.sound]
+DomainMass  Fill.Surface.mass2_pos_of_filled  [propext, Classical.choice, Quot.sound]
+DomainMass  Fill.Surface.filled_pairing_integrable  [propext, Classical.choice, Quot.sound]
+Rellich  Fill.Surface.positive_bound  [propext, Classical.choice, Quot.sound]
+Rellich  Fill.Surface.least_eigenvalue  [propext, Classical.choice, Quot.sound]
+Rellich  Fill.Surface.positive_quotient  [propext, Classical.choice, Quot.sound]
+Rellich  Fill.Surface.positive_strict  [propext, Classical.choice, Quot.sound]
+Rellich  Fill.Surface.Weak.test  [propext, Classical.choice, Quot.sound]
+ClosedBounds  Fill.Surface.from_relaxed  [propext, Classical.choice, Quot.sound]
+ClosedBounds  Fill.Surface.B_first  [propext, Classical.choice, Quot.sound]
+ClosedBounds  Fill.Surface.factor_gt_one  [propext, Classical.choice, Quot.sound]
+ClosedBounds  Fill.Surface.B_spectral  [propext, Classical.choice, Quot.sound]
+ClosedBounds  Fill.Surface.B_at_101  [propext, Classical.choice, Quot.sound]
+ClosedBounds  Fill.Surface.metric_comparison  [propext, Classical.choice, Quot.sound]
+HexOrbit  Fill.Surface.Rankin.inverse_squares  [propext, Classical.choice, Quot.sound]
+HilbertPrime  Selberg.QuaternionOrder.Suitable.isPrime  [propext, Quot.sound]
+HilbertPrime  Selberg.QuaternionOrder.Suitable.large  [propext, Quot.sound]
+HilbertPrime  Selberg.QuaternionOrder.auxiliary_prime  [propext, Classical.choice, Quot.sound]
+HilbertPrime  Selberg.QuaternionOrder.Suitable.atTwo  [propext, Quot.sound]
+HilbertPrime  Selberg.QuaternionOrder.Suitable.mod_four  [propext, Quot.sound]
+HilbertPrime  Selberg.QuaternionOrder.Suitable.split_here  [propext, Classical.choice, Quot.sound]
+HilbertPrime  Selberg.QuaternionOrder.Suitable.atQ  [propext, Quot.sound]
+HilbertPrime  Selberg.QuaternionOrder.AtPrime.reverse  [propext, Classical.choice, Quot.sound]
+HilbertPrime  Selberg.QuaternionOrder.Suitable.atR  [propext, Quot.sound]
+QTwo  Selberg.QuaternionOrder.two_unit  [propext, Classical.choice, Quot.sound]
+QTwo  Selberg.QuaternionOrder.sqrt_one_mod_eight  [propext, Classical.choice, Quot.sound]
+QTwo  Selberg.QuaternionOrder.two_ram  [propext, Classical.choice, Quot.sound]
+HilbertConstruction  Selberg.two_prime_conics  [propext, Classical.choice, Quot.sound]
+HilbertConstruction  Selberg.constructed_orders  [propext, Classical.choice, Quot.sound]
+L3Digits  Fill.L₃.eq_1  [propext, Classical.choice, Quot.sound]
+L3Digits  Fill.L3Digits.interval  [propext, Classical.choice, Quot.sound]
+UniformCoverLift  Fill.Surface.UniformCover.lift_hol  [propext, Classical.choice, Quot.sound]
+UniformCoverLift  Fill.Surface.UniformCover.Unramified.hol  [propext, Classical.choice, Quot.sound]
+UniformCoverLift  Fill.Surface.UniformCover.ambient_maps  [propext, Classical.choice, Quot.sound]
+UniformCoverLift  Fill.Surface.UniformCover.Unramified.cont  [propext, Classical.choice, Quot.sound]
+UniformCoverLift  Fill.Surface.UniformCover.lift_deriv  [propext, Classical.choice, Quot.sound]
+UniformCoverLift  Fill.Surface.UniformCover.cut_val  [propext, Classical.choice, Quot.sound]
+UniformCoverLift  Fill.Surface.UniformCover.ambient_val  [propext, Classical.choice, Quot.sound]
+UniformCoverLift  Fill.Surface.UniformCover.cut.eq_1  [propext, Classical.choice, Quot.sound]
+UniformCoverLift  Fill.Surface.UniformCover.lift_immersion  [propext, Classical.choice, Quot.sound]
+UniformCoverLift  Fill.Surface.UniformCover.coord_diff  [propext, Classical.choice, Quot.sound]
+UniformCoverLift  Fill.Surface.UniformCover.coord.eq_1  [propext, Classical.choice, Quot.sound]
+UniformCoverLift  Fill.Surface.UniformCover.Unramified.nz  [propext, Classical.choice, Quot.sound]
+UniformCoverLift  Fill.Surface.UniformCover.lift_disk  [propext, Classical.choice, Quot.sound]
+UniformCoverLift  Fill.Surface.UniformCover.cut_cont  [propext, Classical.choice, Quot.sound]
+UniformCoverLift  Fill.Surface.UniformCover.ambient.eq_1  [propext, Classical.choice, Quot.sound]
+UniformCoverMaps  Fill.Surface.UniformCover.diskLift_q  [propext, Classical.choice, Quot.sound]
+UniformCoverMaps  Fill.Surface.UniformCover.develop  [propext, Classical.choice, Quot.sound]
+UniformCoverMaps  Fill.Surface.UniformCover.q_cont  [propext, Classical.choice, Quot.sound]
+UniformCoverMaps  Fill.Surface.UniformCover.exists_disk  [propext, Classical.choice, Quot.sound]
+UniformCoverMaps  Fill.Surface.UniformCover.lifted_action  [propext, Classical.choice, Quot.sound]
+UniformCoverMaps  Fill.Surface.UniformCover.q.congr_simp  [propext, Classical.choice, Quot.sound]
+UniformCoverChart  Fill.Surface.UniformCover.extend.eq_1  [propext, Classical.choice, Quot.sound]
+UniformCoverChart  Fill.Surface.UniformCover.RegularAt.congr  [propext, Classical.choice, Quot.sound]
+UniformCoverChart  Fill.Surface.UniformCover.arg_regular  [propext, Classical.choice, Quot.sound]
+UniformCoverChart  Fill.Surface.UniformCover.unramified_of_regular  [propext, Classical.choice, Quot.sound]
+UniformCoverChart  Fill.Surface.UniformCover.extend_q  [propext, Classical.choice, Quot.sound]
+UniformCoverChart  Fill.Surface.UniformCover.RegularAt.comp  [propext, Classical.choice, Quot.sound]
+UniformCoverChart  Fill.Surface.UniformCover.q_fibres  [propext, Classical.choice, Quot.sound]
+UniformCoverChart  Fill.Surface.UniformCover.extend_near  [propext, Classical.choice, Quot.sound]
+UniformCoverChart  Fill.Surface.UniformCover.extend_unramified  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.action  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCover.covering  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCover.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.center  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.at_center  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCover.onto  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.complex  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.immersion  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCover.mk.injEq  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCover.equivariant  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.compact  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.fibres  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.hausdorff  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.invariant  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCover.uniformized  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCover.disc  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.mk.inj  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCover.lift_at_center  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCover.unramified  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.mk.injEq  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.induced  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCover.developing  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCover.density  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.diskChart.eq_1  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCover.lift_on_interior  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.agreement  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.hol  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.UniformCover.origin.eq_1  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.interior  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCover.mk.inj  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.projects  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCompactification.boundary  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCover.lift_projects  [propext, Classical.choice, Quot.sound]
+UniformCover  Fill.Surface.ModularCover.cover_regular  [propext, Classical.choice, Quot.sound]
+UniformCoverIntrinsic  Fill.Surface.ModularCover.f.eq_1  [propext, Classical.choice, Quot.sound]
+UniformCoverIntrinsic  Fill.Surface.ModularCover.F_le  [propext, Classical.choice, Quot.sound]
+UniformCoverIntrinsic  Fill.Surface.ModularCover.lift_continuous  [propext, Classical.choice, Quot.sound]
+UniformCoverIntrinsic  Fill.Surface.ModularCover.independent  [propext, Classical.choice, Quot.sound]
+UniformCoverIntrinsic  Fill.Surface.ModularCover.lift.congr_simp  [propext, Classical.choice, Quot.sound]
+UniformCoverIntrinsic  Fill.Surface.ModularCover.density_le  [propext, Classical.choice, Quot.sound]
+UniformCoverIntrinsic  Fill.Surface.ModularCover.intrinsic  [propext, Classical.choice, Quot.sound]
+PrincipalMetric  Fill.Surface.ModularCover.F.congr_simp  [propext, Classical.choice, Quot.sound]
+PrincipalMetric  Fill.Surface.family_uniformized  [propext, Classical.choice, Quot.sound]
+PrincipalMetric  Fill.Surface.ModularCover.comparison_factor  [propext, Classical.choice, Quot.sound]
+PrincipalMetric  Fill.Surface.ModularCover.squaredRatio.congr_simp  [propext, Classical.choice, Quot.sound]
+PrincipalMetric  Fill.Surface.ModularCover.squaredRatio_eq  [propext, Classical.choice, Quot.sound]
+PrincipalMetric  Fill.Surface.family_sharp  [propext, Classical.choice, Quot.sound]
+PrincipalMetric  Fill.Surface.ModularCover.pointwise  [propext, Classical.choice, Quot.sound]
+PrincipalMetric  Fill.Surface.familyRatio.eq_1  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.Represents.regX  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.Represents.vert  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.Represents.mean_pair  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.weighted.eq_1  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.Represents.test  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.Represents.mass_eq  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.dirichlet.eq_1  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.Represents.horiz  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.l2_sq  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.Represents.value  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.Represents.partial_integrable  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.represent_test  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.Represents.regY  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.Represents.weighted_integrable  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.mass.eq_1  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.weighted_sq  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.Represents.energy_eq  [propext, Classical.choice, Quot.sound]
+SobolevGraphData  Fill.Q.Sobolev.root_mem  [propext, Classical.choice, Quot.sound]
+SobolevGraphClosure  Fill.Q.Sobolev.instCompleteSpaceElemTripleH1  [propext, Classical.choice, Quot.sound]
+SobolevGraphClosure  Fill.Q.Sobolev.dirichlet_continuous  [propext, Classical.choice, Quot.sound]
+SobolevGraphClosure  Fill.Q.gap.eq_1  [propext, Classical.choice, Quot.sound]
+SobolevGraphClosure  Fill.Q.Sobolev.H1_closed  [propext, Classical.choice, Quot.sound]
+SobolevGraphClosure  Fill.Q.Sobolev.graphGap.eq_1  [propext, Classical.choice, Quot.sound]
+SobolevGraphClosure  Fill.Q.Sobolev.approximating  [propext, Classical.choice, Quot.sound]
+SobolevGraphClosure  Fill.Q.Sobolev.mean_zero  [propext, Classical.choice, Quot.sound]
+SobolevGraphClosure  Fill.Q.Sobolev.mass_pos  [propext, Classical.choice, Quot.sound]
+SobolevGraphClosure  Fill.Q.Sobolev.mass_continuous  [propext, Classical.choice, Quot.sound]
+SobolevGraphClosure  Fill.Q.Sobolev.graphGap_eq  [propext, Classical.choice, Quot.sound]
+SobolevGraphClosure  Fill.Q.Sobolev.quotients_subset  [propext, Classical.choice, Quot.sound]
+SobolevGraphClosure  Fill.Q.Sobolev.approximate_quotient  [propext, Classical.choice, Quot.sound]
+SobolevGraphClosure  Fill.Q.Sobolev.gap_on_graph  [propext, Classical.choice, Quot.sound]
+SobolevGraphLinear  Fill.Q.Sobolev.Represents.zero  [propext, Classical.choice, Quot.sound]
+SobolevGraphLinear  Fill.Q.Sobolev.Represents.add  [propext, Classical.choice, Quot.sound]
+SobolevGraphLinear  Fill.Q.Sobolev.dx.eq_1  [propext, Classical.choice, Quot.sound]
+SobolevGraphLinear  Fill.Q.Sobolev.completedSubmodule_coe  [propext, Classical.choice, Quot.sound]
+SobolevGraphLinear  Fill.Q.Sobolev.dy.eq_1  [propext, Classical.choice, Quot.sound]
+SobolevGraphLinear  Fill.Q.Sobolev.Represents.smul  [propext, Classical.choice, Quot.sound]
+SobolevGraph  Fill.Surface.tests_measurable  [propext, Classical.choice, Quot.sound]
+SobolevGraph  Fill.Surface.cuspH1_coe  [propext, Classical.choice, Quot.sound]
+SobolevGraph  Fill.Surface.H1_comparison  [propext, Classical.choice, Quot.sound]
+SobolevGraph  Fill.Surface.filledTests_measurable  [propext, Classical.choice, Quot.sound]
+SobolevGraph  Fill.Surface.cuspH1_complete  [propext, Classical.choice, Quot.sound]
+SobolevGraph  Fill.Surface.filledH1_coe  [propext, Classical.choice, Quot.sound]
+SobolevGraph  Fill.Surface.filledH1_complete  [propext, Classical.choice, Quot.sound]
+SobolevGraph  Fill.Surface.cuspH1Gap_eq  [propext, Classical.choice, Quot.sound]
+SobolevGraph  Fill.Surface.filledH1Gap_eq  [propext, Classical.choice, Quot.sound]
+SobolevGraph  Fill.Surface.tests_derivatives_continuous  [propext, Classical.choice, Quot.sound]
+PrincipalResults  Fill.Surface.infinitely_often  [propext, Classical.choice, Quot.sound]
+PrincipalResults  Fill.Surface.B_example  [propext, Classical.choice, Quot.sound]
+PrincipalResults  Fill.Surface.B_under_S  [propext, Classical.choice, Quot.sound]
+PrincipalResults  Fill.Surface.theorem_B  [propext, Classical.choice, Quot.sound]
+PrincipalResults  Fill.Surface.B_closed  [propext, Classical.choice, Quot.sound]
+PrincipalResults  Fill.Surface.B_least  [propext, Classical.choice, Quot.sound]
+MetricLimit  Fill.Surface.sequence_eventually  [propext, Classical.choice, Quot.sound]
+MetricLimit  Fill.Surface.normalized_limit  [propext, Classical.choice, Quot.sound]
+MetricLimit  Fill.Surface.unique_coefficient  [propext, Classical.choice, Quot.sound]
+MetricLimit  Fill.Surface.comparisonSequence.eq_1  [propext, Classical.choice, Quot.sound]
+OrthogonalTraceArea  Selberg.NewTrace.modular_area_integral  [propext, Classical.choice, Quot.sound]
+OrthogonalTraceArea  Selberg.NewTrace.modular_support_pos  [propext, Classical.choice, Quot.sound]
+OrthogonalTracePair  Selberg.NewTrace.cusp_level_test  [propext, Classical.choice, Quot.sound]
+OrthogonalTracePair  Selberg.NewTrace.petersson_branch  [propext, Classical.choice, Quot.sound]
+OrthogonalTracePair  Selberg.NewTrace.LevelTest.inv  [propext, Classical.choice, Quot.sound]
+OrthogonalTracePair  Selberg.NewTrace.LevelTest.principal  [propext, Classical.choice, Quot.sound]
+OrthogonalTracePair  Selberg.NewTrace.LevelTest.cont  [propext, Classical.choice, Quot.sound]
+OrthogonalTracePair  Selberg.NewTrace.trace_level_test  [propext, Classical.choice, Quot.sound]
+OrthogonalTracePair  Selberg.NewTrace.LevelTest.bound  [propext, Classical.choice, Quot.sound]
+OrthogonalTracePair  Selberg.NewTrace.petersson_trace  [propext, Classical.choice, Quot.sound]
+OrthogonalTraceKernel  Selberg.NewTrace.petersson.eq_1  [propext, Classical.choice, Quot.sound]
+OrthogonalTraceKernel  Selberg.NewTrace.orthogonal_of_kernel  [propext, Classical.choice, Quot.sound]
+OrthogonalTraceKernel  Selberg.NewTrace.kernel_of_orthogonal  [propext, Classical.choice, Quot.sound]
+OrthogonalTraceKernel  Selberg.NewTrace.trace_zero_of_pairing  [propext, Classical.choice, Quot.sound]
+OrthogonalTraceCusp  Selberg.NewTrace.kernel_of_cusp_orthogonal  [propext, Classical.choice, Quot.sound]
+OrthogonalTraceCusp  Selberg.NewTrace.traceSum.eq_1  [propext, Classical.choice, Quot.sound]
+OrthogonalTraceCusp  Selberg.NewTrace.cusp_orthogonal_of_kernel  [propext, Classical.choice, Quot.sound]
+OrthogonalTrace  Selberg.NewTrace.correspondence_iff_orthogonal  [propext, Classical.choice, Quot.sound]
+OrthogonalTrace  Selberg.NewTrace.spectrum_eq_orthogonal  [propext, Classical.choice, Quot.sound]
+OrthogonalTrace  Selberg.NewTrace.newAt_iff_orthogonal  [propext, Classical.choice, Quot.sound]
+TrivialLevel  Selberg.prime_trivial  [propext, Classical.choice, Quot.sound]
+TrivialLevel  Selberg.NewTrace.weak_trivial  [propext, Classical.choice, Quot.sound]
+TrivialLevel  Selberg.NewTrace.select_trivial  [propext, Classical.choice, Quot.sound]
+TrivialLevel  Selberg.NewTrace.all_positive_trivial  [propext, Classical.choice, Quot.sound]
+TrivialLevel  Selberg.unbounded_trivial  [propext, Classical.choice, Quot.sound]
+TrivialLevel  Selberg.NewTrace.strict_trivial  [propext, Classical.choice, Quot.sound]
+SystoleCover  Selberg.Sys.project_smul  [propext, Classical.choice, Quot.sound]
+SystoleCover  Selberg.Sys.covering  [propext, Classical.choice, Quot.sound]
+SystoleCover  Selberg.Sys.essential_iff  [propext, Classical.choice, Quot.sound]
+SystoleCover  Selberg.Sys.moves_everywhere  [propext, Classical.choice, Quot.sound]
+SystoleCover  Selberg.Sys.action_dist  [propext, Classical.choice, Quot.sound]
+SystoleCover  Selberg.Sys.project_eq  [propext, Classical.choice, Quot.sound]
+SystoleCover  Selberg.Sys.deck_endpoint  [propext, Classical.choice, Quot.sound]
+SystoleCover  Selberg.Sys.continuous_project  [propext, Classical.choice, Quot.sound]
+SystoleCover  Selberg.Sys.lift_exists  [propext, Classical.choice, Quot.sound]
+SystoleCover  Selberg.Sys.quotient_cover  [propext, Classical.choice, Quot.sound]
+SystoleMetric  Selberg.Sys.le_separation  [propext, Classical.choice, Quot.sound]
+SystoleMetric  Selberg.Sys.separation_open  [propext, Classical.choice, Quot.sound]
+SystoleMetric  Selberg.Sys.separation_le  [propext, Classical.choice, Quot.sound]
+SystoleMetric  Selberg.Sys.separation_self  [propext, Classical.choice, Quot.sound]
+SystoleMetric  Selberg.Sys.separation_comm  [propext, Classical.choice, Quot.sound]
+SystoleMetric  Selberg.Sys.length_lift  [propext, Classical.choice, Quot.sound]
+SystoleMetric  Selberg.Sys.variation_congr  [propext, Classical.choice, Quot.sound]
+SystoleMetric  Selberg.Sys.spans_bdd  [propext, Classical.choice, Quot.sound]
+SystoleMetric  Selberg.Sys.spans_nonempty  [propext, Classical.choice, Quot.sound]
+SystoleMetric  Selberg.Sys.separation_triangle  [propext, Classical.choice, Quot.sound]
+SystoleMetric  Selberg.Sys.length_project  [propext, Classical.choice, Quot.sound]
+SystoleMetric  Selberg.Sys.local_distance  [propext, Classical.choice, Quot.sound]
+SystoleGeodesic  Selberg.Sys.verticalize  [propext, Classical.choice, Quot.sound]
+SystoleGeodesic  Selberg.Sys.vertical_iso  [propext, Classical.choice, Quot.sound]
+SystoleGeodesic  Selberg.Sys.vertical_log  [propext, Classical.choice, Quot.sound]
+SystoleGeodesic  Selberg.Sys.common_line  [propext, Classical.choice, Quot.sound]
+SystoleGeodesic  Selberg.Sys.common_vertical  [propext, Classical.choice, Quot.sound]
+SystoleGeodesic  Selberg.Sys.Segment.variation  [propext, Classical.choice, Quot.sound]
+SystoleGeodesic  Selberg.Sys.segment_exists  [propext, Classical.choice, Quot.sound]
+SystoleGeodesic  Selberg.Sys.vertical.eq_1  [propext, Classical.choice, Quot.sound]
+SystoleLoops  Selberg.Sys.displacement_loop  [propext, Classical.choice, Quot.sound]
+SystoleLoops  Selberg.Sys.essential_move  [propext, Classical.choice, Quot.sound]
+SystoleLoops  Selberg.Sys.length_ge  [propext, Classical.choice, Quot.sound]
+SystoleLoops  Selberg.Sys.circle_of_shortest  [propext, Classical.choice, Quot.sound]
+SystoleAttainment  Selberg.Sys.compact_representatives  [propext, Classical.choice, Quot.sound]
+SystoleAttainment  Selberg.Sys.candidates_finite  [propext, Classical.choice, Quot.sound]
+SystoleAttainment  Selberg.Sys.minimum_move  [propext, Classical.choice, Quot.sound]
+SystoleAttainment  Selberg.Sys.moves_origin  [propext, Classical.choice, Quot.sound]
+SystoleMinimum  Selberg.longMoves_iff_systole  [propext, Classical.choice, Quot.sound]
+SystoleMinimum  Selberg.systole_le_loop  [propext, Classical.choice, Quot.sound]
+SystoleMinimum  Selberg.Sys.shortest  [propext, Classical.choice, Quot.sound]
+SystoleMinimum  Selberg.Sys.least_of_move  [propext, Classical.choice, Quot.sound]
+SystoleMinimum  Selberg.systole_le_move  [propext, Classical.choice, Quot.sound]
+SystoleMinimum  Selberg.systole_pos  [propext, Classical.choice, Quot.sound]
+SystoleTrace  Selberg.traceLength_of_floor  [propext, Classical.choice, Quot.sound]
+SystoleTrace  Selberg.order_geodesic_length  [propext, Classical.choice, Quot.sound]
+SystoleTrace  Selberg.integral_trace_floor  [propext, Classical.choice, Quot.sound]
+SystoleTrace  Selberg.order_systole  [propext, Classical.choice, Quot.sound]
+SystoleTrace  Selberg.nonscalar_integral_trace  [propext, Classical.choice, Quot.sound]
+SystoleTrace  Selberg.order_essential_length  [propext, Classical.choice, Quot.sound]
+SystoleTrace  Selberg.move_traceLength  [propext, Classical.choice, Quot.sound]
+SystoleTrace  Selberg.systole_traceLength  [propext, Classical.choice, Quot.sound]
+SystoleProduct  Selberg.product_escape  [propext, Classical.choice, Quot.sound]
+SystoleProduct  Selberg.order_systole_product  [propext, Classical.choice, Quot.sound]
+SystoleProduct  Selberg.traceLength_tendsto  [propext, Classical.choice, Quot.sound]
+SystoleProduct  Selberg.discriminantModulus_pos  [propext, Classical.choice, Quot.sound]
+SystoleProduct  Selberg.discriminant_prime  [propext, Classical.choice, Quot.sound]
+SystoleSequence  Selberg.PrimeSequence.realizes  [propext, Classical.choice, Quot.sound]
+SystoleSequence  Selberg.PrimeSequence.gap  [propext, Classical.choice, Quot.sound]
+SystoleSequence  Selberg.PrimeSequence.closed  [propext, Classical.choice, Quot.sound]
+SystoleSequence  Selberg.PrimeSequence.mk.injEq  [propext, Classical.choice, Quot.sound]
+SystoleSequence  Selberg.PrimeSequence.first  [propext, Classical.choice, Quot.sound]
+SystoleSequence  Selberg.PrimeSequence.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+SystoleSequence  Selberg.growing_of_selection  [propext, Classical.choice, Quot.sound]
+SystoleSequence  Selberg.PrimeSequence.mk.inj  [propext, Classical.choice, Quot.sound]
+SystoleSequence  Selberg.PrimeSequence.increasing  [propext, Classical.choice, Quot.sound]
+SystoleSequence  Selberg.growing_reduced  [propext, Classical.choice, Quot.sound]
+SystoleSequence  Selberg.PrimeSequence.systole_limit  [propext, Classical.choice, Quot.sound]
+SystoleSequence  Selberg.PrimeSequence.genus_limit  [propext, Classical.choice, Quot.sound]
+SystoleSequence  Selberg.PrimeSequence.prime  [propext, Classical.choice, Quot.sound]
+SystolePaper  Selberg.DiscriminantSequence.large  [propext, Classical.choice, Quot.sound]
+SystolePaper  Selberg.DiscriminantSequence.mk.injEq  [propext, Classical.choice, Quot.sound]
+SystolePaper  Selberg.growing_product_reduced  [propext, Classical.choice, Quot.sound]
+SystolePaper  Selberg.order_essential_product  [propext, Classical.choice, Quot.sound]
+SystolePaper  Selberg.DiscriminantSequence.mk.inj  [propext, Classical.choice, Quot.sound]
+SystolePaper  Selberg.DiscriminantSequence.bound  [propext, Classical.choice, Quot.sound]
+SystolePaper  Selberg.DiscriminantSequence.mk.sizeOf_spec  [propext, Classical.choice, Quot.sound]
+SystolePaper  Selberg.DiscriminantSequence.family  [propext, Classical.choice, Quot.sound]
+SystolePaper  Selberg.growing_product_weak  [propext, Classical.choice, Quot.sound]
+SystolePaper  Selberg.growing_product  [propext, Classical.choice, Quot.sound]
+SystolePaper  Selberg.DiscriminantSequence.progression  [propext, Classical.choice, Quot.sound]
+SystolePaper  Selberg.order_geodesic_product  [propext, Classical.choice, Quot.sound]
+PrimeResults  Selberg.original_question  [propext, Classical.choice, Quot.sound]
+PrimeResults  Selberg.theorem_A_weak  [propext, Classical.choice, Quot.sound]
+PrimeResults  Selberg.A_sequence_weak  [propext, Classical.choice, Quot.sound]
+PrimeResults  Selberg.A_sequence  [propext, Classical.choice, Quot.sound]
+PrimeResults  Selberg.theorem_A  [propext, Classical.choice, Quot.sound]
+PrimeResults  Selberg.prime_geometric  [propext, Classical.choice, Quot.sound]
+PrimeResults  Selberg.A_unbounded  [propext, Classical.choice, Quot.sound]
+SelbergResults  Selberg.transferred_strict  [propext, Classical.choice, Quot.sound]
+SelbergResults  Selberg.prime_and_sequence  [propext, Classical.choice, Quot.sound]
+SelbergResults  Selberg.transferred_gap  [propext, Classical.choice, Quot.sound]
+SelbergResults  Selberg.forward_transfer  [propext, Classical.choice, Quot.sound]
+SelbergResults  Fill.Surface.B_unbounded  [propext, Classical.choice, Quot.sound]
+SquarePairBase  Fill.Surface.Rankin.SquarePair.inverse_pair  [propext, Classical.choice, Quot.sound]
+SquarePairBase  Fill.Surface.Rankin.SquarePair.kernel_pair  [propext, Classical.choice, Quot.sound]
+SquarePairBase  Fill.Surface.Rankin.SquarePair.retention.eq_1  [propext, Classical.choice, Quot.sound]
+SquarePairBase  Fill.Surface.Rankin.SquarePair.kernel_len  [propext, Classical.choice, Quot.sound]
+SquarePairBase  Fill.Surface.Rankin.SquarePair.total_pair  [propext, Classical.choice, Quot.sound]
+SquarePairBase  Fill.Surface.Rankin.SquarePair.retention_le_one  [propext, Classical.choice, Quot.sound]
+SquarePairBase  Fill.Surface.Rankin.SquarePair.len.eq_1  [propext, Classical.choice, Quot.sound]
+SquarePairBase  Fill.Surface.Rankin.SquarePair.len_pos  [propext, Classical.choice, Quot.sound]
+SquarePairBase  Fill.Surface.Rankin.SquarePair.len_pair  [propext, Classical.choice, Quot.sound]
+SquarePairBase  Fill.Surface.Rankin.SquarePair.rotate.eq_1  [propext]
+SquarePair  Fill.Surface.Rankin.SquarePair.axis_value  [propext, Classical.choice, Quot.sound]
+SquarePair  Fill.Surface.Rankin.SquarePair.total_sum  [propext, Classical.choice, Quot.sound]
+SquarePair  Fill.Surface.Rankin.SquarePair.comparison  [propext, Classical.choice, Quot.sound]
+SquarePair  Fill.Surface.Rankin.square_far  [propext, Classical.choice, Quot.sound]
+SquarePair  Fill.Surface.Rankin.SquarePair.axis_sum  [propext, Classical.choice, Quot.sound]
+SquarePair  Fill.Surface.Rankin.SquarePair.axis_unit  [propext, Classical.choice, Quot.sound]
+SquarePair  Fill.Surface.Rankin.SquarePair.axis.eq_1  [propext, Quot.sound]
+SquarePair  Fill.Surface.Rankin.SquarePair.axis_bound  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.SquareShell.card_box  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.SquareShell.shell_bound  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.SquareShell.corners.eq_1  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.SquareShell.shell.eq_1  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.SquareShell.box_mono  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.SquareShell.box_contains  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.SquareShell.kernel_I  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.SquareShell.card_shell  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.SquareShell.corners_subset  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.SquareShell.card_corners  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.SquareShell.box.eq_1  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.SquareShell.kernel_le  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.fourth.eq_1  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.SquareShell.kernel_corner  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.SquareShell.mem_box  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.SquareShell.mem_corners  [propext, Classical.choice, Quot.sound]
+SquareSumShell  Fill.Surface.Rankin.SquareShell.box_bound  [propext, Classical.choice, Quot.sound]
+SquareSum  Fill.Surface.Rankin.SquareShell.weighted_bound  [propext, Classical.choice, Quot.sound]
+SquareSum  Fill.Surface.Rankin.SquareShell.sum_bound  [propext, Classical.choice, Quot.sound]
+SquareSum  Fill.Surface.Rankin.square_upper_add  [propext, Classical.choice, Quot.sound]
+SquareSum  Fill.Surface.Rankin.square_upper  [propext, Classical.choice, Quot.sound]
+SquareSum  Fill.Surface.Rankin.SquareShell.fourth_tail  [propext, Classical.choice, Quot.sound]
+SquareSum  Fill.Surface.Rankin.SquareShell.fourth_sum  [propext, Classical.choice, Quot.sound]
+All local proofs checked, 2192 theorem declarations (1493 named) from 192 modules
+  exit 0, 11.86 s
+Compilation PASS after 36.94s
+replay confirmed Maass
+replay confirmed Hecke
+replay confirmed Triangles
+replay confirmed CuspTransfer
+replay confirmed Dilation
+replay confirmed InterfaceCusp
+replay confirmed InterfaceCore
+replay confirmed InterfaceHecke
+replay confirmed TraceCosets
+replay confirmed Diamonds
+replay confirmed TraceAdd
+replay confirmed FrickeBase
+replay confirmed TraceAction
+replay confirmed Interface
+replay confirmed CommutingBase
+replay confirmed CommutingSums
+replay confirmed FrickeAction
+replay confirmed SlashRows
+replay confirmed SlashBranches
+replay confirmed Commuting
+replay confirmed SlashLaplace
+replay confirmed Fricke
+replay confirmed SlashPull
+replay confirmed LocalArithmetic
+replay confirmed SlashBase
+replay confirmed Geometry
+replay confirmed PrimeGenus
+replay confirmed Displacement
+replay confirmed AOrderPacking
+replay confirmed LargeTrace
+replay confirmed AOrderReal
+replay confirmed AOrderLocal
+replay confirmed AOrder
+replay confirmed AOrderDiscrete
+replay confirmed AOrderAlgebra
+replay confirmed AOrderColours
+replay confirmed TraceEndpoint
+replay confirmed Weyl
+replay confirmed ABridge
+replay confirmed AOrderConic
+replay confirmed AOrderTrace
+replay confirmed AOrderCompact
+replay confirmed AOrderUnits
+replay confirmed AOrderIntegral
+replay confirmed AOrderDeterminant
+replay confirmed AOrderSplitting
+replay confirmed AOrderMaximal
+replay confirmed AOrderHilbert
+replay confirmed AOrderPrimitive
+replay confirmed AOrderExistence
+replay confirmed AOrderOdd
+replay confirmed Profile
+replay confirmed Barrier
+replay confirmed Jets
+replay confirmed AOrderRamified
+replay confirmed Comparison
+replay confirmed CuspGeometry
+replay confirmed Kernel
+replay confirmed Smooth
+replay confirmed SeriesData
+replay confirmed Variational
+replay confirmed Lattice
+replay confirmed MetricBounds
+replay confirmed Orbit
+replay confirmed Coordinates
+replay confirmed Signs
+replay confirmed Invariance
+replay confirmed Convergence
+replay confirmed Primitive
+replay confirmed Disk
+replay confirmed Gauge
+replay confirmed Densities
+replay confirmed Orbifold
+replay confirmed Infimum
+replay confirmed TheoremB
+replay confirmed Sharp
+replay confirmed Tiles
+replay confirmed Forms
+replay confirmed Consequences
+replay confirmed Area
+replay confirmed Step
+replay confirmed AtlasDisk
+replay confirmed Atlas
+replay confirmed AtlasEquivariance
+replay confirmed AtCusps
+replay confirmed CurvatureLocal
+replay confirmed AtlasFilling
+replay confirmed Curvature
+replay confirmed FiniteCuspTransport
+replay confirmed TwistedRegular
+replay confirmed TwistedFinite
+replay confirmed FiniteCuspTail
+replay confirmed FiniteCuspBase
+replay confirmed InteriorLines
+replay confirmed InteriorDisk
+replay confirmed InteriorMaximum
+replay confirmed Interior
+replay confirmed SplitBranch
+replay confirmed TwistedCusps
+replay confirmed SlashOperators
+replay confirmed SplitDefs
+replay confirmed SlashMixed
+replay confirmed SlashPerm
+replay confirmed SlashWeight
+replay confirmed TwistedAction
+replay confirmed TwistedHecke
+replay confirmed FiniteCusp
+replay confirmed DomainIndex
+replay confirmed DomainBoundary
+replay confirmed TwistedFormula
+replay confirmed DomainEnergy
+replay confirmed Gradient
+replay confirmed Domain
+replay confirmed NonemptyTest
+replay confirmed CuspEdgeGradient
+replay confirmed CuspEdgeMoments
+replay confirmed CuspEdgeBound
+replay confirmed CuspEdge
+replay confirmed Filling
+replay confirmed LocalHecke
+replay confirmed ModularIndexLift
+replay confirmed Plancherel
+replay confirmed ModularIndexCount
+replay confirmed ModularIndex
+replay confirmed GenusGrowthBase
+replay confirmed GenusGrowthIntegral
+replay confirmed RankinRows
+replay confirmed CuspEdgeHeight
+replay confirmed RankinTriangle
+replay confirmed RankinArithmetic
+replay confirmed RankinRecurrence
+replay confirmed RankinPrimes
+replay confirmed RankinFactors
+replay confirmed RankinValue
+replay confirmed RankinOrbit
+replay confirmed RankinMinimum
+replay confirmed RankinConsequences
+replay confirmed RankinCount
+replay confirmed CuspsIndexWidth
+replay confirmed GenusGrowth
+replay confirmed CuspsIndexScaling
+replay confirmed CuspsIndexFree
+replay confirmed DomainGap
+replay confirmed DomainVolume
+replay confirmed DomainQuotient
+replay confirmed CuspsIndex
+replay confirmed Completion
+replay confirmed WeakSpectrum
+replay confirmed DomainCuspDeriv
+replay confirmed DomainMass
+replay confirmed ClosedBounds
+replay confirmed Rellich
+replay confirmed HexOrbit
+replay confirmed HilbertPrime
+replay confirmed HilbertConstruction
+replay confirmed QTwo
+replay confirmed CuspsIndexOrbits
+replay confirmed L3Digits
+replay confirmed UniformCoverLift
+replay confirmed UniformCoverMaps
+replay confirmed UniformCoverChart
+replay confirmed UniformCover
+replay confirmed UniformCoverIntrinsic
+replay confirmed SobolevGraphData
+replay confirmed SobolevGraphClosure
+replay confirmed PrincipalMetric
+replay confirmed SobolevGraphLinear
+replay confirmed PrincipalResults
+replay confirmed SobolevGraph
+replay confirmed OrthogonalTraceArea
+replay confirmed OrthogonalTracePair
+replay confirmed OrthogonalTraceKernel
+replay confirmed OrthogonalTraceCusp
+replay confirmed OrthogonalTrace
+replay confirmed SystoleCover
+replay confirmed SystoleMetric
+replay confirmed SystoleGeodesic
+replay confirmed SystoleLoops
+replay confirmed SystoleAttainment
+replay confirmed SystoleMinimum
+replay confirmed TrivialLevel
+replay confirmed SystoleTrace
+replay confirmed SystoleProduct
+replay confirmed SystoleSequence
+replay confirmed SystolePaper
+replay confirmed PrimeResults
+replay confirmed SquarePairBase
+replay confirmed SquarePair
+replay confirmed SquareSumShell
+replay confirmed SquareSum
+replaying MetricLimit
+  exit 0, 15.98 s
+replay confirmed MetricLimit
+replaying SelbergResults
+  exit 0, 16.20 s
+replay confirmed SelbergResults
+Kernel replay PASS 192 local modules
+Done after 53.24s

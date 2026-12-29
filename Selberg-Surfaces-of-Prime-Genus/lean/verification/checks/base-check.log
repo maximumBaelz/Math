@@ -1,0 +1,147 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+  exit 0, 0.08 s
+Checking 44 modules under tmp/proof-check
+Profile 6f3139357e30684585ade2457e8ca1d99a03fd01330c84e3700ac0198328ec84
+  exit 0, 22.14 s
+Barrier 70789eeb1af02a72aa7215c275dec046a64bb4c85a85b9dd4e7e55d39ed69136
+  exit 0, 21.12 s
+Jets e98a85698dab4651b9679f983832712c245130b438cddf20c6e6116eb44a32c0
+  exit 0, 17.99 s
+Comparison 450889d0bdeef26dd4029d655a5026b090383ae8430f940cb47e264c477ac55f
+  exit 0, 19.75 s
+SeriesData e09566e2938269f08f0892b404cd914619d39a520f90daeb52574ad82a2629ff
+  exit 0, 15.86 s
+CuspGeometry ddc10ed9eabf1e0a8b04aa17db479d6483c46e711a4c8a822d94480247ebd54c
+  exit 0, 13.31 s
+Kernel 08d776489e8d16ee2fc0798a91787e61dc4fdb640ca8e62c66584d13b2e3cf95
+  exit 0, 14.36 s
+Smooth 6f70d138ef99b0887e6141a41f1033997f8cbb356ea34dca9b80b04dbab081b9
+  exit 0, 11.38 s
+Orbit 116bfad576e7b2e6f73439b8340c54ff5da31ebf13a97323205ce70bf73f93e7
+  exit 0, 12.67 s
+Variational 934ed2303f293105c609c5698758f3a14d27817858724276b685e3aa6620f34d
+  exit 0, 14.08 s
+Lattice 31d791cd5a1a00f39b1baa4a68fa57be7d40b76994e45d35167967be7781ff83
+  exit 0, 13.05 s
+MetricBounds 94d822571ab7f1887e69c7a7b6cbbbb0c616c24b363f6ec88bdc23d5166adcb5
+  exit 0, 15.49 s
+Primitive 235c39ccba2106394eb85c936ff3aefbb87198738b18a9fb01444b440bcfd0f1
+  exit 0, 12.11 s
+Coordinates 0d58b9dae39d3f3eda0a90cfdf28aeca577a389a2fac95652405c5c37aad8e88
+  exit 0, 15.97 s
+Hecke 92964e21dec8b03a0a31ac65b5ab1687f68e3c533364a00e77725aeae7634be8
+  exit 0, 17.64 s
+Dilation 9e46ac423d9aa7163367c9490301a6b8d1c51e5092e26a5c1558beb9f1456e18
+  exit 0, 22.59 s
+Triangles a1814917f77679353728ee62a6ec7fe139dc9a4451cc07ff88187ce2eab2e40a
+  exit 0, 24.31 s
+CuspTransfer 4e40602bf4dfb72334b37fbd15d6797908e49dc184ccd41d22f50be45fec365d
+  exit 0, 21.00 s
+Signs cc7fa6060cbad5cab8d182c6756eee57d5ca8e5c083f17f8557a3ade9cd5d53b
+  exit 0, 20.31 s
+Invariance b9c7c77955ab7ffa2bb03b5369b092c12016578e7b4bec65a6097b6238fba10b
+  exit 0, 20.12 s
+Convergence 25f0606478a6e5974389133fd26dfd8ccc33e02a5380114f17efab86e26335ef
+  exit 0, 21.70 s
+Disk 33c2dd795e4cc81a1f6172ac393903c0faf09fd7d5444dd4729ef51d692a711c
+  exit 0, 19.88 s
+Orbifold 87fe21169a864eb4bf4de8c078ae0a62370e0f28d9ec0e84a5ad04f3932b134f
+  exit 0, 16.67 s
+Gauge 658233845886b4004d3936f293179630371f9c26d584604690305a06c697a720
+  exit 0, 13.19 s
+Densities d24e04775e6e6c7638876ae2fffb54b27220422329a8697c5c5b6845ccf88919
+  exit 0, 11.53 s
+Infimum 6de5a4e8356e969aea52c0924d113fa8e0988f8570138a2c4034142a6b3ec6ff
+  exit 0, 12.03 s
+Diamonds f83c04a46a581dbaed8eca654c525629f53e759496be6db45a77f53ef27f1a18
+  exit 0, 11.98 s
+Sharp 152b6aa779b94d09fa58b3ac269a6c5e66b479cb5ea254692d6afea4f6394459
+  exit 0, 11.19 s
+TheoremB a0e0484e82ab0fc76a65f0569cec0defe54e2652465becdafae6f973d73435f6
+  exit 0, 11.14 s
+Tiles 7c272c432e4ffecc768922a31f58a2da07fbc4afe41954027ff7be423fe77f9e
+  exit 0, 10.80 s
+Area 2bb7b78430ec2c87c6bf903dac7edb4a53090758ce2ce6d6039cebe2e6e329fa
+  exit 0, 12.53 s
+Forms 7e12b4adaf5deff9d2eb6276becbd01579e10bf1b4c27684e8bae18a21507801
+  exit 0, 12.34 s
+Consequences caae961a5996008f88cc9a6b03435142247b04a0d4396b5c136e01e55230d6ef
+  exit 0, 12.05 s
+Step e4038aa44400f76c6eb4027cac89c75e7cd87f269230d504e9421fdd844dae25
+  exit 0, 12.00 s
+Gradient 60ed3170ba0e4d411bd4845ca550bb9a5b7cff34388edca59cc27223d95d728c
+  exit 0, 12.58 s
+AtCusps 06e24851b92e7ab65d30da785742b41855b589882fc6b62d3783cdce79d8019d
+  exit 0, 12.16 s
+NonemptyTest 90a82d395603662971f4ed829a197199447fc107d1237bbcd4e98e993469fe1b
+  exit 0, 12.06 s
+Filling 08cb415a0071ab769ee99f69068524d39dc1185f0aef4c25a27dda1964d444cd
+  exit 0, 11.17 s
+LocalArithmetic b26f103edb3ff56d7838a32ce351ad8837cf0e2e0e44321560890dc49cd956db
+  exit 0, 10.05 s
+Maass 89a420073b4289332bdf512462dec81191c5a6c9d2e155154436e75a06d70f00
+  exit 0, 10.59 s
+Geometry c0843ca46b05ccacd3797ad15b8135056c0c63cbb1dd5115e664bc10c54f59fc
+  exit 0, 11.78 s
+PrimeGenus 87fd96a38b5699650a05474d341d743030a5c21178805393a81da47e4910e97f
+  exit 0, 11.80 s
+LargeTrace b8fc9a2e7625cc8e209d22127a97421cb315627fab1746cf6dc35523d51eecad
+  exit 0, 12.47 s
+Displacement b17fe66d475c40d12f6eb4360f9748b2c3bfa0dc2211d5b39269a535f44259ed
+  exit 0, 14.00 s
+Compilation PASS after 653.17s
+replaying SeriesData
+replaying Comparison
+replaying Jets
+replaying Barrier
+replaying Profile
+  exit 0, 68.92 s
+replaying Variational
+replaying Orbit
+replaying Smooth
+replaying Kernel
+replaying CuspGeometry
+  exit 0, 59.67 s
+replaying Hecke
+replaying Coordinates
+replaying Primitive
+replaying MetricBounds
+replaying Lattice
+  exit 0, 72.11 s
+replaying Invariance
+replaying Signs
+replaying CuspTransfer
+replaying Triangles
+replaying Dilation
+  exit 0, 80.48 s
+replaying Densities
+replaying Gauge
+replaying Orbifold
+replaying Disk
+replaying Convergence
+  exit 0, 134.27 s
+replaying Tiles
+replaying TheoremB
+replaying Sharp
+replaying Diamonds
+replaying Infimum
+  exit 0, 83.39 s
+replaying Gradient
+replaying Step
+replaying Consequences
+replaying Forms
+replaying Area
+  exit 0, 87.42 s
+replaying Maass
+replaying LocalArithmetic
+replaying Filling
+replaying NonemptyTest
+replaying AtCusps
+  exit 0, 102.64 s
+replaying Displacement
+replaying LargeTrace
+replaying PrimeGenus
+replaying Geometry
+  exit 0, 126.69 s
+Kernel replay PASS 44 local modules
+Done after 1468.81s

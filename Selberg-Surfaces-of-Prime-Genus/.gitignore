@@ -1,0 +1,8 @@
+/lean/tmp/
+/lean/.lake/
+/lean/*.olean*
+/lean/*.ilean
+/main.aux
+/main.log
+/main.out
+/main.pdf
