@@ -1,0 +1,2 @@
+'NumberFieldES.Lie.exists_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Lie.RationalModel.unique' depends on axioms: [propext, Classical.choice, Quot.sound]

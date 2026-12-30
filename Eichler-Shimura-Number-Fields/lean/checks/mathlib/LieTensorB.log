@@ -1,0 +1,2 @@
+'NumberFieldES.Lie.Rationalize.domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Lie.Rationalize.centreMap_central' depends on axioms: [propext, Classical.choice, Quot.sound]

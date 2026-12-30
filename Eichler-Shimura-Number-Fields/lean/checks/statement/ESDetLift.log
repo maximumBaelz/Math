@@ -1,0 +1,2 @@
+'NumberFieldES.TateAction.DetLift.weights' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.TateAction.DetLift.norm_twist' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'NumberFieldES.principal_of_reduction' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.local_alternatives' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

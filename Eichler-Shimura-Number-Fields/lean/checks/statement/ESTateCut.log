@@ -1,0 +1,2 @@
+'NumberFieldES.TateAction.cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.TateAction.cut_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]

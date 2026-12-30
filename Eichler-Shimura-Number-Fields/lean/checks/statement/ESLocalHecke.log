@@ -1,0 +1,4 @@
+'NumberFieldES.Wang.power_neighbourhood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Wang.local_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Wang.local_idele' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Wang.rec_character' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

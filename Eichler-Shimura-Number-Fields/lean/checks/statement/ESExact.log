@@ -1,0 +1,4 @@
+'NumberFieldES.ArithmeticData.exact_level' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.ArithmeticData.spherical' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.exact_arithmetic' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.real_place' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

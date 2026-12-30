@@ -1,0 +1,4 @@
+'GW.two_part_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GW.affine_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GW.cyclic_kernel_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GW.two_part' depends on axioms: [propext, Classical.choice, Quot.sound]

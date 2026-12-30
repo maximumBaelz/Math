@@ -1,0 +1,5 @@
+'NumberFieldES.GoodReduction.full_tate_exists' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.good_cofinite' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.potential_layer' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.finite_open_of_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.tate_images' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

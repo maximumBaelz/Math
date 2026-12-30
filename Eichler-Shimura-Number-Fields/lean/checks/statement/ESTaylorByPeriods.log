@@ -1,0 +1,4 @@
+'NumberFieldES.Taylor.PeriodTests.relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.cusp_from_periods' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.Matches.geometric_data' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.taylor_from_periods' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'NumberFieldES.all_potential' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.one_prime_local' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.no_finite_obstruction' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

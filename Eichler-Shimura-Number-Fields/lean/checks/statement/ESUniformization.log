@@ -1,0 +1,8 @@
+'NumberFieldES.Uniformization.SplitUniformization.toIntegral' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'NumberFieldES.Uniformization.SplitUniformization.potentiallyGood' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

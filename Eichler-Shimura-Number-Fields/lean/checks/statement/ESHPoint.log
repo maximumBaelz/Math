@@ -1,0 +1,3 @@
+'NumberFieldES.Cohomology.point_variety' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Cohomology.spec_subsingleton' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Cohomology.pull_through_point' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

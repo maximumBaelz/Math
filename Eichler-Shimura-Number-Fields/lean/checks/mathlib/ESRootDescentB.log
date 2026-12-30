@@ -1,0 +1,1 @@
+'NumberFieldES.Wang.descent_of_fixed_roots' depends on axioms: [propext, Classical.choice, Quot.sound]

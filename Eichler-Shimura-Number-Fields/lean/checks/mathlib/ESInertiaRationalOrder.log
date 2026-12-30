@@ -1,0 +1,3 @@
+'NumberFieldES.GoodReduction.primitive_on_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.rational_orders_on_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.card_dvd_twelve_on_block' depends on axioms: [propext, Classical.choice, Quot.sound]

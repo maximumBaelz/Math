@@ -1,0 +1,1 @@
+'NumberFieldES.schur_repeated' depends on axioms: [propext, Classical.choice, Quot.sound]

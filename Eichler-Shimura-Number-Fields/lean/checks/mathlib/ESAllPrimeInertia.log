@@ -1,0 +1,3 @@
+'NumberFieldES.GoodReduction.InertiaData.unramified_iff_all_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'NumberFieldES.Brauer.valuation_neg_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Brauer.cyclic_negative_unramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Brauer.ClassFieldInput.localTheory' depends on axioms: [propext, Classical.choice, Quot.sound]

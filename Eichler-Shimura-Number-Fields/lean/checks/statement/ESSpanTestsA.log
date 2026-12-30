@@ -1,0 +1,15 @@
+ESSpanTestsA.lean:88:0: warning: automatically included section variable(s) unused in theorem `NumberFieldES.TateAction.SquareRam.away`:
+  [NumberField ↥k]
+  [CharZero D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField ↥k] [CharZero D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ESSpanTestsA.lean:92:0: warning: automatically included section variable(s) unused in theorem `NumberFieldES.TateAction.SquareRam.of_padic`:
+  [NumberField ↥k]
+  [CharZero D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField ↥k] [CharZero D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'NumberFieldES.TateAction.by_two_squares' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

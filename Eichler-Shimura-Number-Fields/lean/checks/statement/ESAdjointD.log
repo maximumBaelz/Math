@@ -1,0 +1,4 @@
+'NumberFieldES.Projective.scalar_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Projective.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.TateAction.by_adjoint_trace' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.TateAction.finite_remaining' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

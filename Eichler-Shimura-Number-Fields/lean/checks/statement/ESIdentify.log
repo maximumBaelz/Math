@@ -1,0 +1,2 @@
+'NumberFieldES.Upstream.Linked.good_iff_motivic' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.of_fixed_fibre' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'NumberFieldES.Conductor.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Conductor.inertia_formula' depends on axioms: [propext, Classical.choice, Quot.sound]

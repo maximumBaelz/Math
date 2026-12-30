@@ -1,0 +1,1 @@
+'NumberFieldES.Lie.Lattice.exists_of_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]

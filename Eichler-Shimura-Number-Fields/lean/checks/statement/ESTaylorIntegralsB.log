@@ -1,0 +1,3 @@
+'NumberFieldES.Taylor.constant_zero' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.CoefficientLaws.cusp' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.cusp_from_integrals' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

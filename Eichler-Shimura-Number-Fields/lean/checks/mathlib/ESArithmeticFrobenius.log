@@ -1,0 +1,4 @@
+'NumberFieldES.Frobenius.inertiaEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Frobenius.exists_at_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Frobenius.exists_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Frobenius.exists_at_pull' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'NumberFieldES.Taylor.Ends.transfer_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.Ends.pull_chain' depends on axioms: [propext, Classical.choice, Quot.sound]

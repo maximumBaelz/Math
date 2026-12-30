@@ -1,0 +1,3 @@
+'NumberFieldES.Taylor.compact_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.newvectors_from_dictionary' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.cuspData_of_vectors' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

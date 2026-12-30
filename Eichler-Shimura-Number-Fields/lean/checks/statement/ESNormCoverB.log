@@ -1,0 +1,2 @@
+'NumberFieldES.TateAction.comm_of_norms' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.TateAction.by_norms' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

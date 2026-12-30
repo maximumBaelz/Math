@@ -1,0 +1,3 @@
+'NumberFieldES.Lie.group_on_closed_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Lie.geometric_integrality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Lie.toImage_dominant' depends on axioms: [propext, Classical.choice, Quot.sound]

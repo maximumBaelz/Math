@@ -1,0 +1,2 @@
+'NumberFieldES.Wang.separate_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Wang.wang_of_finite_classes' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

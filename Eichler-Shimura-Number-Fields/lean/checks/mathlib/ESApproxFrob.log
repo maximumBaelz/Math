@@ -1,0 +1,1 @@
+'NumberFieldES.GoodReduction.approx_frob' depends on axioms: [propext, Classical.choice, Quot.sound]

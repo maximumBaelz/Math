@@ -1,0 +1,8 @@
+'NumberFieldES.GoodReduction.GeometricPlace.exponent_from_block' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'NumberFieldES.GoodReduction.GeometricPlace.bad_place_from_block' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

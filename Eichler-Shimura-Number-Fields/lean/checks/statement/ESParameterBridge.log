@@ -1,0 +1,11 @@
+'NumberFieldES.Frobenius.align_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Conductor.onto_inertiaMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.GeometricPlace.aligned_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.GeometricPlace.dual_matrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.GeometricPlace.matrix_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.GeometricPlace.parameter_of_attached' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NumberFieldES.GoodReduction.GeometricPlace.parameter_of_same_inertia' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

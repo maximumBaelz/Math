@@ -1,0 +1,9 @@
+'WeilDeligneTheory.ptV' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.GeometricPlace.form_tame_bad_two' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'NumberFieldES.GoodReduction.GeometricPlace.form_large_prime_bad_two' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

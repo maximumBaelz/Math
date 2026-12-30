@@ -1,0 +1,2 @@
+'NumberFieldES.Taylor.ExteriorOps.weightedTrace_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.ExteriorOps.newton' depends on axioms: [propext, Classical.choice, Quot.sound]

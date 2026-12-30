@@ -1,0 +1,4 @@
+'ESFrobenius.arithmetic_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ESFrobenius.profinite_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ESFrobenius.section_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ESFrobenius.local_group_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]

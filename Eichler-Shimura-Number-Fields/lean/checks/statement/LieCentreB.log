@@ -1,0 +1,2 @@
+'NumberFieldES.Lie.Lattice.phiQ_emb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Lie.Lattice.flat_center' depends on axioms: [propext, Classical.choice, Quot.sound]

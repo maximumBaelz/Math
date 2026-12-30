@@ -1,0 +1,1 @@
+'NumberFieldES.Taylor.abelian_traces' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'NumberFieldES.Taylor.Ends.ComplexMap.map_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.Ends.ComplexMap.germs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.Ends.ComplexMap.Realization.lift' depends on axioms: [propext, Classical.choice, Quot.sound]

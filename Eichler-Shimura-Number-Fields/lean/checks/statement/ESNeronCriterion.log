@@ -1,0 +1,3 @@
+'NumberFieldES.GoodReduction.good_iff_absolute' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.good_iff_tate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.good_iff_common' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

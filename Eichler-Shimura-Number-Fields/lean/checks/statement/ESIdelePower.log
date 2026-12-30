@@ -1,0 +1,2 @@
+'NumberFieldES.Wang.eval_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Wang.idele_extension' depends on axioms: [propext, Classical.choice, Quot.sound]

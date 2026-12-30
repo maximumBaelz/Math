@@ -1,0 +1,2 @@
+'NumberFieldES.Conductor.ExactIdeal.bad_iff_dvd' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Conductor.ExactIdeal.sph_iff_of_dict' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

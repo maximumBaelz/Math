@@ -2,7 +2,7 @@
 
 **Minfeng Wu** · Research draft · 30 December 2026
 
-[Read the paper](pdf/Eichler-Shimura-Number-Fields.pdf) · [LaTeX source](main.tex) · [Download the Lean companion](Eichler-Shimura-Lean-v3.zip) · [Checksums](SHA256SUMS)
+[Read the paper](pdf/Eichler-Shimura-Number-Fields.pdf) · [LaTeX source](main.tex) · [Download the Lean companion](Eichler-Shimura-Lean-v3.zip) · [Browse Lean](lean/README.md) · [Verification report in Chinese](lean/REPORT.md) · [Checksums](SHA256SUMS)
 
 The paper studies weight-two cuspidal representations of GL(2) over number fields. Theorem 1 deduces the abelian variety alternatives from the correspondence in [gln at revision 2e2c0bfdd88e](https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474). It identifies the coefficient field, conductor and finite Euler factors. Theorem 3 gives a separate local argument for quaternionic multiplication under its stated hypotheses. Sections 7 and 8 treat Taylor's formulation in ordinary cohomology.
 
@@ -12,7 +12,7 @@ The manuscript presents proposed proofs for mathematical review. Its arithmetic 
 
 ## Lean companion
 
-The third edition extends the checks described in Section 9 of the paper. The archive contains the source, the verification scripts, the check logs and a statement-by-statement report. The main arithmetic result is `NumberFieldES.number_fields`. The stronger `NumberFieldES.arithmetic_and_reduction` takes the cyclic norm and Rosati theorems as explicit inputs.
+The third edition extends the checks described in Section 9 of the paper. The archive contains the source, the verification scripts, the check logs and a statement-by-statement report. The main arithmetic result is [`NumberFieldES.number_fields`](lean/ESNumberFields.lean). The stronger [`NumberFieldES.arithmetic_and_reduction`](lean/ESArithmeticReduction.lean) takes the cyclic norm and Rosati theorems as explicit inputs.
 
 | Check | Result |
 | --- | --- |
@@ -21,6 +21,8 @@ The third edition extends the checks described in Section 9 of the paper. The ar
 | Independent Lean and Mathlib run | 91 of the 317 files passed without gln |
 
 The audits found no new local axioms or direct proof placeholders. Of 3,245 theorem declarations, including generated auxiliaries, 666 inherit `sorryAx` through the external statement export. The three optional adapters under `full-gln` require a full gln proof build. They are excluded from the counts. The paper and formalization are open for review.
+
+The [local embedding tests](lean/supplement/ESLocalDegreeOne.lean) and the [global deduction from local Tate data](lean/supplement/ESGlobalOfLocal.lean) are in the supplement. See the [main audit](lean/checks/statement.json), [supplementary audit](lean/checks/supplement.json) and [dependency table](lean/checks/theorems.tsv) for details. The files under `lean/` match the contents of `ESLean/` in the archive byte for byte.
 
 ## Building the paper
 

@@ -1,0 +1,3 @@
+'NumberFieldES.not_extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.geometric_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.by_trace' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

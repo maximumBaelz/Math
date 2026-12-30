@@ -1,0 +1,2 @@
+'NumberFieldES.Definite.no_hamilton_trivial' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Definite.no_hamilton_of_parallel' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

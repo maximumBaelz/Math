@@ -1,0 +1,2 @@
+'NumberFieldES.Taylor.close_count' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.taylor' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

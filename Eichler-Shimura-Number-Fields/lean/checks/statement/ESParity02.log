@@ -1,0 +1,2 @@
+'NumberFieldES.Conductor.parity_of_constituent' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Conductor.even_at' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

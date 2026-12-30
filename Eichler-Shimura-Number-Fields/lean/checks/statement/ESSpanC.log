@@ -1,0 +1,9 @@
+ESSpanC.lean:194:68: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.smul_apply, Matrix.one_apply_eq, smul_eq_mul] at htA
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'NumberFieldES.TateAction.Span.split_singular' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.TateAction.Span.split_trace' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

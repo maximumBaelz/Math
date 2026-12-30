@@ -1,0 +1,4 @@
+'NumberFieldES.Ramification.frob_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.tame_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.weil_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.weil_commute' depends on axioms: [propext, Classical.choice, Quot.sound]

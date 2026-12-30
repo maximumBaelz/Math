@@ -1,0 +1,6 @@
+'NumberFieldES.Wang.grunwald_wang' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.corollary5_from_powers' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.corollary5_rational_from_powers' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

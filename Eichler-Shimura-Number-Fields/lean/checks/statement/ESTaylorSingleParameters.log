@@ -1,0 +1,4 @@
+'NumberFieldES.Taylor.hecke_uniformizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.constant_zero_single' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.CoefficientModel.scalarFrame' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.taylor_from_single_parameters' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

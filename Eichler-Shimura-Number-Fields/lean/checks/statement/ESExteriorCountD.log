@@ -1,0 +1,7 @@
+'NumberFieldES.Taylor.points_from_traces' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.euler_eval' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'AbelianMotives.ClassicalResults₂.WeightOneSystems.Exist' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'NumberFieldES.Lie.Power.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]

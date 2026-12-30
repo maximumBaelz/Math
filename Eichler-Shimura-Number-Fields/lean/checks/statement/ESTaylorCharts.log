@@ -1,0 +1,2 @@
+'NumberFieldES.Taylor.RayGenerator.prime_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.cusp_from_charts' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

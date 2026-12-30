@@ -1,0 +1,2 @@
+'NumberFieldES.Taylor.Ends.convolution_of_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.Ends.fixed_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]

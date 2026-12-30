@@ -1,0 +1,3 @@
+'NumberFieldES.PhiDescent.square_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.PhiDescent.finite_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.PhiDescent.period_of_det' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

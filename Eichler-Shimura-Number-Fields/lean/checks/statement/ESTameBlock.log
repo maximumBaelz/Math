@@ -1,0 +1,8 @@
+'NumberFieldES.GoodReduction.GeometricPlace.no_invariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.GeometricPlace.inertia_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.GeometricPlace.tame_bad_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.GeometricPlace.prime_at_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.GeometricPlace.tame_at_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.GeometricPlace.large_prime_at_place' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

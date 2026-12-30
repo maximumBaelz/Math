@@ -1,0 +1,4 @@
+'NumberFieldES.Block.comparison_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.isomorphism_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.explicit_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.Fibre.theorem3_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]

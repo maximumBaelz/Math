@@ -1,0 +1,2 @@
+'NumberFieldES.Block.Fibre.exclude_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.Fibre.wild_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]

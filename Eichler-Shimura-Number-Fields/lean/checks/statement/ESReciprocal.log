@@ -1,0 +1,3 @@
+'NumberFieldES.fixed_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.hecke_reciprocal' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.full_spherical' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

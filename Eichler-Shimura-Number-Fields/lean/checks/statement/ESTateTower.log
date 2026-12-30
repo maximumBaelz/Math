@@ -1,0 +1,2 @@
+'NumberFieldES.GoodReduction.base_points_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.tate_kernel_tower' depends on axioms: [propext, Classical.choice, Quot.sound]

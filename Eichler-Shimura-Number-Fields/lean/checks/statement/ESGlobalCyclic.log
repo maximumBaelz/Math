@@ -1,0 +1,4 @@
+'NumberFieldES.rational_from_local' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.cyclic_parameters' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.cyclic_from_local' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.two_characteristics' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

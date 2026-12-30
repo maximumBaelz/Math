@@ -1,0 +1,8 @@
+Project03.lean:97:0: warning: automatically included section variable(s) unused in theorem `NumberFieldES.Block.faithful_from_full`:
+  [IsScalarTower ℚ Ω V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsScalarTower ℚ Ω V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'NumberFieldES.Block.single_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.faithful_from_full' depends on axioms: [propext, Classical.choice, Quot.sound]

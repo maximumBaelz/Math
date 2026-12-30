@@ -1,0 +1,8 @@
+'NumberFieldES.Potential.inertia_power_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Potential.zero_of_compatible' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Potential.trivial_constituent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Potential.constituent_inertia_of_clauses' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'NumberFieldES.Potential.constituent_inertia' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

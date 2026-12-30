@@ -1,0 +1,3 @@
+'NumberFieldES.strengthened' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.from_witnesses' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.unit_conductor' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'NumberFieldES.Taylor.sat_of_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.cusp_of_Sat' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.cusp_of_adelic' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

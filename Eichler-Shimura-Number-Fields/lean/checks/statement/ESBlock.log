@@ -1,0 +1,8 @@
+ESBlock.lean:18:73: warning: This simp argument is unused:
+  ite_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [δ, Pi.smul_apply, Finset.sum_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'NumberFieldES.Definite.mk_block' depends on axioms: [propext, Classical.choice, Quot.sound]

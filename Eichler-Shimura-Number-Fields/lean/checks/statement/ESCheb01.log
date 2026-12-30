@@ -1,0 +1,2 @@
+'ESDeter.finite_chebotarev_from_joint' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ESDeter.finite_chebotarev' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

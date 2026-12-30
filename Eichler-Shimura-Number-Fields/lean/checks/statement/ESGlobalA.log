@@ -1,0 +1,4 @@
+'NumberFieldES.realize_algebra' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.theorem_one_algebra' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.MatchedData.real_centre' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.GeometricInputs.reduction' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

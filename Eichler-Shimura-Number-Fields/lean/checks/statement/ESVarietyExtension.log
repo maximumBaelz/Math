@@ -1,0 +1,11 @@
+'NumberFieldES.GoodReduction.reduction_from_tate_images' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'NumberFieldES.GoodReduction.corollary5_for_variety' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.corollary5_for_rational_centre' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'NumberFieldES.GoodReduction.exists_base_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.all_base_changes' depends on axioms: [propext, Classical.choice, Quot.sound]

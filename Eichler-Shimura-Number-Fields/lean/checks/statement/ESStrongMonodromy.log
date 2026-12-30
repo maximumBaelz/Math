@@ -1,0 +1,4 @@
+'NumberFieldES.TateAction.strong_companion_from' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.TateAction.base_cuspidal_from' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.TateAction.restriction_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.TateAction.irreducible_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]

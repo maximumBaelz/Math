@@ -1,0 +1,4 @@
+'NumberFieldES.field_alternative' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.splitting_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.odd_degree' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.embeds_centre' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

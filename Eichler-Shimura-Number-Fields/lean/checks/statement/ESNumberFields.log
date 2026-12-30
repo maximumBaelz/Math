@@ -1,0 +1,3 @@
+'NumberFieldES.potential_everywhere' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.from_ramification' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.number_fields' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

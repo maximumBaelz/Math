@@ -1,0 +1,5 @@
+'NumberFieldES.Block.rationalQuaternion_division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.rationalQuaternion_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.RationalModel.isomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.RationalModel.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.comparison_rational' depends on axioms: [propext, Classical.choice, Quot.sound]

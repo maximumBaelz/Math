@@ -1,0 +1,1 @@
+'NumberFieldES.Wang.lift_outside' depends on axioms: [propext, Classical.choice, Quot.sound]

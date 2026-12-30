@@ -1,0 +1,2 @@
+'NumberFieldES.Ramification.tame_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.descend_character' depends on axioms: [propext, Classical.choice, Quot.sound]

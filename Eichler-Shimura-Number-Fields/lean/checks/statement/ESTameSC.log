@@ -1,0 +1,2 @@
+'NumberFieldES.Upstream.numerical_family' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Upstream.Linked.tame_SC_order' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

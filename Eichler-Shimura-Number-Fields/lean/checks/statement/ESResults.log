@@ -1,0 +1,4 @@
+'NumberFieldES.ArithmeticData.result' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.number_field' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.with_geometry' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.with_real_place' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

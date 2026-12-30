@@ -1,0 +1,6 @@
+'NumberFieldES.Definite.polarized_from_rosati' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Definite.no_hamilton_from_rosati' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Definite.potential_of_hamilton_from_rosati' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'NumberFieldES.Conductor.inertia_numerical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Conductor.comm_of_frob_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Conductor.numerical_comm_of_action' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

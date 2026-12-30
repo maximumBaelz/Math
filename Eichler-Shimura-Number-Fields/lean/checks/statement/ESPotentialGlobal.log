@@ -1,0 +1,2 @@
+'NumberFieldES.potential_from_gln_clauses' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.monodromy_alternative' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

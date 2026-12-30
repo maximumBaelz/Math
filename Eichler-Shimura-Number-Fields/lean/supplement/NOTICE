@@ -1,0 +1,13 @@
+This folder contains tests of the two supplementary statement interfaces.
+RosatiTypeCheck01.lean adapts excerpts from constantterm/gln at
+2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474, under the Apache License 2.0.
+The definitions are extracted, combined in one module, and followed by a
+local type conversion. See LICENSE-gln and ../full-gln/ESFullRosati.lean for
+the license and the corresponding upstream source identifiers.
+
+The original upstream tree is available at
+https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474
+
+The test uses both mathematical statements as arguments. It does not
+postulate either assertion as a new axiom. Do not load the extracted
+definitions together with the full proof modules.

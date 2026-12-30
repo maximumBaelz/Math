@@ -1,0 +1,3 @@
+'NumberFieldES.ramification_of_trivial' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.principal_or_residual' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.single_characteristic' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

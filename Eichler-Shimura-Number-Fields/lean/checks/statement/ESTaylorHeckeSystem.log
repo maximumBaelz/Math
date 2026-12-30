@@ -1,0 +1,3 @@
+'NumberFieldES.Taylor.RayGenerator.fixed_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.RayGenerator.full_packet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.RayGenerator.hecke_system' depends on axioms: [propext, Classical.choice, Quot.sound]

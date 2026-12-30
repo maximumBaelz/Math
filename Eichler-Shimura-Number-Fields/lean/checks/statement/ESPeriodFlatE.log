@@ -1,0 +1,5 @@
+ESPeriodFlatE.lean:145:70: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'NumberFieldES.Period.fixed_vector' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Period.nonidentity' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

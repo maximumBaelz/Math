@@ -1,0 +1,1 @@
+'NumberFieldES.Cohomology.smooth_and_proper' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'NumberFieldES.residual_comparison' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.bad_without_comparison' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.odd_exponents' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.index_one_of_two_odd' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

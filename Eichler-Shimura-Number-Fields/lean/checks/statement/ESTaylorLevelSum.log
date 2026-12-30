@@ -1,0 +1,1 @@
+'NumberFieldES.Taylor.taylor_from_level_sum' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'NumberFieldES.Taylor.vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.norm_nonneg_of_totally_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.parallel_of_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.taylor_cusp' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.taylor_arithmetic' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

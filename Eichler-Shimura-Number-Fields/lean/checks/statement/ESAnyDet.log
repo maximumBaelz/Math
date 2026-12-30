@@ -1,0 +1,4 @@
+'NumberFieldES.Conductor.numerical_weil' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Conductor.exp_nil_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Conductor.any_inertial_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Conductor.any_parameter' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

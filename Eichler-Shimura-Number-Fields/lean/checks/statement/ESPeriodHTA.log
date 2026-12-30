@@ -1,0 +1,1 @@
+'NumberFieldES.TateAction.good_of_hodge_det' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

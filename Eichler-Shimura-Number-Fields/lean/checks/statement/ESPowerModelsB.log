@@ -1,0 +1,2 @@
+'NumberFieldES.Lie.exists_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Lie.PowerModels.fibre' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'NumberFieldES.Block.Fibre.exclude_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.Fibre.wild_three_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.Fibre.theorem3_odd' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,791 @@
+MODULE Algebra 7 7 0
+MODULE ArbitraryES 31 27 11
+MODULE ESArithmeticFrobenius 19 16 0
+MODULE ESWildRamification 10 10 0
+MODULE Global08 49 44 6
+MODULE ESTameTwo 11 10 2
+MODULE ESArtinWeight 7 7 0
+MODULE ESFieldDescent 2 2 0
+MODULE ESUntwist 45 38 6
+MODULE ESPositiveConductor 10 10 5
+MODULE QBlock02 8 7 0
+MODULE ESWild02 10 10 0
+MODULE ESCyclotomic 4 4 0
+MODULE ESCyclicField 7 4 0
+MODULE ESCyclic 91 58 0
+MODULE ESInertialTrace 5 5 2
+MODULE Weil05 40 31 27
+MODULE ESReversing 9 9 0
+MODULE ESGeometry 61 56 0
+MODULE QCSA01 5 4 0
+MODULE QExtend01 14 11 0
+MODULE ESFrobenius 12 11 0
+MODULE ESLocalSplit 6 6 0
+MODULE ESProfiniteFrob 8 4 0
+MODULE ESFibre 43 25 0
+MODULE ESRealCyclotomic 7 7 0
+MODULE ESBrauer 102 51 0
+MODULE ESBrauerSymbol 13 10 0
+MODULE ESComparison 2 2 0
+MODULE LieActionB 41 23 0
+MODULE LieOrderB 28 15 0
+MODULE ESStage 12 2 0
+MODULE ESDeter04 31 25 5
+MODULE LieJetsA 19 14 0
+MODULE LieLiftD 36 28 0
+MODULE LieAlgebraE 11 10 0
+MODULE LieDownA 19 16 0
+MODULE LieRationalC 23 10 0
+MODULE LieSplitB 15 14 0
+MODULE LieFactorB 3 3 0
+MODULE Global01 22 15 3
+MODULE ESPointCount 17 16 5
+MODULE LieIntegralA 79 45 0
+MODULE LieTensorB 11 7 0
+MODULE LieCentreB 24 20 0
+MODULE LieConstructC 4 4 0
+MODULE ESGroupImage 6 6 0
+MODULE ESSimple 5 5 0
+MODULE LieModelB 4 3 0
+MODULE LieCocharA 38 21 0
+MODULE IntegralStageB 6 1 0
+MODULE ESReal02 5 5 3
+MODULE ESCC02 4 4 2
+MODULE ESCheb01 32 29 6
+MODULE ESGlobalA 24 15 6
+MODULE ESConductorIdeal 31 28 16
+MODULE ESClosure 2 2 0
+MODULE ESFrobeniusGln 2 2 0
+MODULE ESSmooth 4 4 0
+MODULE WDRead02 3 3 0
+MODULE ESMatrixInertia 6 6 0
+MODULE ESParity02 7 5 4
+MODULE ESPrimeTransport 2 2 0
+MODULE ESPotentialTate 11 10 4
+MODULE ESRestriction 4 4 3
+MODULE ESMain 21 13 11
+MODULE ESBadConductor 7 7 6
+MODULE ESCyclicBridge 75 35 0
+MODULE ESBadEuler 11 9 0
+MODULE ESTameBlock 12 11 0
+MODULE ESParameterBridge 20 19 0
+MODULE ESFormTame 2 2 2
+MODULE ESBadPlace 3 3 2
+MODULE ESBianchi 9 7 0
+MODULE ESClassField 62 28 0
+MODULE ESConductorSupport 5 5 5
+MODULE Project03 2 2 0
+MODULE ESRealizationA 45 24 0
+MODULE ESInputs02 16 5 4
+MODULE TaylorCohomology 159 75 15
+MODULE ESTaylorArithmetic 19 16 7
+MODULE ESNewvectors 4 4 3
+MODULE LiePowerC 28 14 0
+MODULE LieGeneralB 31 16 0
+MODULE LieEntriesA 11 9 0
+MODULE LieMatrixClearA 4 4 0
+MODULE LieMatricesB 9 7 0
+MODULE ESTaylor 18 17 0
+MODULE Power02 18 12 1
+MODULE ESTaylorFinal 1 1 1
+MODULE ESExact 5 4 4
+MODULE ESInertiaQuotient 20 13 0
+MODULE ESLocalField 8 7 0
+MODULE ESLocalTheorem 10 9 0
+MODULE ESRamified 20 19 0
+MODULE ESReciprocal 13 13 3
+MODULE ESResults 23 16 10
+MODULE ESRosati 92 55 0
+TOTAL 98 2012 1389 190
+DEPENDENCIES NumberFieldES.arbitrary_field 36 36 0 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.from_gln 36 58 22 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Lie.exists_model 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Lie.split_factor 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Block.Fibre.theorem3 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.local_alternatives 6 147 141 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Conductor.even_at 8 149 141 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.GoodReduction.GeometricPlace.bad_inverse_one 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.GoodReduction.InertiaData.corollary5_of_fibres 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Taylor.taylor_arithmetic 36 36 0 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Rosati.Polarization.det_eq_cyclotomic 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.theorem_one_algebra 36 36 0 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.arithmetic 0 153 153 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.monodromy 38 147 109 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.finite_places 2 157 155 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.theorem_one 6 157 151 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.eichler_shimura 2 157 155 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.CommonModel.specialize 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.ExternalGeometry.apply 4 5 1 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Block.Realization.fibre 0 0 0 [propext, Classical.choice, Quot.sound]
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.eig_one
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.factorPow_comp_completionLevel
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.instEtaleEh
+CARRIER NumberFieldES.Taylor.corollary_seven proof FontaineMazurTheory.Local.Parameters.AtEll.polynomialGaloisAction_twoPiI
+CARRIER NumberFieldES.Taylor.corollary_seven proof GeneralLinearForms.MainStatements₂.norm_pow_sub
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.instIsRightAdjointSheafEtaleSmallEtaleTopologyModuleCatSheafPushforwardContinuousBcE
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.fr_ιB
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.instAwayAinfWithCoefficientsCastRP
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.instFactNotIsUnitAlgClosureIntegersCastOfIsFractionRingOfCharPResidueField
+CARRIER NumberFieldES.Taylor.corollary_seven proof FontaineMazurTheory.Local.Periods.exists_twoPiI
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.ultraK
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.Good.mem
+CARRIER NumberFieldES.Taylor.corollary_seven proof FontaineMazurTheory.Local.Parameters.AtEll.instAwayBmaxTwoPiIBcris
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.sharp_kummerCocycle_pflat
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.G.jD_padicInt_bijective
+CARRIER NumberFieldES.Taylor.corollary_seven proof RamanujanSelberg.blk_mul
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.t_set
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.Z.associated_tBdRPlus_xi
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.continuousOn_log_kummerCocycle
+CARRIER NumberFieldES.Taylor.corollary_seven proof Results.cusp_forms_equiv_irreducible_representations
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.etaleBaseChange_map_fst
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.isInducing_cyclotomicPeriod_mul
+CARRIER NumberFieldES.Taylor.corollary_seven type AutomorphicRepresentationsGL.ev_update_ne
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.toDeRham_apply_Ainf
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.instIsDomainGaussNormCompletionRing
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.e_ext
+CARRIER NumberFieldES.Taylor.corollary_seven proof WittGaussValuation.gaussSup_add_mul
+CARRIER NumberFieldES.Taylor.corollary_seven proof MainClauses.ArithmeticGeometry.Joint.unitaryIsGroup
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.ker_σ
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.isDomain_tilt
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.exists_galoisAction_completion
+CARRIER NumberFieldES.Taylor.corollary_seven proof FontaineMazurTheory.Local.Parameters.AtEll.instIsScalarTowerPadicBmaxBcris
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.max
+CARRIER NumberFieldES.Taylor.corollary_seven proof WittGaussValuation.gaussSup_mul_le
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.eig_iff
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.isometry_gal
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.toDeRham_log_kummerCocycle_pflat
+CARRIER NumberFieldES.Taylor.corollary_seven proof FontaineMazurTheory.Local.Periods.instPerfectFieldResidueFieldPadicInt
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.shExt
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.drs
+CARRIER NumberFieldES.Taylor.corollary_seven type AutomorphicRepresentationsGL.ev_update_self
+CARRIER NumberFieldES.Taylor.corollary_seven proof FontaineMazurTheory.Local.Periods.fr_algebraMap
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.instIsUltrametricDistCompletedAlgebraicClosure
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.isUnit_p_gaussCompletion
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.shAb_aux
+CARRIER NumberFieldES.Taylor.corollary_seven proof IntermediateField.isScalarTower_of_isScalarTower
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.instCharZeroCompletedAlgebraicClosure
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.Z.ιp_i
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.instPreservesFiniteLimitsShPb
+CARRIER NumberFieldES.Taylor.corollary_seven proof ReciprocityAllWeights.EtaleCohomologyOfVarieties.X_mem
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.instIsLocalizationBdRpDeRhamSubmonoidBdR
+CARRIER NumberFieldES.Taylor.corollary_seven proof WittGaussValuation.gaussValuation_p
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.instIsAdicCompletePadicComplexIntegers₃SpanSingletonSetCast
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.norm_sharp_sub_one
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.compMap_of
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.instCompleteSpaceCompletedAlgebraicClosure
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.etaleBaseChange_isPullback
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.exists_deRhamPlusAction
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.good_σ
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.Plus.a_q
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.exists_pFlat₂
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.toDeRham_injective₂
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.instLinearShPb
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.instIsContinuousEtaleBcESmallEtaleTopology
+CARRIER NumberFieldES.Taylor.corollary_seven proof AutomorphicRepresentationsGL.instFactCharCusp
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.instFactNotIsUnitPadicComplexIntegers₃Cast
+CARRIER NumberFieldES.Taylor.corollary_seven type AutomorphicRepresentationsGL.instNonemptyRp
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.cM_alg
+CARRIER NumberFieldES.Taylor.corollary_seven proof SectionsAndComplements.Close.FunctorialLifts.topologicalRingMatrix
+CARRIER NumberFieldES.Taylor.corollary_seven proof Results.words
+CARRIER NumberFieldES.Taylor.corollary_seven proof WittGaussValuation.le_gaussSup_mul
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.W.isUnit_dD_xB
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.rad_mem
+CARRIER NumberFieldES.Taylor.corollary_seven proof QuaternionForms.PadicAbsoluteGaloisGroup.norm_apply
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.instIsActGalKAlgClosureIntegersCompletedAlgebraicClosure
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.W.tT_unit
+CARRIER NumberFieldES.Taylor.corollary_seven proof LocalCorrespondence.instNumberFieldF
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.p_ne_zero
+CARRIER NumberFieldES.Taylor.corollary_seven proof SymmetricPowerDeduction.GlobalParameters₂.instIsGaloisRatOm
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.exists_pow_mul_eq_of_frobenius_fixed
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.good_φ
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.instPreservesFiniteColimitsShPb
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.instAdditiveShPb
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.G.algClosureToBdRPlus_padicInt
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.cyclotomicPeriod_spec
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.tB_pow_dvd_of_eigenvector
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.pflat_ne_zero
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.instAdditiveShPush
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.instIsLocalizationAcrisMuMonBcris
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.eq_zero_of_lt
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.gen_σ
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.discreteAbsoluteValue_le_pow_iff
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.toDeRham_smul₂
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.ex_iota
+CARRIER NumberFieldES.Taylor.corollary_seven proof Results.weights_zero_one_iff_abelian_varieties
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.G.ex_alg
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.exists_toDeRham
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.exists_padicToTiltCompletion
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.Z.ex_ell
+CARRIER NumberFieldES.Taylor.corollary_seven type WeilDeligneTheory.Pt.instNumberFieldSubtypeQbMemFldK
+CARRIER NumberFieldES.Taylor.corollary_seven proof FontaineMazurTheory.Local.Periods.Range.chi_ne_zero
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.log_kummerCocycle_mul
+CARRIER NumberFieldES.Taylor.corollary_seven proof BaseChangeAndInduction.LocalBaseChange₃.instCharCusp
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.W.instAwayBmaxPlusWithCoefficientsTBBmaxInvertT
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.norm_σC
+CARRIER NumberFieldES.Taylor.corollary_seven type WeilDeligneTheory.isIrr_triv
+CARRIER NumberFieldES.Taylor.corollary_seven type WeilDeligneTheory.exists_over
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.instIsDomainFl
+CARRIER NumberFieldES.Taylor.corollary_seven proof WittGaussValuation.gaussSup_add_le
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.ainfExtension_algebraMap
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.exists_smul_eq_mul_tilt
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.instAwayAinfCastAinfP
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.continuous_galois_smul_tiltCompletion
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.coeff_tiltMap
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.exists_tiltCompletion_action
+CARRIER NumberFieldES.Taylor.corollary_seven proof ArtinAllFields.EF.MC.TupleDescent.DescentTheorem₂.unifGroup
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.completeK
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.e_w
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.toDeRham_frobenius_mem_Bcris
+CARRIER NumberFieldES.Taylor.corollary_seven type AutomorphicRepresentationsGL.ext_ev
+CARRIER NumberFieldES.Taylor.corollary_seven proof WittGaussValuation.gaussValuation_ne_zero
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.iP_mem_M0_of_mem_Acris0
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.exists_fr
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.exists_cyclotomicPeriod_associated
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.ainfExtension_algebraMap_of_good
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.exists_tiltValuation
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.kerP_le
+CARRIER NumberFieldES.Taylor.corollary_seven proof FontaineMazurTheory.Local.Parameters.AtEll.polynomialFrobenius_twoPiI
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.instIsAlgClosedCompletedAlgebraicClosure
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.fr_smul
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.eventually_eq_pow_mul_of_frobenius_fixed
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.G.coef_padicInt₂
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.mem_padicComplexInt_iff_norm_le_one₃
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.qp_coe_eq_zp
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.G.ex_t
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.wittVector_map_padicInt
+CARRIER NumberFieldES.Taylor.corollary_seven proof ArtinAllFields.EF.MC.TupleDescent.DescentTheorem₂.topRing
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.smul_sharp_pFlat₂
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.W.tBdRPlus_associated_xi
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.instLinearShPush
+CARRIER NumberFieldES.Taylor.corollary_seven proof ArchimedeanLanglandsParameter.W_le
+CARRIER NumberFieldES.Taylor.corollary_seven proof FontaineMazurTheory.Local.Parameters.AtEll.isUnit_incl
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.exists_theta
+CARRIER NumberFieldES.Taylor.corollary_seven proof Results.riemann_hypothesis_automorphic_and_sato_tate
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.isC
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.smul_ιb
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.eigenvector_teichmullerLog
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.instPreservesFiniteLimitsShPush
+CARRIER NumberFieldES.Taylor.corollary_seven proof PeriodRingTheory.instAwayWittVectorCastB0
+CARRIER NumberFieldES.Taylor.corollary_seven proof EtaleCohomologyTheory.instPreservesFiniteLimitsEtaleBcE
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.G.thetaBdR_padicInt
+CARRIER NumberFieldES.Taylor.corollary_seven proof FontaineMazurTheory.charP_residueField_padicInt
+CARRIER NumberFieldES.Taylor.corollary_seven proof PadicHodge.G.D_unit
+DEPENDENCIES NumberFieldES.Taylor.corollary_seven 7 153 146 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Taylor.Matches.arithmetic_data 36 36 0 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Taylor.powers 36 36 0 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Conductor.potential_bad 7 154 147 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Conductor.index_two_bad 7 154 147 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Conductor.index_one_of_exceptional_exponent 0 154 154 [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+DEPENDENCIES NumberFieldES.Conductor.index_two_large_prime 0 154 154 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Conductor.positive_two 7 143 136 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Conductor.ExactIdeal.variety_eq_power 36 36 0 [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+DEPENDENCIES NumberFieldES.Lie.Power.comparison 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Lie.Power.model 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.GoodReduction.GeometricPlace.parameter_of_attached 0 0 0 [propext,
+ Classical.choice,
+ Quot.sound]
+DEPENDENCIES NumberFieldES.GoodReduction.GeometricPlace.bad_place_from_block 7 143 136 [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+DEPENDENCIES NumberFieldES.BianchiLevel.bianchi_level 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Potential.constituent_inertia 0 147 147 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.lift_all 2 143 141 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.TaylorFactor.pointCount 4 4 0 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Brauer.ClassFieldInput.localTheory 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES ESDeter.finite_chebotarev 0 66 66 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Block.Fibre.inertia_obstruction 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Block.Fibre.frobenius_obstruction 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Block.Fibre.ramified_non_split_forall 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.GoodReduction.InertiaData.rational_of_fibres 0 0 0 [propext, Classical.choice, Quot.sound]
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.eig_one
+CARRIER NumberFieldES.number_field proof PadicHodge.factorPow_comp_completionLevel
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.instEtaleEh
+CARRIER NumberFieldES.number_field proof FontaineMazurTheory.Local.Parameters.AtEll.polynomialGaloisAction_twoPiI
+CARRIER NumberFieldES.number_field proof GeneralLinearForms.MainStatements₂.norm_pow_sub
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.instIsRightAdjointSheafEtaleSmallEtaleTopologyModuleCatSheafPushforwardContinuousBcE
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.fr_ιB
+CARRIER NumberFieldES.number_field proof PadicHodge.instAwayAinfWithCoefficientsCastRP
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.instFactNotIsUnitAlgClosureIntegersCastOfIsFractionRingOfCharPResidueField
+CARRIER NumberFieldES.number_field proof FontaineMazurTheory.Local.Periods.exists_twoPiI
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.ultraK
+CARRIER NumberFieldES.number_field proof PadicHodge.Good.mem
+CARRIER NumberFieldES.number_field proof FontaineMazurTheory.Local.Parameters.AtEll.instAwayBmaxTwoPiIBcris
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.sharp_kummerCocycle_pflat
+CARRIER NumberFieldES.number_field proof PadicHodge.G.jD_padicInt_bijective
+CARRIER NumberFieldES.number_field type RamanujanSelberg.blk_mul
+CARRIER NumberFieldES.number_field proof PadicHodge.t_set
+CARRIER NumberFieldES.number_field proof PadicHodge.Z.associated_tBdRPlus_xi
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.continuousOn_log_kummerCocycle
+CARRIER NumberFieldES.number_field proof Results.cusp_forms_equiv_irreducible_representations
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.etaleBaseChange_map_fst
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.isInducing_cyclotomicPeriod_mul
+CARRIER NumberFieldES.number_field type AutomorphicRepresentationsGL.ev_update_ne
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.toDeRham_apply_Ainf
+CARRIER NumberFieldES.number_field proof Results.artin_type_implies_artin
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.instIsDomainGaussNormCompletionRing
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.e_ext
+CARRIER NumberFieldES.number_field proof WittGaussValuation.gaussSup_add_mul
+CARRIER NumberFieldES.number_field proof MainClauses.ArithmeticGeometry.Joint.unitaryIsGroup
+CARRIER NumberFieldES.number_field proof PadicHodge.ker_σ
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.isDomain_tilt
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.exists_galoisAction_completion
+CARRIER NumberFieldES.number_field proof FontaineMazurTheory.Local.Parameters.AtEll.instIsScalarTowerPadicBmaxBcris
+CARRIER NumberFieldES.number_field proof PadicHodge.max
+CARRIER NumberFieldES.number_field proof WittGaussValuation.gaussSup_mul_le
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.eig_iff
+CARRIER NumberFieldES.number_field proof PadicHodge.isometry_gal
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.toDeRham_log_kummerCocycle_pflat
+CARRIER NumberFieldES.number_field proof FontaineMazurTheory.Local.Periods.instPerfectFieldResidueFieldPadicInt
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.shExt
+CARRIER NumberFieldES.number_field proof PadicHodge.drs
+CARRIER NumberFieldES.number_field type AutomorphicRepresentationsGL.ev_update_self
+CARRIER NumberFieldES.number_field proof FontaineMazurTheory.Local.Periods.fr_algebraMap
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.instIsUltrametricDistCompletedAlgebraicClosure
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.isUnit_p_gaussCompletion
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.shAb_aux
+CARRIER NumberFieldES.number_field proof IntermediateField.isScalarTower_of_isScalarTower
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.instCharZeroCompletedAlgebraicClosure
+CARRIER NumberFieldES.number_field proof PadicHodge.Z.ιp_i
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.instPreservesFiniteLimitsShPb
+CARRIER NumberFieldES.number_field proof ReciprocityAllWeights.EtaleCohomologyOfVarieties.X_mem
+CARRIER NumberFieldES.number_field proof PadicHodge.instIsLocalizationBdRpDeRhamSubmonoidBdR
+CARRIER NumberFieldES.number_field proof WittGaussValuation.gaussValuation_p
+CARRIER NumberFieldES.number_field proof PadicHodge.instIsAdicCompletePadicComplexIntegers₃SpanSingletonSetCast
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.norm_sharp_sub_one
+CARRIER NumberFieldES.number_field proof PadicHodge.compMap_of
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.instCompleteSpaceCompletedAlgebraicClosure
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.etaleBaseChange_isPullback
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.exists_deRhamPlusAction
+CARRIER NumberFieldES.number_field proof PadicHodge.good_σ
+CARRIER NumberFieldES.number_field proof PadicHodge.σC_coe
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.Plus.a_q
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.exists_pFlat₂
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.toDeRham_injective₂
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.instLinearShPb
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.instIsContinuousEtaleBcESmallEtaleTopology
+CARRIER NumberFieldES.number_field proof AutomorphicRepresentationsGL.instFactCharCusp
+CARRIER NumberFieldES.number_field proof PadicHodge.instFactNotIsUnitPadicComplexIntegers₃Cast
+CARRIER NumberFieldES.number_field type AutomorphicRepresentationsGL.instNonemptyRp
+CARRIER NumberFieldES.number_field proof PadicHodge.cM_alg
+CARRIER NumberFieldES.number_field proof SectionsAndComplements.Close.FunctorialLifts.topologicalRingMatrix
+CARRIER NumberFieldES.number_field proof Results.words
+CARRIER NumberFieldES.number_field proof WittGaussValuation.le_gaussSup_mul
+CARRIER NumberFieldES.number_field proof PadicHodge.W.isUnit_dD_xB
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.rad_mem
+CARRIER NumberFieldES.number_field proof QuaternionForms.PadicAbsoluteGaloisGroup.norm_apply
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.instIsActGalKAlgClosureIntegersCompletedAlgebraicClosure
+CARRIER NumberFieldES.number_field proof PadicHodge.W.tT_unit
+CARRIER NumberFieldES.number_field type LocalCorrespondence.instNumberFieldF
+CARRIER NumberFieldES.number_field proof PadicHodge.p_ne_zero
+CARRIER NumberFieldES.number_field proof SymmetricPowerDeduction.GlobalParameters₂.instIsGaloisRatOm
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.exists_pow_mul_eq_of_frobenius_fixed
+CARRIER NumberFieldES.number_field proof PadicHodge.good_φ
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.instPreservesFiniteColimitsShPb
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.instAdditiveShPb
+CARRIER NumberFieldES.number_field proof PadicHodge.G.algClosureToBdRPlus_padicInt
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.cyclotomicPeriod_spec
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.tB_pow_dvd_of_eigenvector
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.pflat_ne_zero
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.instAdditiveShPush
+CARRIER NumberFieldES.number_field proof PadicHodge.instIsLocalizationAcrisMuMonBcris
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.eq_zero_of_lt
+CARRIER NumberFieldES.number_field proof PadicHodge.gen_σ
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.discreteAbsoluteValue_le_pow_iff
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.toDeRham_smul₂
+CARRIER NumberFieldES.number_field proof PadicHodge.ex_iota
+CARRIER NumberFieldES.number_field proof Results.weights_zero_one_iff_abelian_varieties
+CARRIER NumberFieldES.number_field proof PadicHodge.G.ex_alg
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.exists_toDeRham
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.exists_padicToTiltCompletion
+CARRIER NumberFieldES.number_field proof PadicHodge.Z.ex_ell
+CARRIER NumberFieldES.number_field type WeilDeligneTheory.Pt.instNumberFieldSubtypeQbMemFldK
+CARRIER NumberFieldES.number_field proof FontaineMazurTheory.Local.Periods.Range.chi_ne_zero
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.log_kummerCocycle_mul
+CARRIER NumberFieldES.number_field proof BaseChangeAndInduction.LocalBaseChange₃.instCharCusp
+CARRIER NumberFieldES.number_field proof PadicHodge.W.instAwayBmaxPlusWithCoefficientsTBBmaxInvertT
+CARRIER NumberFieldES.number_field proof PadicHodge.norm_σC
+CARRIER NumberFieldES.number_field type WeilDeligneTheory.isIrr_triv
+CARRIER NumberFieldES.number_field type WeilDeligneTheory.exists_over
+CARRIER NumberFieldES.number_field proof PadicHodge.instIsDomainFl
+CARRIER NumberFieldES.number_field proof WittGaussValuation.gaussSup_add_le
+CARRIER NumberFieldES.number_field proof PadicHodge.ainfExtension_algebraMap
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.exists_smul_eq_mul_tilt
+CARRIER NumberFieldES.number_field proof PadicHodge.instAwayAinfCastAinfP
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.continuous_galois_smul_tiltCompletion
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.coeff_tiltMap
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.exists_tiltCompletion_action
+CARRIER NumberFieldES.number_field proof ArtinAllFields.EF.MC.TupleDescent.DescentTheorem₂.unifGroup
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.completeK
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.e_w
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.toDeRham_frobenius_mem_Bcris
+CARRIER NumberFieldES.number_field type AutomorphicRepresentationsGL.ext_ev
+CARRIER NumberFieldES.number_field proof WittGaussValuation.gaussValuation_ne_zero
+CARRIER NumberFieldES.number_field proof PadicHodge.iP_mem_M0_of_mem_Acris0
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.exists_fr
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.exists_cyclotomicPeriod_associated
+CARRIER NumberFieldES.number_field proof PadicHodge.ainfExtension_algebraMap_of_good
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.exists_tiltValuation
+CARRIER NumberFieldES.number_field proof PadicHodge.kerP_le
+CARRIER NumberFieldES.number_field proof FontaineMazurTheory.Local.Parameters.AtEll.polynomialFrobenius_twoPiI
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.instIsAlgClosedCompletedAlgebraicClosure
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.fr_smul
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.eventually_eq_pow_mul_of_frobenius_fixed
+CARRIER NumberFieldES.number_field proof PadicHodge.G.coef_padicInt₂
+CARRIER NumberFieldES.number_field proof PadicHodge.mem_padicComplexInt_iff_norm_le_one₃
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.qp_coe_eq_zp
+CARRIER NumberFieldES.number_field proof PadicHodge.G.ex_t
+CARRIER NumberFieldES.number_field proof PadicHodge.wittVector_map_padicInt
+CARRIER NumberFieldES.number_field proof Results.galois_to_automorphic
+CARRIER NumberFieldES.number_field proof ArtinAllFields.EF.MC.TupleDescent.DescentTheorem₂.topRing
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.smul_sharp_pFlat₂
+CARRIER NumberFieldES.number_field proof PadicHodge.W.tBdRPlus_associated_xi
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.instLinearShPush
+CARRIER NumberFieldES.number_field proof ArchimedeanLanglandsParameter.W_le
+CARRIER NumberFieldES.number_field proof FontaineMazurTheory.Local.Parameters.AtEll.isUnit_incl
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.exists_theta
+CARRIER NumberFieldES.number_field proof Results.riemann_hypothesis_automorphic_and_sato_tate
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.isC
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.smul_ιb
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.eigenvector_teichmullerLog
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.instPreservesFiniteLimitsShPush
+CARRIER NumberFieldES.number_field proof PeriodRingTheory.instAwayWittVectorCastB0
+CARRIER NumberFieldES.number_field proof EtaleCohomologyTheory.instPreservesFiniteLimitsEtaleBcE
+CARRIER NumberFieldES.number_field proof PadicHodge.G.thetaBdR_padicInt
+CARRIER NumberFieldES.number_field proof FontaineMazurTheory.charP_residueField_padicInt
+CARRIER NumberFieldES.number_field proof ShtukaTheory.instIsAlgClosureRatQbar
+CARRIER NumberFieldES.number_field proof PadicHodge.G.D_unit
+DEPENDENCIES NumberFieldES.number_field 9 157 148 [propext, sorryAx, Classical.choice, Quot.sound]
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.eig_one
+CARRIER NumberFieldES.with_geometry proof PadicHodge.factorPow_comp_completionLevel
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.instEtaleEh
+CARRIER NumberFieldES.with_geometry proof FontaineMazurTheory.Local.Parameters.AtEll.polynomialGaloisAction_twoPiI
+CARRIER NumberFieldES.with_geometry proof GeneralLinearForms.MainStatements₂.norm_pow_sub
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.instIsRightAdjointSheafEtaleSmallEtaleTopologyModuleCatSheafPushforwardContinuousBcE
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.fr_ιB
+CARRIER NumberFieldES.with_geometry proof PadicHodge.instAwayAinfWithCoefficientsCastRP
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.instFactNotIsUnitAlgClosureIntegersCastOfIsFractionRingOfCharPResidueField
+CARRIER NumberFieldES.with_geometry proof FontaineMazurTheory.Local.Periods.exists_twoPiI
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.ultraK
+CARRIER NumberFieldES.with_geometry proof PadicHodge.Good.mem
+CARRIER NumberFieldES.with_geometry proof FontaineMazurTheory.Local.Parameters.AtEll.instAwayBmaxTwoPiIBcris
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.sharp_kummerCocycle_pflat
+CARRIER NumberFieldES.with_geometry proof PadicHodge.G.jD_padicInt_bijective
+CARRIER NumberFieldES.with_geometry type RamanujanSelberg.blk_mul
+CARRIER NumberFieldES.with_geometry proof PadicHodge.t_set
+CARRIER NumberFieldES.with_geometry proof PadicHodge.Z.associated_tBdRPlus_xi
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.continuousOn_log_kummerCocycle
+CARRIER NumberFieldES.with_geometry proof Results.cusp_forms_equiv_irreducible_representations
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.etaleBaseChange_map_fst
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.isInducing_cyclotomicPeriod_mul
+CARRIER NumberFieldES.with_geometry type AutomorphicRepresentationsGL.ev_update_ne
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.toDeRham_apply_Ainf
+CARRIER NumberFieldES.with_geometry proof Results.artin_type_implies_artin
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.instIsDomainGaussNormCompletionRing
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.e_ext
+CARRIER NumberFieldES.with_geometry proof WittGaussValuation.gaussSup_add_mul
+CARRIER NumberFieldES.with_geometry proof MainClauses.ArithmeticGeometry.Joint.unitaryIsGroup
+CARRIER NumberFieldES.with_geometry proof PadicHodge.ker_σ
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.isDomain_tilt
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.exists_galoisAction_completion
+CARRIER NumberFieldES.with_geometry proof FontaineMazurTheory.Local.Parameters.AtEll.instIsScalarTowerPadicBmaxBcris
+CARRIER NumberFieldES.with_geometry proof PadicHodge.max
+CARRIER NumberFieldES.with_geometry proof WittGaussValuation.gaussSup_mul_le
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.eig_iff
+CARRIER NumberFieldES.with_geometry proof PadicHodge.isometry_gal
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.toDeRham_log_kummerCocycle_pflat
+CARRIER NumberFieldES.with_geometry proof FontaineMazurTheory.Local.Periods.instPerfectFieldResidueFieldPadicInt
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.shExt
+CARRIER NumberFieldES.with_geometry proof PadicHodge.drs
+CARRIER NumberFieldES.with_geometry type AutomorphicRepresentationsGL.ev_update_self
+CARRIER NumberFieldES.with_geometry proof FontaineMazurTheory.Local.Periods.fr_algebraMap
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.instIsUltrametricDistCompletedAlgebraicClosure
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.isUnit_p_gaussCompletion
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.shAb_aux
+CARRIER NumberFieldES.with_geometry proof IntermediateField.isScalarTower_of_isScalarTower
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.instCharZeroCompletedAlgebraicClosure
+CARRIER NumberFieldES.with_geometry proof PadicHodge.Z.ιp_i
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.instPreservesFiniteLimitsShPb
+CARRIER NumberFieldES.with_geometry proof ReciprocityAllWeights.EtaleCohomologyOfVarieties.X_mem
+CARRIER NumberFieldES.with_geometry proof PadicHodge.instIsLocalizationBdRpDeRhamSubmonoidBdR
+CARRIER NumberFieldES.with_geometry proof WittGaussValuation.gaussValuation_p
+CARRIER NumberFieldES.with_geometry proof PadicHodge.instIsAdicCompletePadicComplexIntegers₃SpanSingletonSetCast
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.norm_sharp_sub_one
+CARRIER NumberFieldES.with_geometry proof PadicHodge.compMap_of
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.instCompleteSpaceCompletedAlgebraicClosure
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.etaleBaseChange_isPullback
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.exists_deRhamPlusAction
+CARRIER NumberFieldES.with_geometry proof PadicHodge.good_σ
+CARRIER NumberFieldES.with_geometry proof PadicHodge.σC_coe
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.Plus.a_q
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.exists_pFlat₂
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.toDeRham_injective₂
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.instLinearShPb
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.instIsContinuousEtaleBcESmallEtaleTopology
+CARRIER NumberFieldES.with_geometry proof AutomorphicRepresentationsGL.instFactCharCusp
+CARRIER NumberFieldES.with_geometry proof PadicHodge.instFactNotIsUnitPadicComplexIntegers₃Cast
+CARRIER NumberFieldES.with_geometry type AutomorphicRepresentationsGL.instNonemptyRp
+CARRIER NumberFieldES.with_geometry proof PadicHodge.cM_alg
+CARRIER NumberFieldES.with_geometry proof SectionsAndComplements.Close.FunctorialLifts.topologicalRingMatrix
+CARRIER NumberFieldES.with_geometry proof Results.words
+CARRIER NumberFieldES.with_geometry proof WittGaussValuation.le_gaussSup_mul
+CARRIER NumberFieldES.with_geometry proof PadicHodge.W.isUnit_dD_xB
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.rad_mem
+CARRIER NumberFieldES.with_geometry proof QuaternionForms.PadicAbsoluteGaloisGroup.norm_apply
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.instIsActGalKAlgClosureIntegersCompletedAlgebraicClosure
+CARRIER NumberFieldES.with_geometry proof PadicHodge.W.tT_unit
+CARRIER NumberFieldES.with_geometry type LocalCorrespondence.instNumberFieldF
+CARRIER NumberFieldES.with_geometry proof PadicHodge.p_ne_zero
+CARRIER NumberFieldES.with_geometry proof SymmetricPowerDeduction.GlobalParameters₂.instIsGaloisRatOm
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.exists_pow_mul_eq_of_frobenius_fixed
+CARRIER NumberFieldES.with_geometry proof PadicHodge.good_φ
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.instPreservesFiniteColimitsShPb
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.instAdditiveShPb
+CARRIER NumberFieldES.with_geometry proof PadicHodge.G.algClosureToBdRPlus_padicInt
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.cyclotomicPeriod_spec
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.tB_pow_dvd_of_eigenvector
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.pflat_ne_zero
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.instAdditiveShPush
+CARRIER NumberFieldES.with_geometry proof PadicHodge.instIsLocalizationAcrisMuMonBcris
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.eq_zero_of_lt
+CARRIER NumberFieldES.with_geometry proof PadicHodge.gen_σ
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.discreteAbsoluteValue_le_pow_iff
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.toDeRham_smul₂
+CARRIER NumberFieldES.with_geometry proof PadicHodge.ex_iota
+CARRIER NumberFieldES.with_geometry proof Results.weights_zero_one_iff_abelian_varieties
+CARRIER NumberFieldES.with_geometry proof PadicHodge.G.ex_alg
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.exists_toDeRham
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.exists_padicToTiltCompletion
+CARRIER NumberFieldES.with_geometry proof PadicHodge.Z.ex_ell
+CARRIER NumberFieldES.with_geometry type WeilDeligneTheory.Pt.instNumberFieldSubtypeQbMemFldK
+CARRIER NumberFieldES.with_geometry proof FontaineMazurTheory.Local.Periods.Range.chi_ne_zero
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.log_kummerCocycle_mul
+CARRIER NumberFieldES.with_geometry proof BaseChangeAndInduction.LocalBaseChange₃.instCharCusp
+CARRIER NumberFieldES.with_geometry proof PadicHodge.W.instAwayBmaxPlusWithCoefficientsTBBmaxInvertT
+CARRIER NumberFieldES.with_geometry proof PadicHodge.norm_σC
+CARRIER NumberFieldES.with_geometry type WeilDeligneTheory.isIrr_triv
+CARRIER NumberFieldES.with_geometry type WeilDeligneTheory.exists_over
+CARRIER NumberFieldES.with_geometry proof PadicHodge.instIsDomainFl
+CARRIER NumberFieldES.with_geometry proof WittGaussValuation.gaussSup_add_le
+CARRIER NumberFieldES.with_geometry proof PadicHodge.ainfExtension_algebraMap
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.exists_smul_eq_mul_tilt
+CARRIER NumberFieldES.with_geometry proof PadicHodge.instAwayAinfCastAinfP
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.continuous_galois_smul_tiltCompletion
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.coeff_tiltMap
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.exists_tiltCompletion_action
+CARRIER NumberFieldES.with_geometry proof ArtinAllFields.EF.MC.TupleDescent.DescentTheorem₂.unifGroup
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.completeK
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.e_w
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.toDeRham_frobenius_mem_Bcris
+CARRIER NumberFieldES.with_geometry type AutomorphicRepresentationsGL.ext_ev
+CARRIER NumberFieldES.with_geometry proof WittGaussValuation.gaussValuation_ne_zero
+CARRIER NumberFieldES.with_geometry proof PadicHodge.iP_mem_M0_of_mem_Acris0
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.exists_fr
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.exists_cyclotomicPeriod_associated
+CARRIER NumberFieldES.with_geometry proof PadicHodge.ainfExtension_algebraMap_of_good
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.exists_tiltValuation
+CARRIER NumberFieldES.with_geometry proof PadicHodge.kerP_le
+CARRIER NumberFieldES.with_geometry proof FontaineMazurTheory.Local.Parameters.AtEll.polynomialFrobenius_twoPiI
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.instIsAlgClosedCompletedAlgebraicClosure
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.fr_smul
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.eventually_eq_pow_mul_of_frobenius_fixed
+CARRIER NumberFieldES.with_geometry proof PadicHodge.G.coef_padicInt₂
+CARRIER NumberFieldES.with_geometry proof PadicHodge.mem_padicComplexInt_iff_norm_le_one₃
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.qp_coe_eq_zp
+CARRIER NumberFieldES.with_geometry proof PadicHodge.G.ex_t
+CARRIER NumberFieldES.with_geometry proof PadicHodge.wittVector_map_padicInt
+CARRIER NumberFieldES.with_geometry proof Results.galois_to_automorphic
+CARRIER NumberFieldES.with_geometry proof ArtinAllFields.EF.MC.TupleDescent.DescentTheorem₂.topRing
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.smul_sharp_pFlat₂
+CARRIER NumberFieldES.with_geometry proof PadicHodge.W.tBdRPlus_associated_xi
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.instLinearShPush
+CARRIER NumberFieldES.with_geometry proof ArchimedeanLanglandsParameter.W_le
+CARRIER NumberFieldES.with_geometry proof FontaineMazurTheory.Local.Parameters.AtEll.isUnit_incl
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.exists_theta
+CARRIER NumberFieldES.with_geometry proof Results.riemann_hypothesis_automorphic_and_sato_tate
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.isC
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.smul_ιb
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.eigenvector_teichmullerLog
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.instPreservesFiniteLimitsShPush
+CARRIER NumberFieldES.with_geometry proof PeriodRingTheory.instAwayWittVectorCastB0
+CARRIER NumberFieldES.with_geometry proof EtaleCohomologyTheory.instPreservesFiniteLimitsEtaleBcE
+CARRIER NumberFieldES.with_geometry proof PadicHodge.G.thetaBdR_padicInt
+CARRIER NumberFieldES.with_geometry proof FontaineMazurTheory.charP_residueField_padicInt
+CARRIER NumberFieldES.with_geometry proof ShtukaTheory.instIsAlgClosureRatQbar
+CARRIER NumberFieldES.with_geometry proof PadicHodge.G.D_unit
+DEPENDENCIES NumberFieldES.with_geometry 9 157 148 [propext, sorryAx, Classical.choice, Quot.sound]
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.eig_one
+CARRIER NumberFieldES.with_real_place proof PadicHodge.factorPow_comp_completionLevel
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.instEtaleEh
+CARRIER NumberFieldES.with_real_place proof FontaineMazurTheory.Local.Parameters.AtEll.polynomialGaloisAction_twoPiI
+CARRIER NumberFieldES.with_real_place proof GeneralLinearForms.MainStatements₂.norm_pow_sub
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.instIsRightAdjointSheafEtaleSmallEtaleTopologyModuleCatSheafPushforwardContinuousBcE
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.fr_ιB
+CARRIER NumberFieldES.with_real_place proof PadicHodge.instAwayAinfWithCoefficientsCastRP
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.instFactNotIsUnitAlgClosureIntegersCastOfIsFractionRingOfCharPResidueField
+CARRIER NumberFieldES.with_real_place proof FontaineMazurTheory.Local.Periods.exists_twoPiI
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.ultraK
+CARRIER NumberFieldES.with_real_place proof PadicHodge.Good.mem
+CARRIER NumberFieldES.with_real_place proof FontaineMazurTheory.Local.Parameters.AtEll.instAwayBmaxTwoPiIBcris
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.sharp_kummerCocycle_pflat
+CARRIER NumberFieldES.with_real_place proof PadicHodge.G.jD_padicInt_bijective
+CARRIER NumberFieldES.with_real_place type RamanujanSelberg.blk_mul
+CARRIER NumberFieldES.with_real_place proof PadicHodge.t_set
+CARRIER NumberFieldES.with_real_place proof PadicHodge.Z.associated_tBdRPlus_xi
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.continuousOn_log_kummerCocycle
+CARRIER NumberFieldES.with_real_place proof Results.cusp_forms_equiv_irreducible_representations
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.etaleBaseChange_map_fst
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.isInducing_cyclotomicPeriod_mul
+CARRIER NumberFieldES.with_real_place type AutomorphicRepresentationsGL.ev_update_ne
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.toDeRham_apply_Ainf
+CARRIER NumberFieldES.with_real_place proof Results.artin_type_implies_artin
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.instIsDomainGaussNormCompletionRing
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.e_ext
+CARRIER NumberFieldES.with_real_place proof WittGaussValuation.gaussSup_add_mul
+CARRIER NumberFieldES.with_real_place proof MainClauses.ArithmeticGeometry.Joint.unitaryIsGroup
+CARRIER NumberFieldES.with_real_place proof PadicHodge.ker_σ
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.isDomain_tilt
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.exists_galoisAction_completion
+CARRIER NumberFieldES.with_real_place proof FontaineMazurTheory.Local.Parameters.AtEll.instIsScalarTowerPadicBmaxBcris
+CARRIER NumberFieldES.with_real_place proof PadicHodge.max
+CARRIER NumberFieldES.with_real_place proof WittGaussValuation.gaussSup_mul_le
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.eig_iff
+CARRIER NumberFieldES.with_real_place proof PadicHodge.isometry_gal
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.toDeRham_log_kummerCocycle_pflat
+CARRIER NumberFieldES.with_real_place proof FontaineMazurTheory.Local.Periods.instPerfectFieldResidueFieldPadicInt
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.shExt
+CARRIER NumberFieldES.with_real_place proof PadicHodge.drs
+CARRIER NumberFieldES.with_real_place type AutomorphicRepresentationsGL.ev_update_self
+CARRIER NumberFieldES.with_real_place proof FontaineMazurTheory.Local.Periods.fr_algebraMap
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.instIsUltrametricDistCompletedAlgebraicClosure
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.isUnit_p_gaussCompletion
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.shAb_aux
+CARRIER NumberFieldES.with_real_place proof IntermediateField.isScalarTower_of_isScalarTower
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.instCharZeroCompletedAlgebraicClosure
+CARRIER NumberFieldES.with_real_place proof PadicHodge.Z.ιp_i
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.instPreservesFiniteLimitsShPb
+CARRIER NumberFieldES.with_real_place proof ReciprocityAllWeights.EtaleCohomologyOfVarieties.X_mem
+CARRIER NumberFieldES.with_real_place proof PadicHodge.instIsLocalizationBdRpDeRhamSubmonoidBdR
+CARRIER NumberFieldES.with_real_place proof WittGaussValuation.gaussValuation_p
+CARRIER NumberFieldES.with_real_place proof PadicHodge.instIsAdicCompletePadicComplexIntegers₃SpanSingletonSetCast
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.norm_sharp_sub_one
+CARRIER NumberFieldES.with_real_place proof PadicHodge.compMap_of
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.instCompleteSpaceCompletedAlgebraicClosure
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.etaleBaseChange_isPullback
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.exists_deRhamPlusAction
+CARRIER NumberFieldES.with_real_place proof PadicHodge.good_σ
+CARRIER NumberFieldES.with_real_place proof PadicHodge.σC_coe
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.Plus.a_q
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.exists_pFlat₂
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.toDeRham_injective₂
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.instLinearShPb
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.instIsContinuousEtaleBcESmallEtaleTopology
+CARRIER NumberFieldES.with_real_place proof AutomorphicRepresentationsGL.instFactCharCusp
+CARRIER NumberFieldES.with_real_place proof PadicHodge.instFactNotIsUnitPadicComplexIntegers₃Cast
+CARRIER NumberFieldES.with_real_place type AutomorphicRepresentationsGL.instNonemptyRp
+CARRIER NumberFieldES.with_real_place proof PadicHodge.cM_alg
+CARRIER NumberFieldES.with_real_place proof SectionsAndComplements.Close.FunctorialLifts.topologicalRingMatrix
+CARRIER NumberFieldES.with_real_place proof Results.words
+CARRIER NumberFieldES.with_real_place proof WittGaussValuation.le_gaussSup_mul
+CARRIER NumberFieldES.with_real_place proof PadicHodge.W.isUnit_dD_xB
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.rad_mem
+CARRIER NumberFieldES.with_real_place proof QuaternionForms.PadicAbsoluteGaloisGroup.norm_apply
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.instIsActGalKAlgClosureIntegersCompletedAlgebraicClosure
+CARRIER NumberFieldES.with_real_place proof PadicHodge.W.tT_unit
+CARRIER NumberFieldES.with_real_place type LocalCorrespondence.instNumberFieldF
+CARRIER NumberFieldES.with_real_place proof PadicHodge.p_ne_zero
+CARRIER NumberFieldES.with_real_place proof SymmetricPowerDeduction.GlobalParameters₂.instIsGaloisRatOm
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.exists_pow_mul_eq_of_frobenius_fixed
+CARRIER NumberFieldES.with_real_place proof PadicHodge.good_φ
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.instPreservesFiniteColimitsShPb
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.instAdditiveShPb
+CARRIER NumberFieldES.with_real_place proof PadicHodge.G.algClosureToBdRPlus_padicInt
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.cyclotomicPeriod_spec
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.tB_pow_dvd_of_eigenvector
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.pflat_ne_zero
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.instAdditiveShPush
+CARRIER NumberFieldES.with_real_place proof PadicHodge.instIsLocalizationAcrisMuMonBcris
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.eq_zero_of_lt
+CARRIER NumberFieldES.with_real_place proof PadicHodge.gen_σ
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.discreteAbsoluteValue_le_pow_iff
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.toDeRham_smul₂
+CARRIER NumberFieldES.with_real_place proof PadicHodge.ex_iota
+CARRIER NumberFieldES.with_real_place proof Results.weights_zero_one_iff_abelian_varieties
+CARRIER NumberFieldES.with_real_place proof PadicHodge.G.ex_alg
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.exists_toDeRham
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.exists_padicToTiltCompletion
+CARRIER NumberFieldES.with_real_place proof PadicHodge.Z.ex_ell
+CARRIER NumberFieldES.with_real_place type WeilDeligneTheory.Pt.instNumberFieldSubtypeQbMemFldK
+CARRIER NumberFieldES.with_real_place proof FontaineMazurTheory.Local.Periods.Range.chi_ne_zero
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.log_kummerCocycle_mul
+CARRIER NumberFieldES.with_real_place proof BaseChangeAndInduction.LocalBaseChange₃.instCharCusp
+CARRIER NumberFieldES.with_real_place proof PadicHodge.W.instAwayBmaxPlusWithCoefficientsTBBmaxInvertT
+CARRIER NumberFieldES.with_real_place proof PadicHodge.norm_σC
+CARRIER NumberFieldES.with_real_place type WeilDeligneTheory.isIrr_triv
+CARRIER NumberFieldES.with_real_place type WeilDeligneTheory.exists_over
+CARRIER NumberFieldES.with_real_place proof PadicHodge.instIsDomainFl
+CARRIER NumberFieldES.with_real_place proof WittGaussValuation.gaussSup_add_le
+CARRIER NumberFieldES.with_real_place proof PadicHodge.ainfExtension_algebraMap
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.exists_smul_eq_mul_tilt
+CARRIER NumberFieldES.with_real_place proof PadicHodge.instAwayAinfCastAinfP
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.continuous_galois_smul_tiltCompletion
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.coeff_tiltMap
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.exists_tiltCompletion_action
+CARRIER NumberFieldES.with_real_place proof ArtinAllFields.EF.MC.TupleDescent.DescentTheorem₂.unifGroup
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.completeK
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.e_w
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.toDeRham_frobenius_mem_Bcris
+CARRIER NumberFieldES.with_real_place type AutomorphicRepresentationsGL.ext_ev
+CARRIER NumberFieldES.with_real_place proof WittGaussValuation.gaussValuation_ne_zero
+CARRIER NumberFieldES.with_real_place proof PadicHodge.iP_mem_M0_of_mem_Acris0
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.exists_fr
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.exists_cyclotomicPeriod_associated
+CARRIER NumberFieldES.with_real_place proof PadicHodge.ainfExtension_algebraMap_of_good
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.exists_tiltValuation
+CARRIER NumberFieldES.with_real_place proof PadicHodge.kerP_le
+CARRIER NumberFieldES.with_real_place proof FontaineMazurTheory.Local.Parameters.AtEll.polynomialFrobenius_twoPiI
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.instIsAlgClosedCompletedAlgebraicClosure
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.fr_smul
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.eventually_eq_pow_mul_of_frobenius_fixed
+CARRIER NumberFieldES.with_real_place proof PadicHodge.G.coef_padicInt₂
+CARRIER NumberFieldES.with_real_place proof PadicHodge.mem_padicComplexInt_iff_norm_le_one₃
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.qp_coe_eq_zp
+CARRIER NumberFieldES.with_real_place proof PadicHodge.G.ex_t
+CARRIER NumberFieldES.with_real_place proof PadicHodge.wittVector_map_padicInt
+CARRIER NumberFieldES.with_real_place proof Results.galois_to_automorphic
+CARRIER NumberFieldES.with_real_place proof ArtinAllFields.EF.MC.TupleDescent.DescentTheorem₂.topRing
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.smul_sharp_pFlat₂
+CARRIER NumberFieldES.with_real_place proof PadicHodge.W.tBdRPlus_associated_xi
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.instLinearShPush
+CARRIER NumberFieldES.with_real_place proof ArchimedeanLanglandsParameter.W_le
+CARRIER NumberFieldES.with_real_place proof FontaineMazurTheory.Local.Parameters.AtEll.isUnit_incl
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.exists_theta
+CARRIER NumberFieldES.with_real_place proof Results.riemann_hypothesis_automorphic_and_sato_tate
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.isC
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.smul_ιb
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.eigenvector_teichmullerLog
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.instPreservesFiniteLimitsShPush
+CARRIER NumberFieldES.with_real_place proof PeriodRingTheory.instAwayWittVectorCastB0
+CARRIER NumberFieldES.with_real_place proof EtaleCohomologyTheory.instPreservesFiniteLimitsEtaleBcE
+CARRIER NumberFieldES.with_real_place proof PadicHodge.G.thetaBdR_padicInt
+CARRIER NumberFieldES.with_real_place proof FontaineMazurTheory.charP_residueField_padicInt
+CARRIER NumberFieldES.with_real_place proof ShtukaTheory.instIsAlgClosureRatQbar
+CARRIER NumberFieldES.with_real_place proof PadicHodge.G.D_unit
+DEPENDENCIES NumberFieldES.with_real_place 9 157 148 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.potentially_good 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Taylor.realize 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Taylor.taylor_cusp 7 7 0 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Conductor.ExactIdeal.good_iff 7 146 139 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Conductor.ExactIdeal.bad_iff_dvd 7 146 139 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Conductor.good_iff_sph 4 146 142 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.full_spherical 4 58 54 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.fixed_reciprocal 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.ArithmeticData.result 0 146 146 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.exact_arithmetic 4 153 149 [propext, sorryAx, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.real_place 6 157 151 [propext, sorryAx, Classical.choice, Quot.sound]

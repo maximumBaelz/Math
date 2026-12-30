@@ -1,0 +1,3 @@
+'NumberFieldES.Definite.no_hamilton' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Definite.potential_of_hamilton' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.TateAction.extract' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

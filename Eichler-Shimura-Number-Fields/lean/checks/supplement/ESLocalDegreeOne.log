@@ -1,0 +1,7 @@
+'NumberFieldES.rational_index_one_of_maps' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.splits_after_map' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.no_ramification_of_map' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.residual_without_degree_one' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.square_of_small_maps' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.rational_square_of_maps' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.rational_local_of_maps' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

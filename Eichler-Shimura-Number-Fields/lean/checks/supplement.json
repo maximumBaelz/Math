@@ -1,0 +1,48 @@
+{
+  "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mode": "statement supplement",
+  "statement_object": "3e38535ad201e1ef0c92151ac74523c4b5a79d5b12360696ffdaa670a9a7c2c4",
+  "files": [
+    {
+      "module": "RosatiTypeCheck01",
+      "exit": 0,
+      "source": "9f79a0a02b992df681934478141d4644b0efd7a78d3f41f322fbfe71571dcef5",
+      "object": "47deee4ca33671d3a473bcb65a98831a215759b81f02b051fda73d8c0369cf19",
+      "log": "b8f2e6d8d22f911f3baf51c3c16750491d57cf3fce60cc60cd1862eb7e7ba982"
+    },
+    {
+      "module": "ESFromGlnStatements",
+      "exit": 0,
+      "source": "f0b64d00445051a2a1a885cba6e377b1bca7d276847e7e6451aaaf0fafc4fa8b",
+      "object": "645d41ae4f3b70149e2e1c91e5ce2e8684a4af644cf1b936b20528bd3254de0e",
+      "log": "8e5d32bb7a069b5ba784cd372e9a2e3bf316bf3cbb53b1b4e22b3149a587f52e"
+    },
+    {
+      "module": "ESLocalDegreeOne",
+      "exit": 0,
+      "source": "7bf0bbf791e5310d09f57bd2068de88f32bedd48b678e13964bc3dc21341220c",
+      "object": "b3b34fe4025c3155360a802db0224d48c851197e6c15d2dadcf68fb233c8d4c0",
+      "log": "e3d45a4b3f8159129cab5d057e3291754867857f41c1d1f7c2090b16c096eafd"
+    },
+    {
+      "module": "ESGlobalOfLocal",
+      "exit": 0,
+      "source": "15c8b249a48b9c163107a3909c3bc2527753ebb86ef0032adf7631166f045aee",
+      "object": "9dc7ea7481fa4326fdcc9f9408689044f20cdb8f1adc39d460e1e852d36a4ffe",
+      "log": "effe0d132b5356e09a39956846be927ef783e07ea3c650084b12ce16be61e3b5"
+    },
+    {
+      "module": "SupplementAudit",
+      "exit": 0,
+      "source": "40ff11dca50ef11ed6f0371ab8883383299f910d1a691862f92335f98e91825a",
+      "object": "8d4d4ddddb39297d7e3968631530e64cf01e622715892dcd1b5198e6615ebc18",
+      "log": "f3e1d6c192912df00b47cfb9d06b8cebffa99ebf153951a6157bcb65034c055b"
+    }
+  ],
+  "summary": {
+    "modules": 4,
+    "declarations": 85,
+    "theorems_including_auxiliary": 38,
+    "theorems_inheriting_sorryAx": 9
+  }
+}

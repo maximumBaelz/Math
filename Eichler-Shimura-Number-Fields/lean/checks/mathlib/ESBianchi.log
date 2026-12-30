@@ -1,0 +1,4 @@
+'NumberFieldES.BianchiLevel.square_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.BianchiLevel.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.BianchiLevel.root_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.BianchiLevel.bianchi_level' depends on axioms: [propext, Classical.choice, Quot.sound]

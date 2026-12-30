@@ -1,0 +1,2 @@
+'NumberFieldES.Ramification.fibre_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.realization_structure' depends on axioms: [propext, Classical.choice, Quot.sound]

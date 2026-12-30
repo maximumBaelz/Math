@@ -1,0 +1,4 @@
+'NumberFieldES.Upstream.Linked.principal_tate_rational' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

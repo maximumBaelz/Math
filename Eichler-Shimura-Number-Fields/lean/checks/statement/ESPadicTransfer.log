@@ -1,0 +1,5 @@
+'NumberFieldES.Ramification.local_weil_mem' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.local_conjugate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.padic_lift_of_power' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.padic_lift_for_multiple' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.padic_lift' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

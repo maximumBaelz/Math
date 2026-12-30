@@ -1,0 +1,2 @@
+'NumberFieldES.Taylor.leftCup_anti' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.leftCup_natural' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

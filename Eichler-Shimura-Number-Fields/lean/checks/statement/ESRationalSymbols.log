@@ -1,0 +1,3 @@
+'NumberFieldES.Block.PurePair.base_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.RationalModel.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.RationalModel.four' depends on axioms: [propext, Classical.choice, Quot.sound]

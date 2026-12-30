@@ -1,0 +1,2 @@
+'NumberFieldES.Wang.hecke_lift' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Wang.galois_extension' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'NumberFieldES.Block.oddModel_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.NormIndex.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.normQuaternion_division' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'NumberFieldES.arithmetic' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.monodromy' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.torsion_all' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.finite_places' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.theorem_one' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

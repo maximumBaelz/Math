@@ -1,0 +1,6 @@
+'NumberFieldES.Ramification.degree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.deg_inverse_frob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.exists_inverse_frob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.canonical_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.geometric_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.arithmetic_trace_lift' depends on axioms: [propext, Classical.choice, Quot.sound]

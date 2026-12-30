@@ -1,0 +1,4 @@
+'NumberFieldES.Taylor.Matches.exact_dvd' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.spherical_of_zero' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.Matches.fields' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.Matches.arithmetic_data' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

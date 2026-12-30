@@ -1,0 +1,9 @@
+'NumberFieldES.Ramification.common_cyclo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.det_matrix_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.any_geometric_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.matched_parameter' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.FixedFibre.comm_of_isRec' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'NumberFieldES.Ramification.FixedFibre.comm_at_two' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

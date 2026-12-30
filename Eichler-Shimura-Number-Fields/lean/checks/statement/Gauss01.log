@@ -1,0 +1,2 @@
+'NumberFieldES.Block.gauss_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.gauss_real_root' depends on axioms: [propext, Classical.choice, Quot.sound]

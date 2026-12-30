@@ -1,0 +1,5 @@
+'ESFrobenius.abelian_of_dense_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ESFrobenius.split_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ESFrobenius.retraction_of_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ESFrobenius.cyclic_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ESFrobenius.local_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]

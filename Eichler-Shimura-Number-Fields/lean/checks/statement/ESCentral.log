@@ -1,0 +1,2 @@
+'NumberFieldES.Definite.centre_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Definite.on_range' depends on axioms: [propext, Classical.choice, Quot.sound]

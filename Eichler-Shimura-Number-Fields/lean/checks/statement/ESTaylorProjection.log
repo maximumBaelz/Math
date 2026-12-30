@@ -1,0 +1,3 @@
+'NumberFieldES.Taylor.ClosedForms.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.ClosedForms.integration_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.ClosedForms.projection_map' depends on axioms: [propext, Classical.choice, Quot.sound]

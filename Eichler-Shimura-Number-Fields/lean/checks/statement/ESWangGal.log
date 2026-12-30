@@ -1,0 +1,2 @@
+'NumberFieldES.Wang.eq_on_decomposition' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Wang.field_extension' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

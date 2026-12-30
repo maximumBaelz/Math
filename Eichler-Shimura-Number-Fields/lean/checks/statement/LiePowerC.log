@@ -1,0 +1,2 @@
+'NumberFieldES.Lie.Power.resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Lie.Power.commOfRank' depends on axioms: [propext, Classical.choice, Quot.sound]

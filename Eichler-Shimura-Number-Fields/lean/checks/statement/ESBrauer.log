@@ -1,0 +1,5 @@
+'NumberFieldES.Brauer.residue_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Brauer.real_subfield_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Brauer.unique_conductor_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Brauer.compare_over_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Brauer.compare_over_E' depends on axioms: [propext, Classical.choice, Quot.sound]

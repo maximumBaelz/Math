@@ -1,0 +1,3 @@
+'NumberFieldES.Upstream.Linked.comm_tate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Upstream.Linked.comm_tate_inertia' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Upstream.Linked.same_inertia_kernel' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

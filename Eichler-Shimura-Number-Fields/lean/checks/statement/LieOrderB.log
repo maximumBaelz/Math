@@ -1,0 +1,2 @@
+'NumberFieldES.Lie.RationalModel.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Lie.RationalModel.relative_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

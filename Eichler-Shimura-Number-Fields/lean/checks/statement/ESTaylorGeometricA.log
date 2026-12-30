@@ -1,0 +1,1 @@
+'NumberFieldES.Taylor.corollary_seven_geometric' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

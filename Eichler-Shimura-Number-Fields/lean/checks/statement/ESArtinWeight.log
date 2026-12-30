@@ -1,0 +1,5 @@
+'NumberFieldES.Conductor.first_ramification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Conductor.ramification_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Conductor.tame_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Conductor.wild_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Conductor.in_weil_group' depends on axioms: [propext, Classical.choice, Quot.sound]

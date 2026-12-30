@@ -1,0 +1,5 @@
+'NumberFieldES.Ramification.rank_one_commutant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Ramification.no_split_subfield' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.Fibre.inertia_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.Fibre.ramified_non_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Block.Fibre.ramified_non_split_forall' depends on axioms: [propext, Classical.choice, Quot.sound]

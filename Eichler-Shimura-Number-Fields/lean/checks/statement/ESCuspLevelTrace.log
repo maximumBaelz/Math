@@ -1,0 +1,3 @@
+'NumberFieldES.Taylor.Ends.compact_lift_of_level_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.Ends.convolution_of_level_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.Ends.action_of_level_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

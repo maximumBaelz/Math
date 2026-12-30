@@ -1,0 +1,2 @@
+'NumberFieldES.PhiDescent.ht_conj' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.PhiDescent.ht_fld' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

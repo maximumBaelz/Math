@@ -1,0 +1,4 @@
+'NumberFieldES.Wang.detect' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Wang.extension' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.cyclic_for_variety' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.cyclic_rational' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

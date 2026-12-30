@@ -1,0 +1,8 @@
+'NumberFieldES.Rosati.RealSplit.fixed_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Rosati.RealSplit.noncentral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Rosati.Polarization.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Rosati.Polarization.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Rosati.Polarization.unique_up_to_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Rosati.Polarization.tensor_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Rosati.Polarization.multiplicity_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Rosati.Polarization.det_eq_cyclotomic' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'NumberFieldES.Wang.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Wang.number_field_copy' depends on axioms: [propext, Classical.choice, Quot.sound]

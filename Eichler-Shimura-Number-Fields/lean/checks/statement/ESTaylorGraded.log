@@ -1,0 +1,5 @@
+'NumberFieldES.Taylor.Edge.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.Restriction.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.Restriction.compact_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.DeterminantPart.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Taylor.cusp_from_filtration' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'NumberFieldES.Linear.component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Linear.torus_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Linear.anti_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Linear.swapping_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Linear.local_parity' depends on axioms: [propext]
+'NumberFieldES.Linear.transfer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

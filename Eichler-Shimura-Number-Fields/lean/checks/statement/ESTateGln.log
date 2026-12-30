@@ -1,0 +1,6 @@
+'NumberFieldES.TateAction.extract' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.TateAction.nonzero_splits' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.TateAction.potentially_good_of_nonsplit' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

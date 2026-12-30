@@ -1,0 +1,6 @@
+'NumberFieldES.GoodReduction.GeometricPlace.fixed_vectors_subsingleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NumberFieldES.GoodReduction.GeometricPlace.bad_euler_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.GeometricPlace.matches_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.GeometricPlace.bad_inverse_one' depends on axioms: [propext, Classical.choice, Quot.sound]

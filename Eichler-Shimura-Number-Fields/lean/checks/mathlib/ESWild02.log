@@ -1,0 +1,11 @@
+'ESWild.eq_or_inv_of_commute_of_trace_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ESWild.cyclic_of_commuting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ESWild.inertia_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ESWild.inertia_cyclic : ∀ {G : Type u_1} {Ω : Type u_2} [inst : Group G] [inst_1 : Field Ω]
+  (ρ : G →* Matrix (Fin 2) (Fin 2) Ω),
+  Function.Injective ⇑ρ →
+    (∀ (x : G), (ρ x).det = 1) →
+      ∀ [Finite G] [CharZero Ω] {p : ℕ} [Fact (Nat.Prime p)] (P : Subgroup G) [inst_5 : P.Normal],
+        IsPGroup p ↥P →
+          ∀ [IsCyclic (G ⧸ P)],
+            (∀ (x y : G), (if p = 2 then orderOf x = 4 else orderOf x = p) → y * x * y⁻¹ ≠ x⁻¹) → IsCyclic G

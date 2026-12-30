@@ -1,0 +1,3 @@
+'NumberFieldES.Cohomology.addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Cohomology.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.Cohomology.variety' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

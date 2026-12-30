@@ -1,0 +1,125 @@
+MODULE Algebra 7 7 0
+MODULE ESRosati 92 55 0
+MODULE Def03 58 28 0
+MODULE Def05 2 2 0
+MODULE ESCyclicField 7 4 0
+MODULE ESCyclic 91 58 0
+MODULE ESPrimeTransport 2 2 0
+MODULE ESAllPrimeInertia 3 3 0
+MODULE ESArithmeticFrobenius 19 16 0
+MODULE ESApproxFrob 3 3 0
+MODULE ESBianchi 9 7 0
+MODULE ESBlock 11 7 0
+MODULE ESBrauer 102 51 0
+MODULE QBlock02 8 7 0
+MODULE QCSA01 5 4 0
+MODULE ESBrauerSymbol 13 10 0
+MODULE ESClassField 62 28 0
+MODULE ESClosure 2 2 0
+MODULE ESWild02 10 10 0
+MODULE ESCyclotomic 4 4 0
+MODULE ESReversing 9 9 0
+MODULE ESGeometry 61 56 0
+MODULE QExtend01 14 11 0
+MODULE ESFrobenius 12 11 0
+MODULE ESLocalSplit 6 6 0
+MODULE ESProfiniteFrob 8 4 0
+MODULE ESFibre 43 25 0
+MODULE ESRealCyclotomic 7 7 0
+MODULE ESComparison 2 2 0
+MODULE LieAlgebraE 11 10 0
+MODULE ESTateSplitB 4 4 0
+MODULE ESCSASpanB 1 1 0
+MODULE ESCyclicBridge 75 35 0
+MODULE ESDefiniteForm 1 1 0
+MODULE ESExteriorOps 24 9 0
+MODULE ESEulerOps 7 7 0
+MODULE Thue01 11 11 0
+MODULE ESRationalSymbols 15 13 0
+MODULE RatC02 24 21 0
+MODULE ESInertiaQuotient 20 13 0
+MODULE ESLocalField 8 7 0
+MODULE ESLocalTheorem 10 9 0
+MODULE ESExplicitLocal 21 21 0
+MODULE ESExteriorNewtonA 18 14 0
+MODULE ESFieldDescent 2 2 0
+MODULE ESFiniteStructure 1 1 0
+MODULE ESFrobeniusDescent 3 3 0
+MODULE ESRootPeriod 7 7 0
+MODULE ESFrobIntersection 3 3 0
+MODULE ESGroupImage 6 6 0
+MODULE ESHasseFinite 19 17 0
+MODULE ESHasseGln 5 2 0
+MODULE ESHenselNorm 7 7 0
+MODULE ESHenselPairsC 3 3 0
+MODULE ESInertiaCyclic 2 2 0
+MODULE ESProcyclicSplit 8 8 0
+MODULE ESInertiaExtension 8 8 0
+MODULE ESInertiaRationalOrder 5 5 0
+MODULE ESIntDiscB 3 3 0
+MODULE ESLocalNormC 2 2 0
+MODULE ESNewton 16 10 0
+MODULE ESNormPair 10 10 0
+MODULE ESNormIndex 11 10 0
+MODULE Gauss01 11 11 0
+MODULE ESOddCentre 34 32 0
+MODULE ESOddLocal 6 6 0
+MODULE ESOrbitFixed 2 2 0
+MODULE ESOrbitTrace 4 4 0
+MODULE ESPowerExtension 5 4 0
+MODULE ESQuotientBlock 2 2 0
+MODULE ESRamified 20 19 0
+MODULE ESRankTwo 2 2 0
+MODULE Project03 2 2 0
+MODULE ESRealizationA 45 24 0
+MODULE ESRootDescentB 8 4 0
+MODULE ESWildRamification 10 10 0
+MODULE ESTameCharacter 12 11 0
+MODULE ESTateCut 10 9 0
+MODULE ESTaylor 18 17 0
+MODULE ESWangBasic 2 2 0
+MODULE ESWangResidue 3 3 0
+MODULE GWCyclic 2 2 0
+MODULE GWTwo 10 10 0
+MODULE GWComplete 4 4 0
+MODULE GWExample 8 7 0
+MODULE GWRootsB 2 2 0
+MODULE LieTensorB 11 7 0
+MODULE WildDirect01 5 5 0
+TOTAL 88 1281 925 0
+DEPENDENCIES GW.defect_not_global 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES GW.local_to_global 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES GW.two_part_strong 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Block.Fibre.theorem3 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Block.Fibre.theorem3_explicit 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Block.Fibre.theorem3_odd 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Block.Fibre.wild_three_mod_four 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.GoodReduction.InertiaData.corollary5_of_fibres 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.GoodReduction.InertiaData.rational_of_fibres 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Linear.trace_constraint 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.PhiDescent.rank_of_semilinear 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Taylor.ExteriorOps.newton 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Wang.descent 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Wang.descent_of_fixed_roots 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Definite.Block.unipotent_eq_one 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Definite.RealData.central 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Definite.central_of_positive 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.GoodReduction.approx_frob 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Definite.mk_block 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.csa_span 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Definite.extend_form 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Hasse.over_padic 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.GoodReduction.powers_disjoint 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Hasse.GlnCheck.from_statement 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.Hasse.finite_ramification 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.ResidueNorm.hensel_repr 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.GoodReduction.cyclic_on_block 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.GoodReduction.inertia_extension 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.GoodReduction.primitive_on_block 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.GoodReduction.rational_orders_on_block 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.GoodReduction.card_dvd_twelve_on_block 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.ResidueNorm.via_local 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.TateAction.norm_away 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.procyclic_split 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.GoodReduction.quotient_on_block 0 0 0 [propext, Classical.choice, Quot.sound]
+DEPENDENCIES NumberFieldES.GoodReduction.residue_detector 0 0 0 [propext, Classical.choice, Quot.sound]

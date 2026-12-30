@@ -1,0 +1,5 @@
+'NumberFieldES.Upstream.inertia_power' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Upstream.monodromy_zero' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Upstream.wd_comm' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Upstream.Linked.local_test' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.Upstream.local_test_from_gln' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

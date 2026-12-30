@@ -1,0 +1,11 @@
+'NumberFieldES.GoodReduction.geometric_criterion' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.divisor_of_good_extension' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'NumberFieldES.GoodReduction.geometric_corollary5' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.geometric_corollary5_rational' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'NumberFieldES.GoodReduction.everywhere_good_iff' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ESFrobenius.inertia_surjects.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ESFrobenius.full_inertia_of_full_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ESFrobenius.cyclic_extension_of_retraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ESFrobenius.local_field_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'NumberFieldES.GoodReduction.tate_change' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.joint_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.tate_cover' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NumberFieldES.GoodReduction.tate_separates' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
