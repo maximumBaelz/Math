@@ -1,0 +1,88 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Challenge.lean SHA-256 7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d
+Using a prebuilt statement interface. Local .olean SHA-256 3e38535ad201e1ef0c92151ac74523c4b5a79d5b12360696ffdaa670a9a7c2c4
+
+BKQuaternion.lean  SHA-256 2d82c1d77d259525fff2612baa10b37cc58ff3ea545b8ba50647fc16cf9af8ba
+'BrumerKramer.QuaternionField.quaternion_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  elaboration and kernel checking relative to imports
+
+BKPairing.lean  SHA-256 0b4cfe9fcff4337cc8a2031288b6817b60cc72fdd42b7ade92ca87b1e3427717
+'BKPairing.blockEquiv' depends on axioms: [propext, Quot.sound]
+'BKPairing.finrank_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BKPairing.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BKPairing.symplectic_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BKPairing.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BKPairing.exists_alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BKPairing.nondegenerate_of_polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BKPairing.exists_symplectic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BKPairing.exists_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  elaboration and kernel checking relative to imports
+
+BKCorner.lean  SHA-256 51338389de88bdb9fabde72a6b3cfdd2d185a3868ad3e1fe07edee6996f63a5c
+'BrumerKramer.Corner.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrumerKramer.Corner.anticommutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrumerKramer.Corner.square_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrumerKramer.Corner.anticommute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrumerKramer.Corner.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  elaboration and kernel checking relative to imports
+
+BKRank.lean  SHA-256 35a3c99600d18bcb8f61868bab6992e8519b5ff03322fd38c7db6cb7601c9cdd
+'BKRank.rank_four' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BKRank.reverse_rank' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BKRank.from_gln' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BKRank.reverse_from_gln' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+PASS  elaboration and kernel checking relative to imports
+
+BKInfinity.lean  SHA-256 9a184c6aa9d0299beccdebec06671ae9d330b0b12ff60e56ff2a27765872fe87
+'BKRank.balanced' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BKRank.family_of_type_four' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BKRank.family_of_belongs' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BKRank.reverse_complete' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+PASS  elaboration and kernel checking relative to imports
+
+BKExterior.lean  SHA-256 8145f3dcdd4833f889cf699df95a99476fa52099429063bdcae0f10cbc78dd85
+'BrumerKramer.tate_dual_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SectionsAndComplements.Close.FunctorialLifts.IsLift' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'SectionsAndComplements.Close.FunctorialLifts.HasPoles' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'MainClauses.ArithmeticGeometry.Field.Belongs' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BrumerKramer.exterior_iff_of_lifts' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BrumerKramer.exterior_iff_of_belongs' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Results.functoriality_all_representations' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BrumerKramer.exterior_iff' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+PASS  elaboration and kernel checking relative to imports
+
+BKArithmetic.lean  SHA-256 55751894460a161e48a268fd9a2f297c66caa0f31fe8188a2e3dde9c2e699101
+'BKRank.with_exterior' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BKRank.from_form' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BKRank.from_variety' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+PASS  elaboration and kernel checking relative to imports
+
+BKAudit.lean  SHA-256 4a55c8f1a5ded671e4b11b583ca5f5fc82901845a432e15820ff1b0658fa4fc8
+BKRank.forward | Challenge declarations with placeholders in type closure 4 | additional in body closure 0
+BKRank.trace_test | Challenge declarations with placeholders in type closure 4 | additional in body closure 0
+BKRank.reverse_rank | Challenge declarations with placeholders in type closure 36 | additional in body closure 0
+BKRank.at_all_places | Challenge declarations with placeholders in type closure 36 | additional in body closure 0
+BKRank.rank_four | Challenge declarations with placeholders in type closure 36 | additional in body closure 0
+BKRank.inverse_satake | Challenge declarations with placeholders in type closure 4 | additional in body closure 0
+BKRank.from_gln | Challenge declarations with placeholders in type closure 36 | additional in body closure 22
+BKRank.reverse_from_gln | Challenge declarations with placeholders in type closure 36 | additional in body closure 22
+BKRank.balanced | Challenge declarations with placeholders in type closure 7 | additional in body closure 0
+BKRank.family_of_type_four | Challenge declarations with placeholders in type closure 6 | additional in body closure 0
+BKRank.family_of_belongs | Challenge declarations with placeholders in type closure 6 | additional in body closure 140
+BKRank.reverse_complete | Challenge declarations with placeholders in type closure 38 | additional in body closure 108
+BrumerKramer.tate_dual_sign | Challenge declarations with placeholders in type closure 0 | additional in body closure 0
+BrumerKramer.exterior_iff_of_lifts | Challenge declarations with placeholders in type closure 10 | additional in body closure 0
+BrumerKramer.exterior_iff_of_belongs | Challenge declarations with placeholders in type closure 10 | additional in body closure 0
+BrumerKramer.exterior_iff | Challenge declarations with placeholders in type closure 2 | additional in body closure 55
+BKRank.with_exterior | Challenge declarations with placeholders in type closure 6 | additional in body closure 155
+BKRank.from_form | Challenge declarations with placeholders in type closure 38 | additional in body closure 123
+BKRank.from_variety | Challenge declarations with placeholders in type closure 38 | additional in body closure 123
+PASS  elaboration and kernel checking relative to imports
+
+Eight companion modules checked. Challenge includes placeholders.

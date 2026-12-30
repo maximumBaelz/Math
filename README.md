@@ -10,6 +10,16 @@ The paper treats **arbitrary number fields** and coefficient fields of any degre
 
 **A single finite place can rule out the quaternionic case.** For a form with trivial central character, one finite discrete-series component suffices. The local theorem behind this criterion is independent of the global correspondence and covers wild ramification.
 
+## [The Brumer–Kramer Paramodular Conjecture and the Quaternionic Sign](Brumer-Kramer-Paramodular-Conjecture/)
+
+**Minfeng Wu** · The Hong Kong Polytechnic University · Research draft · 31 December 2026
+
+[**Read the paper (PDF)**](Brumer-Kramer-Paramodular-Conjecture/pdf/Brumer-Kramer-Paramodular-Conjecture.pdf) · [LaTeX source](Brumer-Kramer-Paramodular-Conjecture/main.tex) · [Lean companion](Brumer-Kramer-Paramodular-Conjecture/lean/) · [Verification report](Brumer-Kramer-Paramodular-Conjecture/VERIFICATION.md)
+
+**Which quaternionic fourfolds can occur?** The paper gives an explicit family of odd-level counterexamples to the unrestricted reading of [Brumer–Kramer 8.2](https://arxiv.org/pdf/1004.4699v4#page=46), using the quaternion group construction of [Boxer, Calegari, Gee and Pilloni](https://arxiv.org/pdf/1812.09269#page=276). Only the indefinite case can match a paramodular spin representation.
+
+For the **indefinite formulation**, the paper derives both directions at every level subject to two stated inputs from [gln](https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474). The proof compares the conductor and every finite Euler factor. Given a match, a finite test distinguishes the surface and fourfold branches.
+
 ## Other papers
 
 ### [Selberg surfaces of every prime genus](Selberg-Surfaces-of-Every-Prime-Genus/)

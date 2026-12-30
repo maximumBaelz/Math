@@ -1,0 +1,7 @@
+PASS  quadratic norms, lift ratios, signs, generator change, delta mod 4
+PASS  eight automorphisms, six elements of order four, Q8 relations
+PASS  integral left and right quaternion actions
+PASS  discriminant -11, c4 = 16, j = -4096/11
+PASS  conductor arithmetic from invariant dimensions {5: 0, 11: 2, 41: 0}
+N = 213698175625
+N^2 = 45666910265453344140625

@@ -1,0 +1,437 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm,mathtools,newtxmath}
+\usepackage[final]{microtype}
+\usepackage[a4paper,hmargin=30mm,top=29mm,bottom=29mm,headheight=15pt,headsep=16pt]{geometry}
+\usepackage{booktabs,enumitem,fancyhdr,xcolor}
+\definecolor{ink}{HTML}{182F3A}
+\definecolor{link}{HTML}{125868}
+\definecolor{muted}{HTML}{4D6068}
+\usepackage[colorlinks,linkcolor=link,citecolor=link,urlcolor=link,
+ pdftitle={The Brumer--Kramer Paramodular Conjecture and the Quaternionic Sign},
+ pdfauthor={Minfeng Wu},bookmarksnumbered]{hyperref}
+\usepackage{bookmark}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{muted}\textsc{Minfeng Wu}}
+\fancyhead[R]{\small\color{muted}Paramodularity and the quaternionic sign}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\renewcommand{\baselinestretch}{1.055}
+\setlength{\parindent}{1.25em}
+\setlist{leftmargin=1.7em,itemsep=2pt,topsep=4pt}
+\setlength{\emergencystretch}{1.5em}
+\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000
+\raggedbottom
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\R}{\mathbf R}
+\newcommand{\C}{\mathbf C}
+\newcommand{\A}{\mathbf A}
+\newcommand{\F}{\overline{\mathbf Q}_{\ell}}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\GSp}{\mathrm{GSp}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\cond}{\operatorname{cond}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\sym}{\operatorname{Sym}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\indef}{\mathrm{ind}}
+\newcommand{\defi}{\mathrm{def}}
+\newcommand{\PN}{\mathcal P_N}
+\newcommand{\AN}{\mathcal A_N}
+\newcommand{\BN}{\mathcal B_N}
+\newcommand{\XN}{\mathcal X_N}
+\newcommand{\Bplus}{\mathcal B_N^{\indef}}
+\newcommand{\Bminus}{\mathcal B_N^{\defi}}
+\newcommand{\gln}{\texttt{gln}}
+\newcommand{\ghurl}{https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474}
+\newcommand{\paperrepo}{https://github.com/maximumBaelz/Math/tree/main/Brumer-Kramer-Paramodular-Conjecture}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv\kern.1em#1}}
+\newcommand{\obs}[1]{\par\medskip\noindent\textbf{#1.}\enspace}
+\newtheorem{main}{Theorem}
+\renewcommand{\themain}{\Alph{main}}
+\newtheorem{prop}{Proposition}[section]
+\newtheorem{lemma}[prop]{Lemma}
+\newtheorem{cor}[prop]{Corollary}
+\newtheorem{hyp}{Input}
+\renewcommand{\thehyp}{\Roman{hyp}}
+\newenvironment{bibcompact}{\begin{thebibliography}{BPP+}\small\setlength{\itemsep}{3.1pt}\setlength{\parskip}{0pt}}{\end{thebibliography}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\color{ink}\LARGE\bfseries The Brumer--Kramer Paramodular Conjecture\\[4pt]
+and the Quaternionic Sign\par}
+\vspace{13pt}
+{\large Minfeng Wu\par}
+\vspace{2pt}
+The Hong Kong Polytechnic University\par
+\vspace{5pt}
+{\small\color{muted}Research draft \enspace$\cdot$\enspace 31 December 2026\par}
+\end{center}
+\vspace{4pt}
+\begin{abstract}
+A quaternion division algebra over $\Q$ can split or remain division at the real place. This distinction determines whether the four-dimensional Tate constituent of a QM fourfold has the alternating pairing required of a paramodular spin representation. We apply a construction of Boxer, Calegari, Gee and Pilloni to give explicit counterexamples at infinitely many odd levels to the unrestricted reading of Brumer and Kramer's modified conjecture. For the formulation with indefinite multiplication we give a conditional proof in both directions, at every level, from two stated inputs on weight-one systems and exterior squares. For a form admitting a match, we recover the local quaternion classes from its Galois trace and give a finite test for the two branches.
+\end{abstract}
+
+\section{Which fourfolds can occur?}\label{intro}
+Fix $N\geq 1$. We use the notation of Brumer and Kramer \cite[\S8]{BK} with an explicit subdivision of the fourfolds. Endomorphisms and isogenies throughout are defined over $\Q$ unless indicated otherwise.
+\begin{itemize}
+\item $\PN$ consists of lines of cuspidal genus-two paramodular Hecke newforms of scalar weight two, trivial character and exact level $N$, with rational Hecke eigenvalues, perpendicular to the Gritsenko lifts.
+\item $\AN$ consists of isogeny classes of abelian surfaces of conductor $N$ with endomorphism ring $\Z$.
+\item $\BN$ consists of isogeny classes of abelian fourfolds of conductor $N^2$ whose endomorphism algebra is a quaternion division algebra $D$ over $\Q$. Write $\Bplus$ for the classes with $D_{\R}\simeq M_2(\R)$ and $\Bminus$ for those with $D_{\R}\simeq\mathbb H$.
+\end{itemize}
+For $C\in\AN\sqcup\BN$ put $d=\dim(C)/2$. A match with $f$ means
+\begin{equation}\label{match}
+ L_p(C,s)=L_p(f,s,\mathrm{spin})^d\qquad\text{for every finite prime }p,
+\end{equation}
+in arithmetic normalization. We also consider matches away from finitely many primes. Equality of global $L$-series implies equality prime by prime by uniqueness of Dirichlet coefficients in a common half-plane of absolute convergence.
+
+\begin{main}[The real-place obstruction]\label{A}
+No member of $\Bminus$ matches a form in $\PN$, even away from finitely many primes. The set $\Bminus$ is nonempty for every
+\[
+ N=213\,698\,175\,625\,m^4,\qquad m\geq 1\text{ squarefree},\quad
+ m\equiv1\bmod 4,\quad (m,5\cdot11\cdot41)=1.
+\]
+\end{main}
+
+\newpage
+\noindent
+Definition 8.1(i) of \cite{BK} requires a nonsplit quaternion algebra over $\Q$. Read literally, it allows both real types. Theorem~\ref{A} therefore rules out Conjecture 8.2 with that definition. The statement concerns the cited fourth arXiv version. In particular, it does not refute the formulation with \emph{indefinite} quaternion multiplication in \cite{Schm,Fl}. The difference is essential even at odd level.
+
+\begin{main}[Indefinite formulation, conditional]\label{B}
+Assume Inputs~\ref{one} and~\ref{two} below. For every positive integer $N$, the matching relation \eqref{match} gives a bijection
+\[
+                 \PN\ \longleftrightarrow\ \AN\sqcup\Bplus .
+\]
+It is uniquely determined by the factors at almost all primes. For the direction from forms to varieties, Input~\ref{one} alone suffices.
+\end{main}
+
+We use the classical packet and newform results specified in Section~\ref{packets}. The two additional inputs are explicit mathematical assertions extracted from the proposed \gln{} correspondence \cite{gln}. Our use of them is conditional on their validity in the usual arithmetic and automorphic categories. Neither the obstruction nor the example uses either input.
+
+\obs{The wider correspondence}
+Let $I_1=\operatorname{Ind}_{\C^\times}^{W_{\R}}(z\mapsto z/|z|)$. Write $\XN$ for unitary cuspidal representations $\Pi$ of $\GL_4(\A_\Q)$ of finite conductor $N$ with real parameter $I_1\oplus I_1$ and
+\begin{equation}\label{rational}
+             \sqrt p\;\tr(\operatorname{Sat}_p\Pi)\in\Q
+             \qquad\text{for almost all }p .
+\end{equation}
+The Satake parameters are in unitary normalization. Write $+$ for the subset with a pole of $L^S(s,\Pi,\wedge^2)$ at $1$, and $-$ for its complement, with $S$ a finite set containing infinity and the ramified places. The proof gives the following partition.
+\begin{center}
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Variety & Multiplicity $d$ & Pairing on one copy & Transfer in $\XN$\\
+\midrule
+Surface in $\AN$ & 1 & Alternating & $+$\\
+Fourfold in $\Bplus$ & 2 & Alternating & $+$\\
+Fourfold in $\Bminus$ & 2 & Symmetric & $-$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In particular, an arithmetic square root of a fourfold's Euler product does not by itself imply paramodularity.
+
+\obs{Relation to earlier work}
+Calegari \cite{Cal} and Boxer, Calegari, Gee and Pilloni \cite[\S\S10.3--10.4]{BCGP} identified the quaternionic issue. Their type III example in \S10.4.1 already gives the $Q_8$ construction and its orthogonal sign. Their type II construction in \S10.4.2 explains why a formulation containing only surfaces misses forms. Here we give the sign argument uniformly, compute an explicit odd-level family and isolate the precise extra inputs for the converse. For other treatments of the pairing see \cite[Theorem 2.6]{FP} and \cite[Lemma 3.5]{Mud}. A recent preprint \cite{Hu} announces the surface-to-form direction. We do not use its argument.
+
+\newpage
+\section{The sign of the Tate constituent}\label{sign}
+Write $G=G_\Q$ and let $\chi_\ell$ be the cyclotomic character. We use the covariant Tate module and arithmetic Frobenius. Put $D=\End^0_\Q(C)$, allowing $D=\Q$ in the surface case. In both cases $D$ is a division algebra of dimension $d^2$ over $\Q$, so $C$ is simple over $\Q$ by complete reducibility. Geometric simplicity is unnecessary. By semisimplicity and the isogeny theorem of Faltings \cite{Fal,Mil},
+\[
+ H=V_\ell(C)\otimes_{\Q_\ell}\F,\quad
+ \End_G(H)=D\otimes_\Q\F\simeq M_d(\F),\quad H\simeq U^{\oplus d}.
+\]
+Indeed, each distinct irreducible constituent would give a separate matrix factor. Thus $U$ is absolutely irreducible of dimension four, also at primes dividing the discriminant of $D$.
+
+\begin{lemma}\label{sgn}
+The space $\Hom_G(U\otimes U,\F(1))$ is a line. Its nonzero forms are nondegenerate. They are symmetric for $C\in\Bminus$ and alternating in the other two cases.
+\end{lemma}
+\begin{proof}
+A rational polarization gives a perfect alternating pairing $E$ on $H$ with multiplier $\chi_\ell$. Some block of $E$ is nonzero. Schur's lemma applied to $U$ and $U^\vee(1)$ gives the first two assertions. Transposition acts on the line by a sign.
+
+The map $T\mapsto E(T\,\cdot,\cdot)$ identifies the Rosati-fixed subspace of $\End_G(H)$ with all alternating equivariant pairings on $H$. In fact every such bilinear form has this expression by perfection, and alternatingness says precisely $T=T^\dagger$. The dimension is that of $D^{\dagger=1}$ over $\Q$, since taking the fixed space commutes with extension of scalars.
+
+For $d=1$ the assertion follows directly from $E$. For $d=2$ compute the fixed dimension over $\R$. On $\mathbb H$ a self-adjoint nonscalar would give, after removing its scalar part, a nonzero self-adjoint pure quaternion $x$. Then $xx^\dagger=x^2<0$, contradicting Rosati positivity \cite[I, Theorem 14.3]{Mil}. Hence the dimension is one. On $M_2(\R)$ the involution is $T\mapsto S^{-1}T^t S$ by Skolem--Noether, with $S$ symmetric or skew since the involution squares to one. The skew case sends $\operatorname{diag}(1,-1)$ to its negative, again contradicting positivity. In the symmetric case $T$ is fixed exactly when $ST$ is symmetric, giving dimension three.
+
+Finally, a bilinear form on $U^{\oplus2}$ with this multiplier is a $2\times2$ matrix of multiples of the form on $U$. If that form is alternating, the alternating block forms correspond to symmetric matrices, of dimension three. If it is symmetric they correspond to skew matrices, of dimension one. This gives the claimed signs.
+\end{proof}
+
+\obs{Exclusion in Theorem~\ref{A}}
+Suppose the good factors match. With inverse polynomials of constant term one we may cancel the $d$th power in characteristic zero. Hence the spin polynomial is that of $U$ at almost all primes. Its reciprocal roots have modulus $\sqrt p$ by the Weil bounds. By \cite[Proposition 4.3.2 and Theorem 4.3.4(ii),(iv)]{BPP}, the form has general type and, for $\ell\nmid N$, a semisimple spin representation with multiplier $\chi_\ell$. Chebotarev density and Brauer--Nesbitt identify it with $U$. Its alternating form contradicts Lemma~\ref{sgn} in the definite case.\hfill$\square$
+
+\newpage
+\section{An explicit odd-level family}\label{example}
+We implement the type III twist of \cite[\S10.4.1]{BCGP}. This also supplies the existence assertion in Theorem~\ref{A}.
+
+\obs{A quaternion extension}
+Put
+\[
+ a=\sqrt5,\quad b=\sqrt{41},\quad K=\Q(a,b),\quad
+ \delta=(5+2a)(41+6b),\quad F=K(z),\quad z^2=\delta.
+\]
+This is a presentation of the Serre--Armitage field in \cite{Mag}. Indeed
+\[
+ (5+a)(41+ab)=\delta\left(\frac{-35+11a+5b-ab}{10}\right)^2 .
+\]
+Let $\sigma,\tau$ flip $a,b$ respectively, fixing the other radical. Define $r=a-2$ and $s=(b-6)/a$. Direct multiplication gives
+\[
+ \frac{\sigma\delta}{\delta}=r^2,\qquad \frac{\tau\delta}{\delta}=s^2,\qquad
+ r\sigma(r)=s\tau(s)=-1,\qquad \sigma s=-s,\quad \tau r=r .
+\]
+If $\delta=w^2$ in $K$, then $\sigma w/w=\pm r$, impossible since the left side has norm one to the fixed field. Thus $[F:\Q]=8$. Lift $\sigma,\tau$ by $z\mapsto rz,sz$ respectively. Both lifts square to the central sign change on $z$ and their commutator is this sign change. They generate $Q_8$. Both factors of $\delta$ are totally positive, so $F$ is totally real.
+
+The quadratic factors have norms $5$ and $205$ in their respective fields. Both $a$ and $b$ are congruent to $1$ modulo $2\mathcal O_K$, hence $\delta\equiv1\bmod4\mathcal O_K$. The integral generator $(1+z)/2$ has relative polynomial discriminant $\delta$. Together with the discriminants of $\Q(a)$ and $\Q(b)$ this excludes all finite ramification outside $5,41$. At each of these primes inertia maps nontrivially to $\Gal(K/\Q)$. It is tame and cyclic, so it has order four and contains the central involution.
+
+\obs{The fourfold}
+Take $E\colon y^2+y=x^3-x^2$. Here $\Delta=-11$, $c_4=16$, so $E$ has good reduction away from $11$ and multiplicative reduction there. Its nonintegral $j=-4096/11$ excludes CM. On the lattice with basis $1,i,j,k$ of the rational Hamilton algebra $D=(-1,-1)_\Q$, left multiplication by $Q_8$ acts by signed permutations. Twist $E^4$ by this action through $\Gal(F/\Q)$, obtaining $B$ by Galois descent \cite[Theorems 2.1--2.2]{MRS}. Since all geometric rational endomorphisms of $E^4$ form $M_4(\Q)$ with trivial Galois action, descent takes the centralizer of the left action. It consists of right multiplications, hence $\End^0_\Q(B)=D^{\mathrm{op}}\simeq D$. This is division and definite.
+
+\obs{Conductor}
+Over $\F$, left multiplication on $D$ is two copies of the faithful two-dimensional module $W$ of $Q_8$. Thus $U=V_\ell(E)\otimes W$ after scalar extension. At $5,41$ the central involution acts by $-1$ on $W$, so the tame conductor of $U$ has exponent four. At $11$ the twist is unramified, giving exponent two. Take $\ell\ne p$ at each prime in this computation. Consequently
+\[
+ \cond(B)=N_0^2,\qquad N_0=11^2(5\cdot41)^4=213\,698\,175\,625 .
+\]
+Replacing $E$ by its quadratic twist by $m$ as in Theorem~\ref{A} leaves the endomorphism argument unchanged. At each prime dividing $m$, inertia acts on the twisted $U$ by a nontrivial tame scalar character. The conductor exponent of the twist is four. All other exponents are unchanged, giving $N_0m^4$. Infinitely many such $m$ exist, for instance primes $1\bmod4$ outside the excluded set.\hfill$\square$
+
+\newpage
+\section{The two arithmetic inputs}\label{inputs}
+Here we specify exactly what the proof uses from \cite{gln}. All global $\GL_n$ representations denoted by $\Pi$ are unitary. We write $\Psi=\Pi|\det|^{-1/2}$ for the weight-one arithmetic normalization. Its standard factor at $s$ equals that of $\Pi$ at $s-\tfrac12$.
+
+\begin{hyp}[Weight one over $\Q$]\label{one}
+Up to isogeny with the chosen embedding, simple abelian varieties $C/\Q$ with an embedding of the center $E$ of $D=\End_\Q^0(C)$ into $\C$ correspond bijectively to unitary cuspidal $\GL_n/\Q$ systems whose infinitesimal weights belong to $\{-\tfrac12,\tfrac12\}$. Systems are identified at almost all primes. For a matching pair let $d^2=[D:E]$.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item The embedded $E$ is the smallest subfield containing the arithmetic traces $\sqrt p\,\tr(\operatorname{Sat}_p\Pi)$ at almost all primes.
+\item One has $2\dim C=nd[E:\Q]$ and $2d\mid n$.
+\item For $E=\Q$, the multiplicity $h_-$ of $-\tfrac12$ satisfies $d h_-=\dim C$. The two weights of multiplicities $h_\pm$ give characters $(z/|z|)^{\pm1}$ of these multiplicities on restriction of the unitary real parameter to $\C^\times$.
+\item For $E=\Q$ the constituent dual to $U$ of Section~\ref{sign} corresponds to $\Psi$ in the geometric Frobenius convention. At every finite prime, including ramified primes,
+\begin{equation}\label{loc}
+ L_p(C,s)=L(s-\tfrac12,\Pi_p)^d,\qquad a_p(C)=d\,a(\Pi_p),
+\end{equation}
+where $a$ denotes the conductor exponent. The arithmetic inverse local polynomial of $\Pi_p$ has coefficients in $\Z$.
+\end{enumerate}
+\end{hyp}
+In (iv) for general $n$ use the dimension-$n$ constituent obtained in the same way. For clarity, (i) means that for each subfield $E'\subset\C$ the cofinite trace condition with values in $E'$ is equivalent to $E\subset E'$. For (iii) the Lie eigenspace is the entire tangent space when the center is rational.
+
+\begin{hyp}[Exterior-square sign in rank four]\label{two}
+For a pair in Input~\ref{one} with $E=\Q$ and $n=4$, the unitary exterior square has a pole at $1$ exactly when $U$ admits a nondegenerate alternating form of multiplier $\chi_\ell$.
+\end{hyp}
+
+\obs{Normalization of the second input}
+The square operation in \cite{gln} applies to the parameter of $\Psi$ and the cohomological representation $\rho=U^\vee$. For an alternating matrix $J$ on $U$, inversion carries $U(g)^t J U(g)=\chi_\ell(g)J$ to the dual identity with $J^{-1}$ and multiplier $\chi_\ell^{-1}$. In the upstream convention the Tate character of exponent $a$ is $\chi_\ell^{-a}$. Thus one takes $a=1$ and sign $-1$. The norm character $|\cdot|^{-1}$ in $\wedge^2\Psi$ becomes the trivial summand in $\wedge^2\Pi$.
+
+Equivalently, in the family statement the lift is the twist by $-1$ of a unitary isobaric family whose pole multiset contains $0$, the pole at $s=1$. The unitary exterior square is identified by its unramified parameters and strong multiplicity one. Removing finitely many factors preserves this pole. Each local standard factor of a unitary cuspidal constituent is finite and nonzero at $1$ by the local generic unitary classification, and the archimedean factors here are regular and nonzero there. Section~\ref{formal} records the precise upstream declarations.
+
+\newpage
+\section{The paramodular transfer}\label{packets}
+We state the classical step separately to show exactly where the newness, sign and rationality conditions enter. We use the packet classification and multiplicity formula as in \cite[\S\S1.4.1, 2.7--2.9, 10.3]{BCGP} and \cite{Pack,CAP}. For the status of the trace formula inputs see also \cite[\S1.14]{HD}. We use no conjectural motive construction from \cite[Lemma 10.3.2]{BCGP}.
+
+\begin{prop}\label{transfer}
+Assume Input~\ref{one} for the converse rationality assertion. Spin transfer in unitary normalization identifies $\PN$ with $\XN^+$. At every finite prime the local identity is
+\begin{equation}\label{spin}
+ L_p(f,s,\mathrm{spin})=L(s-\tfrac12,\Pi_p).
+\end{equation}
+\end{prop}
+\begin{proof}
+A holomorphic cuspidal paramodular newform of weight two perpendicular to the Gritsenko lifts is of general type. Indeed the paramodular packet restrictions exclude Yoshida type, and the only CAP forms in question are Gritsenko lifts \cite[Lemma 2.5 and Theorem 2.6]{Pack}, \cite[Propositions 5.1--5.2 and Corollary 5.4]{CAP}. See also the discussion after \cite[Lemma 10.3.1]{BCGP}. Its spin transfer is cuspidal on $\GL_4$, with symplectic multiplier one in unitary normalization. Equivalently its partial exterior-square function has a pole at one. The real parameter of the weight-two holomorphic limit is $I_1\oplus I_1$ under spin, with lowest weight $(2,2)$ \cite[\S2]{Wei}. The first coefficient of the arithmetic polynomial at a good prime gives \eqref{rational} up to sign.
+
+Conversely, take $\Pi\in\XN^+$. The pole gives symplectic type with multiplier one and hence trivial central character. Choose the holomorphic member at infinity and the generic member at every finite prime of the corresponding $\GSp_4$ packet. By \cite[Theorem 2.9.3]{BCGP} this choice occurs discretely with multiplicity one. The general-type component group is trivial. The real parameter is tempered, so the cuspidality argument in that theorem applies even though the infinitesimal weights repeat.
+
+At each finite prime the generic member is the unique paramodular member and its minimal fixed space is a line \cite[Theorem 1.1 and Lemma 2.5]{Pack}, \cite[Theorem 7.5.1]{RS}. Its minimal level exponent equals the conductor exponent of the spin parameter, including for supercuspidals \cite[Lemma 2.1]{Ch}. The local comparison of \cite[\S2.3 and Proposition 2.12]{Pack} gives \eqref{spin} and exact level $N$. The lowest scalar type at infinity is a line. These facts give existence and uniqueness up to scaling. The resulting newform has general type and is orthogonal to the lifts.
+
+To check rationality in the converse, apply Input~\ref{one}(i) to $\Pi$. Its infinity type gives the required weights and \eqref{rational} gives $E=\Q$. Part (iv) makes all the arithmetic inverse polynomials rational. This implication uses no exterior-square input. At good primes the polynomials determine the spherical character with fixed central character.
+
+For arbitrary rational Hecke operators, conjugate the finite part by any automorphism of $\C$ fixing $\Q$. By \cite[Proposition 3.13(iii)]{Saha}, applicable with genus and weight both two, it still occurs with the same holomorphic infinity type. Fixed-space dimensions at all levels are preserved, hence so is minimality. The arithmetic good Hecke characters are fixed. By strong multiplicity one for paramodular newforms \cite[Theorem 5.5(ii)]{CAP} the new line is unchanged. Every rational Hecke operator on this line therefore acts by a rational scalar.
+\end{proof}
+
+\newpage
+\section{Proof of the conditional correspondence}\label{proof}
+
+\obs{From a form to a variety}
+Let $f\in\PN$. Proposition~\ref{transfer} supplies $\Pi\in\XN^+$. Its infinite parameter has infinitesimal weights
+$\{\tfrac12,\tfrac12,-\tfrac12,-\tfrac12\}$. The inverse direction of Input~\ref{one} supplies a pair $(C,E\hookrightarrow\C)$, unique up to compatible isogeny. Applying its trace test to the subfield $\Q$ in \eqref{rational} gives $E=\Q$. Hence there is no remaining choice of embedding. At the real place and by the dimension formula,
+\[
+           2d\mid 4,\qquad 2\dim C=4d .
+\]
+If $d=1$, then $C$ is a surface with $\End_\Q^0 C=\Q$. Its integral endomorphism ring is an order containing $\Z$, necessarily $\Z$. If $d=2$, the central division algebra has dimension four over $\Q$ and hence is quaternionic, and $C$ is a fourfold. Equations \eqref{loc} and \eqref{spin} give \eqref{match} and $\cond(C)=N^d$. Theorem~\ref{A} excludes the definite case. In particular, this direction does not require Input~\ref{two}.
+
+\obs{From a variety to a form}
+Take $C\in\AN\sqcup\BN$, including for now the definite case. Its center is rational and $\dim C=2d$. The corresponding unitary cusp form under Input~\ref{one} has
+\[
+ n=\frac{2\dim C}{d}=4,\qquad h_-=\frac{\dim C}{d}=2,\qquad h_+=4-h_-=2 .
+\]
+The trace test gives \eqref{rational}. At infinity the two characters of $\C^\times$ in Input~\ref{one}(iii) are distinct and are exchanged by $W_\R\smallsetminus\C^\times$. Consequently their isotypic spaces form two copies of the induced parameter $I_1$. One can see this by choosing a basis on the first space and adjoining its translates by a lift of complex conjugation. The local conductor identity gives $\cond(\Pi)=N$, so $\Pi\in\XN$.
+
+The preceding two constructions at the $\GL_4$ level identify all of $\XN$ with $\AN\sqcup\BN$. For this assertion one applies the first construction to an arbitrary $\Pi\in\XN$, omitting the exclusion step. There is no potential ambiguity from cofinite identification, by strong multiplicity one on $\GL_4$. Lemma~\ref{sgn} and Input~\ref{two} now give
+\[
+         \XN^+\ \longleftrightarrow\ \AN\sqcup\Bplus,
+         \qquad
+         \XN^-\ \longleftrightarrow\ \Bminus .
+\]
+Apply Proposition~\ref{transfer} to the first part. This gives a form of exact level $N$ and \eqref{match} including the bad Euler factors.
+
+\obs{Uniqueness from good factors}
+If $C_1,C_2$ match the same form at almost all primes, the varieties $C_1^{d_2}$ and $C_2^{d_1}$ have the same good factors there. They are isogenous by Faltings, using Chebotarev and semisimplicity. Their simple factors agree. In particular, a surface square has endomorphism algebra $M_2(\Q)$ and cannot be isogenous to a simple quaternionic fourfold. This is also the observation following \cite[Conjecture 8.2]{BK}. Conversely two forms matching the same $C$ have identical good polynomials by constant-term normalization, hence the same transfer and the same new line. This proves Theorem~\ref{B}.\hfill$\square$
+
+\obs{Local check}
+If $c_i$ denotes the coefficient of $T^i$ in the inverse spin polynomial in $T=p^{-s}$, then with $v=v_p(N)$, \cite[(2.13)--(2.15)]{Pack} gives
+\[
+ \lambda_{0,1}=-pc_1-\mathbf1_{v=1}\varepsilon_p,\qquad
+ \lambda_{1,0}=pc_2-p^2-\mathbf1_{v=0},
+\]
+where $\varepsilon_p=\pm1$ at $v=1$. This checks the shift in \eqref{spin} without a generation assertion about the Hecke algebra at high level.
+
+\newpage
+\section{Distinguishing the two branches}\label{branch}
+Florit \cite[after Conjecture 0.0.7]{Fl} discusses the difficulty of distinguishing the surface and fourfold cases from a form. We describe a local invariant and a separate finite test. Both require the existence of a match for the given form. In particular, neither needs the full converse. They make no geometric simplicity assumption.
+
+\begin{prop}[A quaternion algebra from the trace]\label{corner}
+Let $f$ admit a match $C$. For each prime $\ell$, the good spin traces of $f$ determine a degree-two central simple $\Q_\ell$-algebra $B_\ell$. It is split for a surface, and is isomorphic to $D\otimes\Q_\ell$ for a fourfold. A surface occurs if and only if every $B_\ell$ is split.
+\end{prop}
+\begin{proof}
+For $p\nmid N\ell$ let $a_p(f)$ be the arithmetic spin trace. The match gives a continuous class function $t_\ell$ on $G$ with values in $\Q_\ell$, equal to $a_p(f)$ on arithmetic Frobenius classes. It is $\tr(V_\ell(C))/d$, hence the trace of $U$ after scalar extension, and is uniquely determined by density. Use its linear extension to form the algebra
+\[
+ A_\ell=\Q_\ell[G]/\{x:t_\ell(xy)=0\ \text{for all } y\in\Q_\ell[G]\}.
+\]
+This is the usual trace construction, cf.\ \cite{Rou}. In fact the image of the group algebra on $V_\ell(C)$ lies in $\End_{D_\ell}(V_\ell(C))$, where $D_\ell=D\otimes\Q_\ell$. Over $\F$ the image is the full matrix algebra on $U$ acting diagonally, by absolute irreducibility and Burnside's theorem. This is precisely the centralizer of the multiplicity matrices. Equality therefore descends, and the induced trace form is nondegenerate since it becomes the ordinary matrix trace pairing. This proves
+\[
+ A_\ell\simeq\End_{D_\ell}(V_\ell(C)),\qquad
+ \deg A_\ell=4,\qquad [A_\ell]=[D_\ell^{\rm op}]=[D_\ell]
+\]
+in the Brauer group, using that a quaternion algebra has exponent dividing two.
+
+Choose complex conjugation $c\in G$ and put $e=(1+c)/2$ in $A_\ell$. The polarization pairs the two eigenspaces perfectly since $\chi_\ell(c)=-1$. Thus they have equal dimension on $V_\ell(C)$ and on $U$, so $e$ has rank two after splitting. The algebra $B_\ell=eA_\ell e$ has degree two and the same Brauer class as $A_\ell$. All choices of $c$ are conjugate. This proves the assertion locally, including at $\ell=2$. For a matching fourfold $D$ is indefinite, so it must ramify at a finite place by the local-global theorem for central simple algebras. This proves the last assertion.
+\end{proof}
+
+\obs{A formula using only traces}
+The reduced trace $\tau$ of $B_\ell$ is the restriction of $t_\ell$. Its trace-zero subspace is spanned by $ege-\tau(ege)e/2$ for $g\in G$. Take two linear combinations $X,Y$ and set
+\[
+  u=\tfrac12\tau(X^2),\qquad v=\tfrac12\tau(Y^2),\qquad
+  w=\tfrac12\tau(XY),\qquad \Delta=w^2-uv.
+\]
+One can choose $u\Delta\ne0$ since the trace pairing on the trace-zero subspace is nondegenerate. Indeed take a nonisotropic $X$ and then a nonisotropic $Y$ in its orthogonal complement.
+
+\newpage
+Cayley--Hamilton on a splitting field gives $X^2=ue$, $Y^2=ve$, $XY+YX=2we$. Thus $Z=XY-we$ satisfies $XZ=-ZX$ and $Z^2=\Delta e$. It follows that
+\begin{equation}\label{symbol}
+                       B_\ell\simeq (u,\Delta)_{\Q_\ell}.
+\end{equation}
+Indeed the displayed relations give a unital map from the indicated simple quaternion algebra into a four-dimensional algebra. It is injective and hence surjective. The criterion \eqref{symbol} uses values of the continuous trace on group elements. The density argument alone gives no finite cutoff on the primes needed to recover these values.
+
+\begin{prop}[A finite branch test under the existence hypothesis]\label{finite}
+Given $N$ one can compute a finite set $T_N$ of primes outside $2N$ with the following property. For every $f\in\PN$ admitting a match, its exact traces $a_p(f)$ at $p\in T_N$ suffice to recover the branch and the discriminant of the endomorphism algebra of a matching fourfold by a terminating algorithm.
+\end{prop}
+\begin{proof}
+In either case there exists an abelian fourfold $X_0$ of conductor $N^2$, namely $C^2$ for a surface and $C$ for a fourfold, with good traces $2a_p(f)$. Both cases therefore use representations of the same dimension eight over $\Q_2$.
+
+Use the effective finite comparison lemma of Faltings as in \cite[Lemma 6.3]{AL} for dimension eight and ramification confined to primes dividing $2N$. We recall why a uniform set suffices. For two such representations choose stable lattices and let $R$ be the $\Z_2$-span of their paired image in $M_8(\Z_2)^2$. This is a unital algebra free of rank at most $128$. The image in $(R/2R)^\times$ has size at most $2^{128}$. Its kernel therefore defines a Galois extension of degree at most $2^{128}$ unramified outside $2N$. Effective Hermite--Minkowski enumeration as in \cite[\S5.3]{AL} gives a finite list containing all these extensions. Choose good Frobenius representatives of every conjugacy class in each listed Galois group, by search and Chebotarev. Take their union for $T_N$.
+
+If the traces agree on this set, their difference vanishes on all conjugates of the selected Frobenius lifts. For the actual quotient these conjugates cover its image, so their reductions span $R/2R$. Nakayama's lemma gives a spanning set of $R$ itself. The difference of traces is linear, hence vanishes everywhere.
+
+Enumerate abelian fourfolds $X/\Q$ by finite presentations with group laws. Keep conductor $N^2$ and compare their good traces on $T_N$ with $2a_p(f)$. The required enumeration and computations are effective \cite[\S\S6--7, especially Theorems 7.2, 7.4 and 7.7]{AL}. Existence of $X_0$ ensures a hit. Any hit is isogenous to $X_0$ by the comparison just proved and Faltings. Compute $\End_\Q^0(X)$, which is $M_2(\Q)$ or a division quaternion algebra. A Hilbert presentation can be found by enumerating pairs of anticommuting elements with nonzero rational squares generating the algebra. Clearing denominators gives integral parameters $a,b$. Testing the real place and the primes dividing $2ab$ distinguishes the cases and gives the discriminant.
+\end{proof}
+
+The test is a termination result. The degree bound makes it impractical. It neither requires an effective list of all good-reduction isogeny classes nor decides nonexistence when the hypothesis is dropped.
+
+\newpage
+\section{Scope of the formal verification}\label{formal}
+
+The \href{\paperrepo}{companion repository} contains the source, the exact-arithmetic check, the Lean files and the build transcript. The pinned upstream revision is \href{\ghurl/Results/Main.lean}{\texttt{constantterm/gln} at \texttt{2e2c0bfdd88e}}. Its comparator challenge is a statement file. We use this interface to check deductions while keeping the upstream assertions identifiable.
+
+\obs{Input~\ref{one}}
+The main declaration is
+\href{\ghurl/Challenge.lean\#L37686-L37690}{\texttt{weights\_zero\_one\_iff\_abelian\_varieties}}.
+The finite correspondence, trace test, dimension formula and real divisibility occur in \href{\ghurl/Challenge.lean\#L19316-L19341}{\texttt{Correspondence}}.
+The comparison of models is in \href{\ghurl/Challenge.lean\#L24493-L24505}{\texttt{AbelianModularity.Forms}} and \href{\ghurl/Challenge.lean\#L33876-L33885}{\texttt{AbelGeometry.Forms}}. The former fixes the twist and the latter the two real weight spaces. For the local data use \href{\ghurl/Challenge.lean\#L29333-L29385}{\texttt{EveryPlace}}, including the conductor and product formula clauses. The Lean real-parameter calculation also uses \href{\ghurl/Challenge.lean\#L37621}{\texttt{Results.words}}. The reference to shtukas enters upstream through the \href{\ghurl/Results/Main.lean\#L211-L221}{proof of the weight-one result}. There is no separate shtuka construction in the argument here.
+
+\obs{Input~\ref{two}}
+We use \href{\ghurl/Challenge.lean\#L37658-L37660}{\texttt{functoriality\_all\_representations}}.
+The final equivalence in \href{\ghurl/Challenge.lean\#L25238-L25246}{\texttt{LGroupGaloisRepresentations.Squares}} expresses the sign by a norm character. The Lean companion uses instead the parameter-family version of \href{\ghurl/Challenge.lean\#L32764-L32783}{\texttt{Lifts} and \texttt{Squares}} and the \href{\ghurl/Challenge.lean\#L32297-L32314}{twist and pole definitions}. Its pole predicate is for a unitary untwist of the same six-dimensional lift. Identifying it with the classical partial exterior-square pole belongs to the mathematical interpretation in Section~\ref{inputs}.
+
+\obs{What was checked locally}
+The following files have different logical roles.
+\begin{itemize}
+\item \texttt{BKQuaternion} constructs the field in Section~\ref{example} and proves the Galois group is $Q_8$. \texttt{BKPairing} proves the two-copy bilinear-form calculation given the dimension and polarization hypotheses. \texttt{BKCorner} proves the split matrix identities used for \eqref{symbol}. Their reported theorem dependencies use only standard Lean axioms.
+\item \texttt{BKRank}, \texttt{BKInfinity} and \texttt{BKExterior} specialize the challenge declarations. \texttt{BKArithmetic} combines the arithmetic conclusions for one and the same pair. Its two directions concern $\GL_4$ data. The local Langlands data are explicit parameters, whose existence is a clause of \texttt{LocalCorrespondence.LLC} in \texttt{Results.words}.
+\item \texttt{BKAudit} traces the imported placeholder dependencies of selected results. The integrated theorems inherit \texttt{sorryAx} through \texttt{Challenge}. These runs check a reduction relative to those declarations.
+\end{itemize}
+The classical packet results, the Faltings and Rosati applications, the geometric twist, ramification and conductor arguments, and the global algorithms are given as mathematical arguments. The full paramodular correspondence has not been checked end to end in Lean. Independent tests of the upstream solution export \cite{Ver} do not certify its interpretation.
+
+\obs{Disclosure}
+OpenAI Codex assisted with literature searches, mathematical arguments, drafting and calculations, and wrote and tested the accompanying code. This research draft is open to independent review.
+
+\newpage
+\phantomsection\addcontentsline{toc}{section}{References}
+\begin{bibcompact}
+\bibitem[AL]{AL} L. Alp\"oge and B. Lawrence.
+\href{https://alpo.ge/papers/conditional\%20algorithmic\%20mordell.pdf}{\emph{Conditional Algorithmic Mordell}}. See \S\S5--7 for the unconditional computational ingredients.
+
+\bibitem[BCGP]{BCGP} G. Boxer, F. Calegari, T. Gee and V. Pilloni.
+\emph{Abelian surfaces over totally real fields are potentially modular}. \arx{1812.09269}. See Theorem 2.9.3 and \S\S10.3--10.4, especially \href{https://arxiv.org/pdf/1812.09269\#page=276}{\S10.4.1}.
+
+\bibitem[BK]{BK} A. Brumer and K. Kramer.
+\emph{Paramodular abelian varieties of odd conductor}. \arx{1004.4699v4}, 9 April 2018, \href{https://arxiv.org/pdf/1004.4699v4\#page=46}{Definition 8.1 and Conjecture 8.2}, pp.~46--47.
+
+\bibitem[BPP+]{BPP} A. Brumer, A. Pacetti, C. Poor, G. Tornar\'ia, J. Voight and D. S. Yuen, with an appendix by J.-P. Serre.
+\emph{On the paramodularity of typical abelian surfaces (and reduction of G-covariant bilinear forms)}. \arx{1805.10873v4}, \S4.3.
+
+\bibitem[Cal]{Cal} F. Calegari.
+\href{https://galoisrepresentations.org/2018/01/15/the-paramodular-conjecture-is-false-for-trivial-reasons/}{\emph{The paramodular conjecture is false for trivial reasons}}. Galois Representations, 15 January 2018.
+
+\bibitem[Ch]{Ch} Y. Cheng.
+\emph{Rankin--Selberg integrals for $\mathrm{SO}_{2n+1}\times\GL_r$ attached to newforms and oldforms}. \arx{2106.12267}, Lemma 2.1.
+
+\bibitem[Fal]{Fal} G. Faltings.
+\emph{Endlichkeitss\"atze f\"ur abelsche Variet\"aten \"uber Zahlk\"orpern}. Invent. Math. \textbf{73} (1983), 349--366. Erratum, \textbf{75} (1984), 381.
+
+\bibitem[Fl]{Fl} E. Florit Zacar\'ias.
+\href{https://enricflorit.com/assets/Thesis/EFZ-thesis.pdf\#page=18}{\emph{Abelian Varieties of $\GL_n$-type and Galois Representations}}. PhD thesis, Barcelona, 2025. See Conjecture 0.0.7 and Proposition 5.8.3.
+
+\bibitem[FP]{FP} E. Florit and A. Pacetti.
+\emph{$K$-varieties and Galois representations}. \arx{2412.03184v1}, Theorem 2.6.
+
+\bibitem[GLn]{gln} \texttt{constantterm/gln}.
+\href{\ghurl/Results/Main.lean}{\emph{Lean statements and proofs for $\GL_n$}}. The proof sources and the \href{\ghurl/Challenge.lean}{comparator challenge} are pinned at revision \texttt{2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474}.
+
+\bibitem[HD]{HD} C. Halleck-Dub\'e.
+\emph{The weighted fundamental lemma for non-split groups}. \arx{2611.26750}, \S1.14. Preprint.
+
+\bibitem[Hu]{Hu} B. Hu.
+\href{https://hexagonmath.org/2612.04892v1}{\emph{Abelian surfaces over $\Q$ and the Clifford--Sen differential}}. Hexagon 2612.04892v1, Corollary 1.2. Preprint.
+
+\bibitem[Mag]{Mag} Computational Algebra Group, University of Sydney.
+\href{https://docs.magma-maths.org/ArithmeticGeometry/LFunctions/builtin.html\#ex-f2ca95}{\emph{Magma Handbook}, Built-in $L$-series}. Example on Dedekind zeta vanishing at the centre.
+
+\bibitem[Mil]{Mil} J. S. Milne.
+\href{https://www.jmilne.org/math/CourseNotes/AV.pdf}{\emph{Abelian Varieties}}. Course notes, I, \S14, and IV, \S1.
+
+\bibitem[MRS]{MRS} B. Mazur, K. Rubin and A. Silverberg.
+\emph{Twisting commutative algebraic groups}. \arx{math/0609066}, Theorems 2.1--2.2.
+
+\bibitem[Mud]{Mud} A. S. Mudigonda.
+\emph{Potential automorphy of some atypical abelian fourfolds}. \arx{2612.06363v1}, Lemma 3.5.
+
+\bibitem[Rou]{Rou} R. Rouquier.
+\href{https://www.math.ucla.edu/~rouquier/papers/carcar.pdf}{\emph{Caract\'erisation des caract\`eres et pseudo-caract\`eres}}. J. Algebra \textbf{180} (1996), 571--586, Theorem 4.2.
+
+\bibitem[RS]{RS} B. Roberts and R. Schmidt.
+\emph{Local Newforms for $\GSp(4)$}. Lecture Notes in Mathematics 1918, Springer, 2007, \S7.5.
+
+\bibitem[Sa]{Saha} A. Saha.
+\emph{On ratios of Petersson norms for Yoshida lifts}. \arx{1303.5246}, Proposition 3.13.
+
+\bibitem[Sc]{Schm} C. Schembri.
+\emph{Examples of genuine QM abelian surfaces which are modular}. \arx{1804.07225}, p.~3.
+
+\bibitem[S1]{Pack} R. Schmidt.
+\href{https://math.ou.edu/~rschmidt/papers/packets_paramodular.pdf}{\emph{Packet structure and paramodular forms}}. See Theorems 1.1 and 2.6 and \S2.3.
+
+\bibitem[S2]{CAP} R. Schmidt.
+\href{https://math.ou.edu/~rschmidt/papers/CAP_paramodular.pdf}{\emph{Paramodular forms in CAP representations of $\GSp(4)$}}. See \S5, particularly Corollary 5.4 and Theorem 5.5.
+
+\bibitem[Ver]{Ver} A. V. Sutherland.
+\href{https://math.mit.edu/~drew/gln/}{\emph{Verification files for Lean proofs of Langlands reciprocity for $\GL_n$ and related results}}. Report for the revision cited above.
+
+\bibitem[Wei]{Wei} A. Weiss.
+\emph{On the images of Galois representations attached to low weight Siegel modular forms}. \arx{1802.08537}, \S2.
+\end{bibcompact}
+\end{document}
