@@ -1,8 +1,8 @@
-# [The Generalized Eichler–Shimura Conjecture over Arbitrary Number Fields](Eichler-Shimura-Number-Fields/)
+# [The Generalized Eichler–Shimura Conjecture over Arbitrary Number Fields](Generalized-Eichler-Shimura-Conjecture/)
 
 **Minfeng Wu** · The Hong Kong Polytechnic University · Research draft · 30 December 2026
 
-[**Read the paper (PDF)**](Eichler-Shimura-Number-Fields/pdf/Eichler-Shimura-Number-Fields.pdf) · [Main results](Eichler-Shimura-Number-Fields/#main-results) · [Lean companion](Eichler-Shimura-Number-Fields/lean/) · [Verification status](Eichler-Shimura-Number-Fields/#verification-status)
+[**Read the paper (PDF)**](Generalized-Eichler-Shimura-Conjecture/pdf/Eichler-Shimura-Number-Fields.pdf) · [Main results](Generalized-Eichler-Shimura-Conjecture/README.md#main-results) · [Lean companion](Generalized-Eichler-Shimura-Conjecture/lean/) · [Verification status](Generalized-Eichler-Shimura-Conjecture/README.md#verification-status)
 
 **When does a weight-two form with rational Hecke field come from an elliptic curve?** Over some imaginary quadratic fields, the associated variety can instead be an abelian surface with quaternionic multiplication.
 
@@ -12,6 +12,24 @@ The paper treats **arbitrary number fields** and coefficient fields of any degre
 
 ## Other papers
 
-- [Selberg surfaces of prime genus and a quantitative bound for filling modular cusps](Selberg-Surfaces-of-Prime-Genus/)
-- [Two random coloring consequences of the three-petal sunflower theorem](ALWZ-Rainbow-and-Marked-Sunflowers/)
-- [Counterexamples to a structural rank conjecture for p-adic abelian logarithms](Burungale-Skinner-Wan-Conjecture-5.2-Counterexamples/)
+### [Selberg surfaces of every prime genus](Selberg-Surfaces-of-Every-Prime-Genus/)
+
+For every prime $p$, the paper constructs a closed hyperbolic surface of genus $p$ with first positive Laplace eigenvalue $\lambda_1>1/4$. The construction uses the Maass-form result from [gln](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L152-L155) and addresses [Problem 1.3 of Hide, Macera and Thomas](https://arxiv.org/pdf/2508.14874#page=2).
+
+[Paper (PDF)](Selberg-Surfaces-of-Every-Prime-Genus/pdf/Selberg-AB.pdf) · [Lean proofs](Selberg-Surfaces-of-Every-Prime-Genus/lean/) · [Verification report](Selberg-Surfaces-of-Every-Prime-Genus/VERIFICATION.md)
+
+### [Sunflower conjectures 5.1 and 5.2 of Alweiss, Lovett, Wu and Zhang](ALWZ-Sunflower-Conjectures-5.1-and-5.2/)
+
+The paper derives both [ALWZ coloring conjectures](https://arxiv.org/pdf/1908.08483#page=15) from the exponential bound for three-petal sunflowers. It bounds the failure probability in each experiment and shows that either conjecture implies the three-petal bound.
+
+[Paper (PDF)](ALWZ-Sunflower-Conjectures-5.1-and-5.2/pdf/Rainbow-and-Marked-Sunflowers.pdf) · [中文论文](ALWZ-Sunflower-Conjectures-5.1-and-5.2/pdf/Rainbow-and-Marked-Sunflowers-zh.pdf) · [Lean proofs](ALWZ-Sunflower-Conjectures-5.1-and-5.2/lean/) · [Verification report](ALWZ-Sunflower-Conjectures-5.1-and-5.2/VERIFICATION.md)
+
+### [Counterexamples to the structural rank conjecture of Burungale, Skinner and Wan](Counterexamples-to-BSW-Conjecture-5.2/)
+
+Two independent points on the square of an elliptic curve give a 2-adic logarithm matrix of **rank one and rational structural rank two**. This contradicts [BSW Conjecture 5.2](https://arxiv.org/abs/2603.20886) with rational structural rank. The paper also gives a family of absolutely simple Jacobians whose two ranks differ in every algebraic basis of invariant differentials.
+
+[Paper (PDF)](Counterexamples-to-BSW-Conjecture-5.2/pdf/Structural-Rank-Minfeng-Wu.pdf) · [Lean proofs](Counterexamples-to-BSW-Conjecture-5.2/lean/) · [Verification report](Counterexamples-to-BSW-Conjecture-5.2/VERIFICATION.md)
+
+---
+
+[Archive with the original directory names](https://github.com/maximumBaelz/Math/tree/b3766de401789857da26ffb057f5488c56cb4e31)
