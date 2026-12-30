@@ -1,10 +1,28 @@
-# Eichler–Shimura over number fields and the quaternionic case
+# The Generalized Eichler–Shimura Conjecture over Arbitrary Number Fields
 
 **Minfeng Wu** · Research draft · 30 December 2026
 
 [Read the paper](pdf/Eichler-Shimura-Number-Fields.pdf) · [LaTeX source](main.tex) · [Download the Lean companion](Eichler-Shimura-Lean-v3.zip) · [Browse Lean](lean/README.md) · [Verification report in Chinese](lean/REPORT.md) · [Checksums](SHA256SUMS)
 
-The paper studies weight-two cuspidal representations of GL(2) over number fields. Theorem 1 deduces the abelian variety alternatives from the correspondence in [gln at revision 2e2c0bfdd88e](https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474). It identifies the coefficient field, conductor and finite Euler factors. Theorem 3 gives a separate local argument for quaternionic multiplication under its stated hypotheses. Sections 7 and 8 treat Taylor's formulation in ordinary cohomology.
+## Main results
+
+**Theorem 1 · The generalized Eichler–Shimura conjecture in weight two.** Let $K$ be any number field and let $g$ be the degree of the Hecke field of a weight-two cuspidal representation of $\mathrm{GL}_2$ over $K$. Assuming the abelian-variety correspondence in [gln at revision 2e2c0bfdd88e](https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474) as specified in Section 2, the paper obtains a $K$-simple abelian variety $B$, unique up to compatible $K$-isogeny. Its dimension and conductor are determined by two alternatives.
+
+| Endomorphism algebra over $K$ | Dimension of $B$ | Conductor of $B$ for a form of conductor $\mathfrak N$ |
+| --- | --- | --- |
+| The Hecke field | $g$ | $\mathfrak N^{g}$ |
+| A quaternion division algebra over the Hecke field | $2g$ | $\mathfrak N^{2g}$ |
+
+The Euler factors match at **every finite place**, including primes dividing the conductor, with multiplicity one in the first case and two in the second. For a rational Hecke field the two possibilities are an elliptic curve and a quaternionic abelian surface.
+
+**When can the quaternionic case be ruled out?** A real place of $K$ or nonzero monodromy at a single finite place forces dimension $g$. For trivial central character, either of the following also suffices.
+
+- A single finite component is discrete series.
+- The conductor of the form is not a square ideal.
+
+**Theorem 3 · A local result independent of the global correspondence.** Let $A$ be an abelian variety of dimension $2g$ over a finite extension of $\mathbb Q_p$. Suppose a quaternion division algebra with totally real centre of degree $g$ acts on $A$ over that field. Assume the determinant on each two-dimensional multiplicity space is cyclotomic. The local Galois image on the $\ell$-adic Tate module is then abelian for $\ell\ne p$, even in the presence of wild ramification. If the inertia image has order $m$, it is cyclic and a totally ramified cyclic extension of degree $m$ gives good reduction.
+
+Sections 7 and 8 deduce Taylor's Conjecture 3 in ordinary cohomology from the same global input, using the standard Hecke operators and dimensions over $\mathbb Q$.
 
 ## Verification status
 
@@ -12,7 +30,7 @@ The manuscript presents proposed proofs for mathematical review. Its arithmetic 
 
 ## Lean companion
 
-The third edition extends the checks described in Section 9 of the paper. The archive contains the source, the verification scripts, the check logs and a statement-by-statement report. The main arithmetic result is [`NumberFieldES.number_fields`](lean/ESNumberFields.lean). The stronger [`NumberFieldES.arithmetic_and_reduction`](lean/ESArithmeticReduction.lean) takes the cyclic norm and Rosati theorems as explicit inputs.
+The third edition extends the checks described in Section 9. The archive and its matching source tree retain the earlier title, *Eichler–Shimura over number fields and the quaternionic case*. The archive contains the source, the verification scripts, the check logs and a statement-by-statement report. The main arithmetic result is [`NumberFieldES.number_fields`](lean/ESNumberFields.lean). The stronger [`NumberFieldES.arithmetic_and_reduction`](lean/ESArithmeticReduction.lean) takes the cyclic norm and Rosati theorems as explicit inputs.
 
 | Check | Result |
 | --- | --- |
