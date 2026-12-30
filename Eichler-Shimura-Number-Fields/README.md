@@ -1,6 +1,6 @@
 # The Generalized Eichler–Shimura Conjecture over Arbitrary Number Fields
 
-**Minfeng Wu** · Research draft · 30 December 2026
+**Minfeng Wu** · The Hong Kong Polytechnic University · Research draft · 30 December 2026
 
 [Read the paper](pdf/Eichler-Shimura-Number-Fields.pdf) · [LaTeX source](main.tex) · [Download the Lean companion](Eichler-Shimura-Lean-v3.zip) · [Browse Lean](lean/README.md) · [Verification report in Chinese](lean/REPORT.md) · [Checksums](SHA256SUMS)
 
