@@ -1,0 +1,410 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,hmargin=30mm,top=28mm,bottom=29mm,footskip=13mm]{geometry}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{20,61,87}
+\usepackage[colorlinks=true,allcolors=ink,
+ pdfauthor={Minfeng Wu},
+ pdftitle={Eichler-Shimura over number fields and the quaternionic case},
+ pdfsubject={Research draft. A deduction from gln and an independent local restriction on quaternionic multiplication.}]{hyperref}
+\usepackage{bookmark}
+
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\theoremstyle{definition}
+\newtheorem*{inputthm}{Correspondence input}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\R}{\mathbf R}
+\newcommand{\C}{\mathbf C}
+\newcommand{\bQ}{\overline{\mathbf Q}}
+\newcommand{\N}{\mathfrak N}
+\newcommand{\OF}{\mathcal O_F}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Frob}{\operatorname{Fr}}
+\newcommand{\GL}{\mathrm{GL}}
+
+\newcommand{\Isog}{\sim_F}
+\newcommand{\code}[1]{{\small\texttt{#1}}}
+\newcommand{\gsrc}[2]{\href{https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/#1}{#2}}
+\setlength{\parindent}{1.3em}
+\setlength{\emergencystretch}{1.5em}
+\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+\raggedbottom
+\newcommand{\Fr}{\operatorname{Fr}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\OK}{\mathcal O_K}
+\newcommand{\A}{\mathbf A}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Lie}{\operatorname{Lie}}
+\newcommand{\Br}{\operatorname{Br}}
+\newcommand{\Nm}{\operatorname{N}}
+\linespread{1.085}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Eichler--Shimura over number fields\\[4pt] and the quaternionic case\par}
+\vspace{12pt}
+{\large Minfeng Wu\par}
+\vspace{4pt}
+{\small Research draft \enspace\textperiodcentered\enspace 30 December 2026\par}
+\end{center}
+\begin{abstract}
+We deduce the weight-two Eichler--Shimura alternatives over arbitrary number fields from the abelian-variety correspondence stated in the Lean project \emph{gln}. We identify the field of coefficients, all finite Euler factors, the conductor and the splitting fields forced by the Lie algebra. Separately, we prove a local restriction on quaternionic multiplication. With totally real centre and cyclotomic determinant, the local action on the \(\ell\)-adic Tate module is abelian for \(\ell\ne p\), including at wildly ramified places. Thus for trivial central character a single finite discrete-series component forces the smaller dimension. The local argument is independent of the proposed correspondence.
+\end{abstract}
+
+\section{The two alternatives}\label{s:theorem}
+Let \(K\) be a number field and \(\pi\) a unitary cuspidal automorphic representation of \(\GL_2(\A_K)\) cohomological with trivial coefficients. Write \(\N\) for its exact finite conductor and \(\omega\) for its finite-order central character. At \(v\nmid\N\) put \(q_v=\#k_v\), let \(\alpha_v,\beta_v\) be the unitary-normalized Satake parameters and put
+\[
+ a_v=\sqrt{q_v}(\alpha_v+\beta_v),\qquad
+ s_v=\alpha_v\beta_v,\qquad E=\Q(a_v,s_v:v\nmid\N),\qquad g=[E:\Q].
+\]
+Write \(R_v(q_v^{-s})=L_v(\pi,s-\tfrac12)^{-1}\). At good places \(R_v(T)=1-a_vT+q_vs_vT^2\).
+For an abelian variety \(B\) use \(P_{B,v}(T)=\det(1-T\Fr_v^{-1}\mid (V_\ell(B)^\vee)^{I_v})\), with arithmetic Frobenius and \(\ell\) prime to \(q_v\).
+
+\begin{thm}\label{t:global}
+Assume the correspondence input of Section~\ref{s:bridge} with the classical interpretation specified there. There is a \(K\)-simple abelian variety \(B\) with a chosen identification of the centre of \(D=\End_K^0(B)\) with \(E\). For an integer \(d\in\{1,2\}\),
+\begin{equation}\label{eq:global}
+ [D:E]=d^2,\qquad \dim B=dg,\qquad \mathfrak f_B=\N^{dg},\qquad
+ P_{B,v}(T)=\prod_{\psi:E\hookrightarrow\C}\psi(R_v(T))^d .
+\end{equation}
+Here \(\mathfrak f_B\) denotes the conductor of \(B\) and \(R_v\in\mathcal O_E[T]\) at \emph{every} finite place. The matched pair is unique up to compatible \(K\)-isogeny. The algebra \(D\) splits over every field factor of \(E\otimes_\Q K\).
+
+If \(K\) has a real place or some finite local parameter has nonzero monodromy, then \(d=1\). If \(\omega=1\), the same conclusion holds whenever a finite component is discrete series or \(\N\) is not a square ideal.
+\end{thm}
+
+For rational eigenvalues, the alternatives give an elliptic curve or a quaternionic abelian surface. The surface alternative occurs over some imaginary quadratic fields. Section~\ref{s:cons} gives an example and a bound on the extension needed for good reduction.
+\newpage
+\section{The correspondence and its conventions}\label{s:bridge}
+The global input is the statement on Hodge--Tate weights \(0,1\) of \cite{GLN}. We use three of its clauses, called \code{Correspondence}, \code{Forms} and \code{EveryPlace}. We use the word \emph{pair} for a simple abelian variety over \(K\) with a chosen complex embedding of the centre of its rational \(K\)-endomorphism algebra. Write \(E_P\subset\C\) for this image.
+
+\begin{inputthm}
+In the notation of \cite{GLN}, the matching relation identifies isogeny classes of pairs with weight-one systems up to agreement of Satake parameters off a finite set. The systems are precisely those of unitary cuspidal forms whose infinitesimal parameters at each embedding lie in \(\{\tfrac12,-\tfrac12\}\). For a match of rank \(n\), let \(d\) be the index given by \(\dim_\Q\End_K^0(B)=d^2[E_P:\Q]\). Then
+\[
+ d\mid n,\qquad 2\dim B=nd[E_P:\Q],\qquad
+ 2d\mid n\quad\text{if \(K\) has a real place}.
+\]
+The centre is totally real or CM. It is the smallest subfield of \(\C\) containing almost all arithmetic traces. At \(\tau:K\hookrightarrow\C\) the selected central eigenspace of the tangent space has dimension \(d\) times the multiplicity of \(-\tfrac12\) at \(\tau\).
+
+For each embedding of the centre there is a corresponding form and a Tate constituent of multiplicity \(d\). The local clauses give integral inverse Euler polynomials over the centre, the spherical criterion for unramifiedness of the full Tate representation, compatibility of Weil--Deligne parameters including monodromy, and the product over embeddings with multiplicity \(d\). The conductor exponent of the variety is \(d[E_P:\Q]\) times the exponent of the form.
+\end{inputthm}
+
+\paragraph{Archimedean parameters.}
+Choose an embedding of \(K\) into \(\bQ\) to use the project's field convention. Take the continuous vectors in the cuspidal Hilbert-space realization on the subgroup of determinant norm one. The extension across the positive real centre has twist zero. We use the \gsrc{Results/Main.lean\#L109-L120}{component statement} of \cite{GLN} to identify the local parameters with those of the restricted tensor product. The real component is the discrete series of lowest weight two. At a complex place the characters of normalized induction are \(z/|z|\) and its inverse. The resulting parameters at either embedding are \(\{\tfrac12,-\tfrac12\}\), as in \cite[\S2.4]{Rag} and the \gsrc{Challenge.lean\#L794-L848}{archimedean conventions} of \cite{GLN}. The term weight one refers to motivic weight.
+
+\paragraph{Finite places.}
+The spherical operator on \(q_v+1\) right cosets has eigenvalue \(q_v q_v^{-1/2}\alpha_v+q_v^{1/2}\beta_v\). The central double coset acts by \(s_v\). This gives \(X^2-a_vX+q_vs_v\) in \cite[(2.2.5)]{ACC}. The twist \(\pi|\det|^{-1/2}\) used for Euler factors shifts \(s\) by \(-1/2\) and preserves the conductor. We use the usual local correspondence and newvector normalization \cite{Sch,Schm}. In \gsrc{Challenge.lean\#L29297-L29325}{the local definitions} the Tate representation is dualized before taking invariants and inverse Frobenius. At a good place this recovers arithmetic Frobenius on the covariant Tate module. We keep this convention throughout. With nonzero monodromy, replacing the dual of the inertia coinvariants by the dual of the inertia invariants can change the answer.
+\newpage
+\section{Construction of the matched variety}\label{s:proof}
+Apply the input to the parameters in Section~\ref{s:bridge}. In detail, \code{Forms} gives a weight system for \(\pi\). Take its class modulo equality of almost all Satake multisets, then take the inverse image under the correspondence. A representative of this inverse image supplies a pair \(P=(B,\iota)\), unique up to isogeny respecting \(\iota\). Its rational \(K\)-endomorphism algebra \(D\) is a division algebra by simplicity. The centre of the integral endomorphism ring spans the rational centre, by clearing denominators. A unital map on this order extends uniquely to the rational centre. The identities for \(n=2\) give \(d=1\) or \(2\), \(\dim B=d[E_P:\Q]\), and \(d=1\) when there is a real place. Thus \(D\) is its centre or a quaternion division algebra over its centre.
+
+\paragraph{The field and the exact conductor.}
+The trace clause gives \(E_P\subset E\). Conversely the good characteristic polynomial in \gsrc{Challenge.lean\#L29333-L29346}{\code{EulerFactorsAt.hecke}} has coefficients in \(E_P\) and equals \(X^2-a_vX+q_vs_v\) at every spherical place. Hence \(E=E_P\), even if a different finite set was omitted when generating the field by traces. At \(v\), the exponent of \(\pi_v\) is \(\operatorname{ord}_v\N\), giving the conductor in \eqref{eq:global}. Good reduction is equivalent to \(v\nmid\N\) by the spherical criterion and N\'eron--Ogg--Shafarevich \cite[Thm.~1]{ST}.
+
+\paragraph{Changing the central embedding.}
+Fix \(\psi:E\hookrightarrow\C\), and let \(P'\) retain \(B\) with central embedding \(\psi\iota\). The input supplies a form \(\pi_\psi\) and inverse polynomials \(R'_v\) over \(\psi(E)\). Choose \(\ell\nmid q_v\) and \(\lambda':\psi(E)\hookrightarrow\overline{\Q}_\ell\). The two labels \((P,\lambda'\psi)\) and \((P',\lambda')\) select the very same Tate constituent, since the maps on central endomorphisms coincide. Its dimension gives \(\operatorname{rank}(\pi_\psi)=2\). Its determinant on the dual inertia invariants gives
+\[
+  \lambda'(\psi R_v)=\lambda'(R'_v).
+\]
+Thus \(R'_v=\psi R_v\) for bad places as well. The product clause now gives \eqref{eq:global} at \(T=q_v^{-s}\) for every \(s\in\C\). These values cover \(\C^\times\), so the identity holds in \(\C[T]\). In particular the construction requires no prior choice of conjugate forms. At each good place the polynomial recovers both the trace and the central eigenvalue of \(\pi_\psi\). Hence strong multiplicity one identifies this family with the usual Hecke conjugates.
+
+\paragraph{Splitting over the compositum.}
+The separable algebra \(E\otimes_\Q K\) is a product of fields. Let \(L\) be a factor and \(U_L\) the corresponding summand of \(\Lie B\). Choose \(L\hookrightarrow\C\) extending the fixed embedding of \(E\), and write \(\tau\) for its restriction to \(K\). The two restrictions determine this point of the product uniquely. Base change identifies \(U_L\otimes_L\C\) with the central eigenspace for \(\iota\) on \(\Lie(B_\tau)\). Its dimension is \(d\), since \(-1/2\) occurs once. Differentiating endomorphisms yields
+\[
+ D\otimes_E L\longrightarrow\End_L(U_L).
+\]
+This unital map is injective by simplicity. Both sides have dimension \(d^2\), hence it is an isomorphism. This includes each compositum \(EK\) obtained from compatible embeddings. The remaining assertions of Theorem~\ref{t:global} follow in Section~\ref{s:cons}.
+\newpage
+\section{A local restriction on quaternionic multiplication}\label{s:local}
+In this section \(K_v\) is a finite extension of \(\Q_p\) with residue field \(\mathbf F_q\), \(q=p^f\). Let \(A/K_v\) have dimension \(2g\). Suppose a quaternion division algebra \(D\) with centre \(E\) of degree \(g\) over \(\Q\) acts by rational endomorphisms defined over \(K_v\). Fix \(\ell\ne p\), put \(\Omega=\overline{\Q}_\ell\), and take the covariant module \(V=V_\ell(A)\otimes\Omega\).
+
+\begin{lem}\label{l:good}
+The variety \(A\) has potentially good reduction.
+\end{lem}
+\begin{proof}
+Pass to a semistable extension \cite[Exp.~IX, Thm.~3.6]{SGA}. Endomorphisms extend to the N\'eron model, preserving the maximal torus in its connected special fibre. If its rank were \(t>0\), the rational cocharacter space would be a nonzero unital left \(D\)-module. Thus \(4g\mid t\) although \(t\le 2g\). With zero toric rank, semistable reduction is good.
+\end{proof}
+
+After a finite extension giving good reduction, specialization embeds \(D\) in the rational geometric endomorphism algebra of the special fibre. The rational endomorphism algebra acts faithfully even after scalar extension to \(\Omega\) \cite[Thm.~10.15]{Mil}. Hence each summand for \(\tau:E\hookrightarrow\Omega\) is nonzero. In fact
+\[
+ V=\bigoplus_{\tau} U_\tau\otimes_\Omega W_\tau,\qquad
+ D\otimes_{E,\tau}\Omega=\End_\Omega U_\tau,\qquad
+ \dim U_\tau=\dim W_\tau=2 .
+\]
+Indeed the characteristic polynomial of any generator of \(E/\Q\) on the Tate module is rational \cite[Thm.~10.9 and Prop.~10.20]{Mil}. Its conjugate eigenvalues have equal multiplicities, hence multiplicity four. The Galois group commutes with the action of \(D\), so acts on the \(W_\tau\).
+
+\begin{thm}\label{t:local}
+Assume \(E\) is totally real and \(\det W_\tau=\chi_\ell\), the cyclotomic character, for every \(\tau\). The Galois image on \(V\) is abelian. Its inertia image \(\Gamma\) is cyclic of order \(m\), with \(\Q(\zeta_m)^+\subset E\) and \(m_{p'}\mid q-1\), where \(m_{p'}\) is the prime-to-\(p\) part. A totally ramified cyclic extension of degree \(m\) gives good reduction.
+\end{thm}
+
+\paragraph{Realizing Frobenius on one special fibre.}
+Let \(G=G_{K_v}\), \(I=I_v\), \(H=\ker(I\to\GL(V))\). By Lemma~\ref{l:good}, \(I/H=\Gamma\) is finite. In \(G/H\) the closed subgroup generated by a lift of arithmetic Frobenius maps isomorphically onto \(\widehat\Z\), since sending \(1\) to this lift defines a section. Its fixed field \(M\) is totally ramified of degree \(m\) with inertia \(H\). Thus \(A_M\) has good reduction. On its special fibre \(A_0/\mathbf F_q\) the lift acts as the \(q\)-power Frobenius \(j\). Over a Galois closure the descent action of inertia gives \(\Gamma\subset\End^0_{\overline{\mathbf F}_q}(A_0)^\times\) on the same fibre. These actions agree with those on \(V\) by reduction of prime-to-\(p\) torsion and commute with \(D\) \cite{ST,Jor,Mat}. More explicitly, the lift fixes \(M\) and acts on the residue field by raising coordinates to the \(q\)-th power. The groups of \(\ell^a\)-torsion of the good model are finite \'etale. Specialization therefore identifies its matrix on \(V\) with that of the endomorphism \(j\). This avoids identifying a semilinear map with an endomorphism before descent.
+\newpage
+\section{The quaternion algebra forced by noncommutation}\label{s:brauer}
+Write \(S=\End^0_{\overline{\mathbf F}_q}(A_0)\). The centralizer of \(D\) in \(S\) is an \(E\)-algebra. For any \(E\)-subalgebra \(C\) of it, the action
+\[
+ C\otimes_{E,\tau}\Omega\ \longrightarrow\ \End_\Omega(W_\tau)
+\]
+is injective. Indeed the faithful action of \(S\otimes_\Q\Omega\) restricts to \(C\otimes_\Q\Omega\), whose \(\tau\)-factor acts only on \(U_\tau\otimes W_\tau\). Taking \(C=E[\Gamma,j]\) shows that the action of \(\Gamma\) on each \(W_\tau\) is faithful. For \(x\in\Gamma\), \(x+x^{-1}\in E\). Cayley--Hamilton makes it scalar on each block because \(\det x=1\) there. These block scalars form exactly the image of \(E\otimes_\Q\Omega\). The image of \(x+x^{-1}\) in \((S/E)\otimes_\Q\Omega\) is therefore zero. Faithful scalar extension gives the claim.
+
+\begin{lem}\label{l:impossible}
+Suppose \(x\in\Gamma\) has order \(n\), an odd prime or \(4\). The relation \(yxy^{-1}=x^{-1}\) is impossible in either of the following situations.
+\begin{enumerate}
+\setlength\itemsep{0pt}
+\item \(y\in\Gamma\) and \(n\) is a power of \(p\).
+\item \(y=j\), and either \(p\mid n\) or \(q\equiv-1\pmod n\).
+\end{enumerate}
+\end{lem}
+\begin{proof}
+Put \(c=1\) in the first case and \(c=q\) in the second. On each \(W_\tau\) the eigenvalues of \(x\) are a primitive \(n\)-th root and its inverse. Thus \(y\) interchanges the two lines and \(y^2=-c\) by its determinant. Put \(L=\Q(\zeta_n)\) and \(T=L^+\). Identify \(T\subset E\) via \(\zeta_n+\zeta_n^{-1}\mapsto x+x^{-1}\). Since \(E\) is totally real, \(E[x]=EL\). The four elements \(1,x,y,xy\) are linearly independent on each block by their diagonal and off-diagonal actions. They span
+\[
+ C=E[x,y]\simeq (L/T,-c)\otimes_T E ,
+\]
+where the cyclic algebra is generated by \(L\) and a symbol acting by complex conjugation and squaring to \(-c\).
+
+Choose \(b\) so all geometric endomorphisms of \(A_0\) are defined over \(\mathbf F_{q^b}\). This is possible by finite generation. The algebra \(D\otimes_E C\) acts as the full matrix algebra on each four-dimensional block. Its centralizer in \(S\) is precisely \(E\), by the same descent of block scalars. Since the \(q^b\)-Frobenius commutes with all of \(S\), we have \(j^b\in E\). All conjugates of this real Weil number have modulus \(q^{b/2}\), so \(j^{2b}=q^b\). Tate's theorem over \(\mathbf F_{q^{2b}}\) gives \(S\simeq M_{2g}(H_{p,\infty})\), where \(H_{p,\infty}\) is the rational quaternion algebra ramified at \(p,\infty\) \cite[Thm.~2(d)]{Tate}. The centralizer of \(E\) in \(S\) has degree \((4g)/g=4\) over \(E\). The map from \(D\otimes_E C\) into this centralizer is unital and injective by simplicity. Both sides have dimension \(16\) over \(E\). Thus they agree. By the centralizer theorem the class of this algebra is obtained from that of \(S\) by restriction to \(E\). In the Brauer group,
+\begin{equation}\label{eq:br}
+ [D]+[C]=[H_{p,\infty}\otimes_\Q E].
+\end{equation}
+\newpage
+We compute the class already over \(T\). At each real place both \((L/T,-c)\) and \(H_{p,\infty}\otimes_\Q T\) are ramified. Away from \(p\) and the rational prime dividing \(n\), both split. Indeed \(L/T\) is unramified or split there and \(-c\) is a unit.
+
+If \(p\mid n\), only the unique place over \(p\) remains, since \(n=p\) or \(n=4\) with \(p=2\). The sum of the local invariants is zero, so the classes agree. Otherwise \(c=q\) and \(p^f\equiv-1\pmod n\). Write \(\operatorname{ord}_n(p)=2h\). Then \(f\equiv h\pmod{2h}\). At each \(w\mid p\), the decomposition group of \(L/\Q\) is generated by \(p\bmod n\) and contains complex conjugation. Thus \([T_w:\Q_p]=h\) and \(L/T\) is unramified quadratic there. The norms from this unramified quadratic extension are exactly the elements of even valuation. Base change multiplies a Brauer invariant by the local degree. Consequently
+\[
+ \operatorname{inv}_w(L/T,-q)
+   =\frac{f}{2}=\frac{h}{2}
+   =\operatorname{inv}_w(H_{p,\infty}\otimes_\Q T)\quad\text{in }\Q/\Z .
+\]
+The only remaining place is the unique one over the prime dividing \(n\). Reciprocity again gives equality, including for \(n=4\) \cite{Voi,Stev}. Extending to \(E\) now contradicts \eqref{eq:br}, which would make \([D]=0\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{t:local}]
+In a fixed \(W_\tau\), \(\Gamma\) is a finite subgroup of \(\SL_2(\Omega)\). Its wild inertia subgroup \(P\) is a normal \(p\)-group with cyclic quotient of order prime to \(p\).
+
+Suppose \(P\) is nonabelian. Its representation is irreducible by semisimplicity in characteristic zero. Its nontrivial centre acts by determinant-one scalars, so \(p=2\) and \(Z(P)=\{\pm1\}\). Lift a nonidentity central element of \(P/Z(P)\) to \(x\) and choose \(y\in P\) not commuting with \(x\). Their commutator is \(-1\). Thus \(x\) is conjugate to \(-x\), has trace zero and satisfies \(x^2=-1\). Lemma~\ref{l:impossible} applies with \(n=4\).
+
+Suppose \(P\) is abelian but \(\Gamma\) is not. Then \(P\) cannot be central since the quotient is cyclic. Its two distinct character lines must be exchanged by some \(y\in\Gamma\), or the entire group would be diagonal. Hence \(2\mid[\Gamma:P]\) and \(p\) is odd. For an element \(x\in P\) of order \(p\), this interchange inverts \(x\), again impossible.
+
+Now \(\Gamma\) is abelian. Its diagonalization embeds it by either character into \(\Omega^\times\), so it is cyclic. If \(m>2\), \(j\) either fixes the two lines or exchanges them. Exchange would invert any element \(x\) of odd prime order \(n\mid m\), or of order four if \(m\) is a power of two. When \(p\nmid n\), tame Frobenius acts by \(q\)-th powers, so \(q\equiv-1\bmod n\). Both cases contradict Lemma~\ref{l:impossible}. For \(m\le2\) inertia is scalar. In all cases \(j\) centralizes \(\Gamma\). It acts by \(q\)-th powers on the prime-to-\(p\) quotient. Therefore \(G/H=\Gamma\times\widehat{\Z}\), giving the asserted cyclic extension and \(m_{p'}\mid q-1\). Applying the trace argument to a generator gives the claimed subfield.
+\end{proof}
+
+\paragraph{A restriction at the ramified primes of \(D\).}
+If \(m>2\), the generator of inertia gives the quadratic field \(E(\zeta_m)\) in the centralizer of \(D\) in \(S\). No finite place \(\lambda\nmid p\) ramified in \(D\) splits in that field. Indeed, for \(\ell\) below \(\lambda\), the corresponding \(E_\lambda\)-space of the special fibre has dimension four. It is a free module of rank one over \(D_\lambda\). Its commutant is the opposite division algebra, into which \(E(\zeta_m)\otimes_E E_\lambda\) injects by faithfulness. A split quadratic algebra would give a nontrivial idempotent.
+\newpage
+\section{Consequences for forms and good reduction}\label{s:cons}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{t:global}]
+Assume \(d=2\). Lemma~\ref{l:good} forces zero monodromy at every finite place. This proves the nonzero-monodromy criterion for all central characters.
+
+Suppose now that \(\omega=1\). The good Hecke traces are real by unitarity and self-duality. The centre clause in \cite{GLN} gives a totally real or CM field, so \(E\) is totally real. For every \(\ell\) the two-dimensional factors of the covariant Tate module have determinant \(\chi_\ell\). Indeed their determinants at good places away from \(\ell\) are \(q_v\) by the matched polynomials, so the assertion follows by Chebotarev and continuity. These factors are exactly the multiplicity spaces for \(D\) by the isotypic decomposition, or by Faltings' endomorphism theorem \cite{Fal}.
+
+Apply Theorem~\ref{t:local} with \(\ell\nmid q_v\). Each local Frobenius-semisimplified parameter is a sum of two characters with zero monodromy. Dualizing and twisting back preserve this property. The local correspondence for the generic representation \(\pi_v\) forces a principal series. The two characters on inertia are inverse, hence their Artin conductors are equal. They are integers by local class field theory, so \(\operatorname{ord}_v\N\) is even. This proves both remaining assertions.
+\end{proof}
+
+If \(d=2\) and \(\omega=1\), both inertia characters are nontrivial at a bad place. Thus \(R_v=1\). Also \(\varphi(m)\mid 2g\), since \(\Q(\zeta_m)^+\subset E\). If \(p-1\nmid 2g\) then \(p\nmid m\), so bad reduction at that place forces exponent exactly two. In particular this holds for \(p>2g+1\).
+
+\paragraph{When the determinant is automatic.}
+For a global abelian variety of dimension \(2g\) with \(D=\End_K^0(A)\) totally indefinite quaternionic over totally real \(E\) of degree \(g\), a polarization over \(K\) gives the determinant hypothesis at every place. Positivity of Rosati \cite[Ch.~I, Thm.~14.3]{Mil} prevents it from interchanging real central idempotents, whose product would vanish. It fixes \(E\) pointwise and has orthogonal type, since a symplectic adjoint on \(M_2(\R)\) fails positivity. The different \(E\)-summands are mutually orthogonal. In each \(U_\tau\otimes W_\tau\), the polarization pairs the first factor by a symmetric form fixed up to scalar by its adjoint involution. The remaining factor is a nondegenerate alternating pairing on \(W_\tau\) with multiplier \(\chi_\ell\). In dimension two this multiplier is the determinant.
+
+\begin{cor}\label{c:globalgood}
+Suppose an abelian variety \(A\) over a number field \(K\) satisfies the hypotheses of Theorem~\ref{t:local} at every finite place. Let \(M_0\) be the least common multiple of the inertia orders at the bad places, with \(m_v=|\Gamma_v|\) and empty value one. A cyclic extension of degree \(M_0\) or \(2M_0\) gives everywhere good reduction. If \(8\nmid M_0\), degree \(M_0\) suffices and is minimal among all extensions. For \(E=\Q\) this minimal degree divides \(12\).
+\end{cor}
+\begin{proof}
+Apply Grunwald--Wang to the totally ramified cyclic extensions of Theorem~\ref{t:local}. The exceptional case requires \(8\mid M_0\) \cite[Prop.~2.1 and Thm.~2.3]{Wang}. In any extension giving good reduction, each local inertia subgroup lies in the original kernel. Its index in inertia is the ramification index, which is therefore divisible by \(m_v\). Summing local degrees over \(v\) shows \(m_v\) divides the global degree. For \(E=\Q\), the orders lie in \(\{1,2,3,4,6\}\).
+\end{proof}
+
+\paragraph{An example.}
+Cremona et al.~\cite[Thm.~1.2]{CDPSV} give a rational Bianchi form over \(\Q(\sqrt{-7})\) of level \((175)\) and an associated surface with quaternionic multiplication of discriminant \(15\). The level is a square ideal since \(7\) ramifies. In fact \((175)=(5\mathfrak p_7)^2\), where \(\mathfrak p_7\) is the unique prime over \(7\).
+\newpage
+\section{Taylor's formulation in ordinary cohomology}\label{s:taylor}
+Here we give the classical reduction explicitly. Use Taylor's \(Y_1(\mathfrak n)\) and a Hecke character \(\theta\) in \(H^{[K:\Q]}(Y_1(\mathfrak n),\C)\), with the standard double cosets as specified below. A character is nontrivial in the sense of \cite[p.~437]{Tay} if for some totally positive \(w\equiv 1\bmod\mathfrak n\) generating a prime ideal \(\mathfrak p\), its \(T_{\mathfrak p}\)-eigenvalue differs from \(1+q_{\mathfrak p}\).
+
+\begin{lem}\label{l:boundary}
+Such a nontrivial character occurs in the cuspidal spectrum with trivial coefficient system and with exact conductor dividing \(\mathfrak n\).
+\end{lem}
+\begin{proof}
+We recall the boundary calculation for \(\GL_2\) \cite[\S\S2--3]{Har}. Put \(r=r_1(K)\), \(s=r_2(K)\) and \(b=r+2s\). At a cusp the additive unipotent lattice has rank \(b\), and the effective group of diagonal units has rank \(r+s-1\). Finite stabilizers are handled by taking invariants in characteristic zero. In the extension spectral sequence for degree \(b\), the exterior power of the unipotent dual has degree \(i\ge s+1\).
+
+The diagonal weights are products over subsets of the embeddings. A nontrivial character of a free abelian group has zero cohomology, as one generator minus the identity acts invertibly. For a weight trivial on a finite-index subgroup of units, Dirichlet's unit theorem makes the vector of counts at real places and conjugate pairs proportional to \((1,\ldots,1,2,\ldots,2)\). Real counts are zero or one, complex counts at most two. The intermediate proportion \(1/2\) can occur only for \(r=0\) and then has degree \(s\). Thus only the top exterior power contributes.
+
+At \(\mathfrak p=(w)\) as above, the top exterior power has eigenvalue \(1+q_{\mathfrak p}\). To see the normalization, represent a cusp by an adele with component \(1\) at \(\mathfrak p\), integral at the level, and diagonal elsewhere. This follows by Iwasawa decomposition, weak approximation on the diagonal and additive approximation on the unipotent. Representatives are the \(q_{\mathfrak p}\) triangular matrices with diagonal \((w,1)\) and upper entry varying modulo \(\mathfrak p\), and \(\operatorname{diag}(1,w)\). Choose the upper entries in \(\mathfrak n\) and sufficiently divisible at the finitely many other denominators. Left translation by the rational inverse returns each branch to the cusp. At level primes the rational matrices reduce to the identity, and at the other primes away from \(\mathfrak p\) conjugation by the chosen diagonal preserves integrality for these entries. The induced scalings of the top exterior class are respectively \(q_{\mathfrak p}^{-1}\) and \(q_{\mathfrak p}\). Indeed on the additive radical conjugation scales by the ratio of the diagonal entries, with inverse ratio for the left correction. In the top exterior power the resulting real determinants are the field norms of these ratios. The unit quotient is unchanged. The sum is \(q_{\mathfrak p}\cdot q_{\mathfrak p}^{-1}+q_{\mathfrak p}\).
+
+The boundary exact sequence places \(\theta\) in interior cohomology. This is a subquotient of square-integrable cohomology. Indeed compactly supported closed forms project to \(L^2\)-harmonic forms, and the kernel maps to zero in ordinary cohomology by pairing with compactly supported closed complementary forms. For nonorientable components one uses the orientation system in this pairing. The construction commutes with finite Hecke correspondences. Residual determinant characters also have eigenvalue \(1+q_{\mathfrak p}\) since \(w\) is totally positive and ray principal. The remaining spectrum is cuspidal. The \(U_1(\mathfrak n)\)-fixed vector gives the conductor bound by local newform theory \cite{Schm}.
+\end{proof}
+\newpage
+\section{Comparison with the stated conjectures}\label{s:compare}
+
+\begin{cor}\label{c:taylor}
+Under the input of Section~\ref{s:bridge}, Taylor's Conjecture~3 \cite[p.~438]{Tay} holds for the usual spherical Hecke operators, with dimensions taken over \(\Q\).
+\end{cor}
+\begin{proof}
+Let \(\theta\) be as in Lemma~\ref{l:boundary}. In Theorem~\ref{t:global} take the resulting \(\pi\). Then \(a_v=\theta(T_v)\) and \(s_v=\theta(S_v)\) away from \(\mathfrak n\), so \(E=E_\theta\) by the cofinite trace clause and the good polynomials. Set \(A=B^{2/d}\). This has dimension \(2g\) and \(\End_K^0(A)=M_{2/d}(D)\), a quaternion algebra over \(E\) split by each compositum \(EK\). If \(K\) has a real place, \(A=B^2\) with \(\End_K^0(B)=E\). At \(v\nmid\mathfrak n\) we obtain
+\[
+ \#A(k_v)=\Nm_{E/\Q}(1-\theta(T_v)+q_v\theta(S_v))^2 .
+\]
+A number field in \(M_{2/d}(D)\) generates with \(E\) a commutative semisimple algebra of \(E\)-dimension at most two, as seen over an algebraic closure in \(M_2\). Its rational degree is at most \(2g<2\dim A\). This excludes CM defined over \(K\) in Taylor's sense. The same bound for \(B\) is \(dg<2\dim B\). No assertion of geometric simplicity is needed.
+\end{proof}
+
+\paragraph{Two conventions in the printed text.}
+The dimensions in Definition~2 of \cite[p.~437]{Tay} use \([E:K]\), although \(K\) need not be a subfield of \(E\). We use \([E:\Q]\). On p.~436 the printed intermediate level for \(T_{\mathfrak p}\) is \(U_1(\mathfrak n\mathfrak p)\). The standard double coset uses \(U_1(\mathfrak n)\cap U_0(\mathfrak p)\), counting each right coset once. If the finer level is used, its extra covering degree must be removed from the ordinary trace.
+
+For instance, over \(\Q\) at level \(11\) and prime \(23\), the map from the finer level to the mixed level has degree \(22\). It chooses a generator of a cyclic subgroup of order \(23\) in the presence of the marked point of order \(11\). Both degeneracy maps factor through it. No nonidentity automorphism of the elliptic curve fixes the marked point of order eleven. The newform \cite{LMF} has \(a_{23}=-1\) and \(s_{23}=1\). As \(23\equiv1\bmod 11\), this prime also witnesses nontriviality. Without division by \(22\) the proposed surface would have \(46^2=2116\) points, above the Weil bound \((1+\sqrt{23})^4<1296\). The standard count for the square of the associated elliptic curve is \(25^2=625\).
+
+\paragraph{Other formulations.}
+For integral eigenvalues the trace field is \(\Q\), and \eqref{eq:global} gives the two exact conductors and finite \(L\)-functions of \cite[Conj.~1.1]{GMS}. A surface in the second case has \(\End_K^0(B)\) a rational quaternion division algebra. There is no need for the narrow class number to be one in this assertion.
+
+For cuspidal new eigenclasses of \cite[Conj.~2.1]{GM}, transfer from the quaternion algebra by Jacquet--Langlands \cite{JL} gives the indicated weight and exact level. At a finite prime of the quaternion discriminant, invariance by the units of a maximal order gives an unramified norm character, which transfers to an unramified twist of Steinberg. At split places one uses the newvector conductor. Their distinguished prime occurs once, so only the dimension-\(g\) alternative remains. This application concerns the transferred cuspidal new system. It does not identify the proposed analytic period lattice with the variety.
+\newpage
+\section{Scope of the proofs and verification}\label{s:scope}
+\paragraph{Global dependence.}
+Theorem~\ref{t:global} is a deduction from the stated correspondence. Its arithmetic existence step is entirely due to the external input. The proof neither constructs that correspondence independently nor verifies the full contents of \cite{GLN}. All source references use commit \code{2e2c0bfdd88e}. The main declaration is
+\begin{center}
+\gsrc{Results/Main.lean\#L211-L221}{\code{Results.weights\_zero\_one\_iff\_abelian\_varieties}}.
+\end{center}
+The statement file defines the \gsrc{Challenge.lean\#L19092-L19149}{geometric pair and tangent eigenspace}, the \gsrc{Challenge.lean\#L19316-L19337}{weight correspondence}, the \gsrc{Challenge.lean\#L24480-L24505}{automorphic identification}, and \gsrc{Challenge.lean\#L29333-L29385}{local comparison and the product formula}.
+
+\paragraph{The deduction in Lean.}
+The companion file \code{ArbitraryES.lean} takes an upstream cuspidal form and the explicit rank, unitarity and infinite parameters in \code{ParallelTwo}. Its theorem \code{NumberFieldES.arbitrary\_field} takes the three correspondence clauses as arguments. The coefficient field, family of conjugates and local conductor exponents are outputs. The proof compares two central labels on one Tate constituent, then converts evaluation at \(q_v^{-s}\) to an identity in \(\C[T]\). Its conclusion also records the compatible isogeny, endomorphism rank, Lie dimensions and real-place restriction. The separate \code{from\_gln} instantiates the three clauses from the named upstream result.
+
+We built the public \code{Challenge.lean}. The checks used Lean 4.34.1. This statement file contains proof placeholders. For \code{arbitrary\_field}, the companion diagnostic finds 36 declarations directly referring to \code{sorryAx} reachable from the statement, and the same 36 from the statement together with the proof. This test detects no extra placeholder dependencies in that deduction. Both top-level axiom reports still include \code{sorryAx}. We did not rebuild the upstream proof module \code{Results.All}. A second check using the prior compiled statement produced the same dependency counts. The two compiled statement files have identical SHA-256 digests. The separate verification project \cite{MIT} reports five of eight checks passed, one running and two without a verdict at its dated update.
+
+\paragraph{Independent arguments.}
+The local proof in Sections~\ref{s:local}--\ref{s:brauer} and Corollary~\ref{c:globalgood} use classical results only. For comparison, see Jordan's analysis of surfaces \cite[\S3]{Jor} and Matsuda's inertia bounds and cyclicity criterion \cite[Props.~5.6--5.8]{Mat}. Matsuda's Proposition~5.8 gives cyclicity under a restriction on the residue characteristic. The argument in Lemma~\ref{l:impossible} treats wild inertia and the Frobenius action together. Our hypotheses include the determinant condition at every embedding. No priority claim is made.
+
+The six lemmas in \code{Algebra.lean} check the splitting dimension argument, the torus obstruction, two quadratic identities, the parity calculation and the point-count inequality using Mathlib alone. The classical interpretation of the global clauses, the cohomology argument and the remaining steps about reduction, local parameters and Brauer groups are written mathematics. These arguments still require mathematical review.
+
+\paragraph{Acknowledgement.}
+OpenAI Codex assisted with the arguments, literature checks, Lean code and drafting. This version is a research draft.
+\newpage
+{\small
+\phantomsection
+\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{CDPSV}
+\setlength{\itemsep}{9pt plus 1pt}
+\bibitem[ACC]{ACC}
+P.~B.~Allen, F.~Calegari, A.~Caraiani, T.~Gee, D.~Helm, B.~V.~Le Hung, J.~Newton, P.~Scholze, R.~Taylor and J.~A.~Thorne.
+\href{https://arxiv.org/pdf/1812.09999\#page=25}{Potential automorphy over CM fields}.
+arXiv:1812.09999, \S2.2, formula (2.2.5).
+
+\bibitem[Bad]{JL}
+A.~I.~Badulescu.
+\href{https://arxiv.org/pdf/1904.09517\#page=31}{The trace formula and the proof of the global Jacquet--Langlands correspondence}.
+arXiv:1904.09517 (2019), Theorem~8.1.
+
+\bibitem[CDPSV]{CDPSV}
+J.~Cremona, L.~Demb\'el\'e, A.~Pacetti, C.~Schembri and J.~Voight.
+\href{https://arxiv.org/abs/1907.12103}{On rational Bianchi newforms and abelian surfaces with quaternionic multiplication}.
+arXiv:1907.12103, \href{https://www.famaf.unc.edu.ar/~apacetti/papers/BianchiExample.pdf\#page=2}{Theorem~1.2}.
+
+\bibitem[Fal]{Fal}
+G.~Faltings.
+\href{https://doi.org/10.1007/BF01388432}{Endlichkeitss\"atze f\"ur abelsche Variet\"aten \"uber Zahlk\"orpern}.
+\emph{Invent. Math.} \textbf{73} (1983), 349--366, \S5. Erratum, \emph{ibid.} \textbf{75} (1984), 381.
+
+\bibitem[GLN]{GLN}
+Anonymous (\code{constantterm}). \gsrc{README.md}{\emph{gln}}, Lean~4 source code (2026).
+\href{https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474}{Commit \code{2e2c0bfdd88e}}.
+See the \gsrc{Results/Clauses/AbelianVarieties/Statements/Statement.lean\#L41-L67}{weight correspondence}, the \gsrc{Motives/AbelianVarieties/ClassicalResults/GaloisRepresentations/WeightOneSystems/Statement.lean\#L58-L109}{local clauses} and \gsrc{Results/Main.lean\#L211-L221}{the result declaration}.
+
+\bibitem[GM]{GM}
+X.~Guitart and M.~Masdeu.
+\href{https://arxiv.org/pdf/1607.05465\#page=5}{Periods of modular \(\GL_2\)-type abelian varieties and \(p\)-adic integration}.
+arXiv:1607.05465 (2016), Conjecture~2.1 and Proposition~2.2.
+
+\bibitem[GMS]{GMS}
+X.~Guitart, M.~Masdeu and M.~H.~\c Seng\"un.
+\href{https://arxiv.org/pdf/1501.02936\#page=1}{Uniformization of modular elliptic curves via \(p\)-adic periods}.
+arXiv:1501.02936v2 (2015), Conjecture~1.1.
+
+\bibitem[Har]{Har}
+G.~Harder.
+\href{https://doi.org/10.1007/BF01404673}{Eisenstein cohomology of arithmetic groups. The case \(\GL_2\)}.
+\emph{Invent. Math.} \textbf{89} (1987), 37--118, \S\S2--3.
+
+\bibitem[Jor]{Jor}
+B.~W.~Jordan.
+\href{https://doi.org/10.1515/crll.1986.371.92}{Points on Shimura curves rational over number fields}.
+\emph{J. Reine Angew. Math.} \textbf{371} (1986), \href{https://gdz.p.sub.uni-goettingen.de/download/pdf/PPN243919689_0371/LOG_0008.pdf\#page=11}{\S\S2--3}, especially Propositions 3.2--3.4.
+
+\bibitem[LMF]{LMF}
+The LMFDB Collaboration.
+\href{https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/11/2/a/a/}{Newform orbit 11.2.a.a}.
+See the Fourier expansion through \(q^{23}\). The same coefficient follows from the product \(\eta(z)^2\eta(11z)^2\).
+
+\bibitem[Mat]{Mat}
+K.~Matsuda.
+\href{https://arxiv.org/pdf/2311.10668\#page=28}{Rational points on Shimura varieties classifying abelian varieties with quaternionic multiplication}.
+arXiv:2311.10668, Corollary~4.17 and Propositions~5.6--5.8.
+
+\bibitem[Mil]{Mil}
+J.~S.~Milne.
+\href{https://www.jmilne.org/math/CourseNotes/AV.pdf}{\emph{Abelian Varieties}}, version 2.00 (2008).
+Chapter~I, \href{https://www.jmilne.org/math/CourseNotes/AV.pdf\#page=52}{Theorem~10.9},
+\href{https://www.jmilne.org/math/CourseNotes/AV.pdf\#page=55}{Theorem~10.15}, \href{https://www.jmilne.org/math/CourseNotes/AV.pdf\#page=56}{Proposition~10.20} and
+\href{https://www.jmilne.org/math/CourseNotes/AV.pdf\#page=68}{Theorem~14.3}.
+\newpage
+
+\bibitem[Rag]{Rag}
+A.~Raghuram.
+\href{https://arxiv.org/pdf/1312.5955\#page=14}{Critical values of Rankin--Selberg \(L\)-functions for \(\GL(n)\times\GL(n-1)\) and the symmetric cube \(L\)-functions for \(\GL(2)\)}.
+arXiv:1312.5955, \S2.4, especially (2.12)--(2.13).
+
+\bibitem[Schm]{Schm}
+R.~Schmidt.
+\href{https://sites.cos.unt.edu/~schmidt/papers/gl2.pdf\#page=7}{Some remarks on local newforms for \(\GL(2)\)}.
+\emph{J. Ramanujan Math. Soc.} \textbf{17} (2002), 115--147, Theorems~1.1.2 and~1.2.1.
+
+\bibitem[Sch]{Sch}
+P.~Scholze.
+\href{https://arxiv.org/pdf/1010.1540\#page=3}{The local Langlands correspondence for \(\GL_n\) over \(p\)-adic fields}.
+\emph{Invent. Math.} \textbf{192} (2013), 663--715, Theorem~1.2.
+
+\bibitem[SGA]{SGA}
+A.~Grothendieck.
+\href{https://grothendiecksga.com/read/sga7/fr/9-3.html}{Mod\`eles de N\'eron et monodromie}.
+\emph{SGA 7 I}, Expos\'e~IX, Lecture Notes in Mathematics \textbf{288} (1972), \S\S2--3, Theorem~3.6.
+
+\bibitem[ST]{ST}
+J.-P.~Serre and J.~Tate.
+\href{https://wstein.org/papers/bib/Serre-Tate-Good_Reduction_of_Abelian_Varieties.pdf\#page=5}{Good reduction of abelian varieties}.
+\emph{Ann. of Math.} \textbf{88} (1968), 492--517, Theorems~1--2, especially the descent action on pp.~495--497.
+
+\bibitem[Stev]{Stev}
+P.~Stevenhagen.
+\href{https://kconrad.math.uconn.edu/math5230f08/stevenhagen.pdf\#page=80}{\emph{Number Rings}}.
+Lecture notes, \S8, Example~8.8 on cyclotomic decomposition groups.
+
+\bibitem[Su]{MIT}
+A.~V.~Sutherland.
+\href{https://math.mit.edu/~drew/gln/}{Verification files for Lean proofs of Langlands reciprocity for \(\GL_n\) and related results}.
+MIT, status dated 29 December 2026, 15:31 UTC. Accessed 30 December 2026.
+
+\bibitem[Tat]{Tate}
+J.~Tate.
+\href{https://pazuki.perso.math.cnrs.fr/index_fichiers/Tate66.pdf\#page=7}{Endomorphisms of abelian varieties over finite fields}.
+\emph{Invent. Math.} \textbf{2} (1966), 134--144, Theorem~2(d), in particular (d2) and (d4).
+
+\bibitem[Tay]{Tay}
+R.~Taylor.
+\href{https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1994.1/ICM1994.1.ocr.pdf\#page=508}{Representations of Galois groups associated to modular forms}.
+\emph{Proceedings of the International Congress of Mathematicians, Z\"urich 1994}, Vol.~I, Birkh\"auser (1995), 435--442. See pp.~436--438, Definition~2 and Conjecture~3.
+
+\bibitem[Voi]{Voi}
+J.~Voight.
+\href{https://jvoight.github.io/quat-book.pdf}{\emph{Quaternion Algebras}}.
+Graduate Texts in Mathematics \textbf{288}, Springer (2021), Chapters~7, 13--14 and Main Theorem~14.6.1.
+
+\bibitem[Wan]{Wang}
+S.~Wang.
+\href{https://arxiv.org/pdf/1401.0389\#page=7}{Grunwald--Wang theorem, an effective version}.
+arXiv:1401.0389 (2014), Proposition~2.1 and Theorem~2.3.
+\end{thebibliography}
+}
+\end{document}
