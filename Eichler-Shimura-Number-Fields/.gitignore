@@ -1,0 +1,8 @@
+/main.aux
+/main.log
+/main.out
+/main.pdf
+/lean/.lake/
+/lean/**/*.olean*
+/lean/**/*.ilean
+/lean/**/__pycache__/
