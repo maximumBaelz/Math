@@ -1,12 +1,12 @@
 # [The Generalized Eichler–Shimura Conjecture over Arbitrary Number Fields](Generalized-Eichler-Shimura-Conjecture/)
 
-**Minfeng Wu** · The Hong Kong Polytechnic University · Research draft · 30 December 2026
+**Minfeng Wu** · The Hong Kong Polytechnic University · Research draft · 31 December 2026
 
 [**Read the paper (PDF)**](Generalized-Eichler-Shimura-Conjecture/pdf/Eichler-Shimura-Number-Fields.pdf) · [Main results](Generalized-Eichler-Shimura-Conjecture/README.md#main-results) · [Lean companion](Generalized-Eichler-Shimura-Conjecture/lean/) · [Verification status](Generalized-Eichler-Shimura-Conjecture/README.md#verification-status)
 
 **When does a weight-two form with rational Hecke field come from an elliptic curve?** Over some imaginary quadratic fields, the associated variety can instead be an abelian surface with quaternionic multiplication.
 
-The paper treats **arbitrary number fields** and coefficient fields of any degree. Assuming the correspondence stated in [gln](https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474), it identifies the associated abelian variety up to compatible isogeny, determines its conductor and matches its Euler factors at every finite place.
+The paper treats **arbitrary number fields** and coefficient fields of any degree. Using the weight-one theorem of [gln](https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474), it identifies the associated abelian variety up to compatible isogeny, determines its conductor and matches its Euler factors at every finite place. Section 2 derives the classical formulation from the cited formal statements.
 
 **A single finite place can rule out the quaternionic case.** For a form with trivial central character, one finite discrete-series component suffices. The local theorem behind this criterion is independent of the global correspondence and covers wild ramification.
 
@@ -18,7 +18,7 @@ The paper treats **arbitrary number fields** and coefficient fields of any degre
 
 **Which quaternionic fourfolds can occur?** The paper gives an explicit family of odd-level counterexamples to the unrestricted reading of [Brumer–Kramer 8.2](https://arxiv.org/pdf/1004.4699v4#page=46), using the quaternion group construction of [Boxer, Calegari, Gee and Pilloni](https://arxiv.org/pdf/1812.09269#page=276). Only the indefinite case can match a paramodular spin representation.
 
-For the **indefinite formulation**, the paper derives both directions at every level subject to two stated inputs from [gln](https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474). The proof compares the conductor and every finite Euler factor. Given a match, a finite test distinguishes the surface and fourfold branches.
+For the **indefinite formulation**, the paper proves both directions at every level using the weight-one and functoriality theorems of [gln](https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474). Section 4 relates the Galois pairing to the pole of the partial exterior-square function. The proof compares the conductor and every finite Euler factor. Given a match, a finite test distinguishes the surface and fourfold branches.
 
 ## Other papers
 

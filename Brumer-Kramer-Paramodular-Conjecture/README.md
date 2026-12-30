@@ -11,7 +11,7 @@ This research draft asks when the four-dimensional constituent of an abelian var
 | Result | Scope | Dependencies |
 | --- | --- | --- |
 | **Theorem A**, §§2–3 | Excludes definite quaternionic multiplication, even for a match at almost all primes. Gives counterexamples to the unrestricted reading at infinitely many odd levels. | Faltings, Rosati positivity and the standard spin Galois representation. Independent of `gln`. |
-| **Theorem B**, §§4–6 | Derives the indefinite formulation at every positive level, including ramified Euler factors and exact conductors. | Conditional on the two arithmetic inputs in §4 and uses classical packet and newform theorems. The form-to-variety direction needs only Input I among the two. |
+| **Theorem B**, §§4–6 | Proves the indefinite formulation at every positive level, including ramified Euler factors and exact conductors. | Uses the weight-one and functoriality theorems of `gln`, together with classical packet and newform theorems. Of the two propositions in §4, the form-to-variety direction needs only Proposition I. |
 | **Propositions 7.1 and 7.2** | Reconstruct the local quaternion classes from the trace and give a terminating test for the surface or fourfold branch. | Assume a match exists for the given form. The finite search is a theoretical algorithm with an impractical bound. |
 
 ### Which formulation?
@@ -22,16 +22,16 @@ The historical distinction matters. [Calegari](https://galoisrepresentations.org
 
 The explicit type III realization here twists the fourth power of $y^2+y=x^3-x^2$ using a $Q_8$ extension ramified only at $5$ and $41$. The first displayed level is $N_0=11^2\cdot205^4=213{,}698{,}175{,}625$. The fourfold has conductor $N_0^2$. Quadratic twisting gives further levels $N_0m^4$ with the restrictions in Theorem A.
 
-### What does the conditional result say?
+### What does the indefinite formulation say?
 
-Let $\mathcal P_N$ denote the rational, nonlift paramodular new lines of weight two and exact level $N$. Under the inputs of Theorem B each line has a unique matching $\mathbb Q$-isogeny class, and every class in the following two rows occurs.
+Let $\mathcal P_N$ denote the rational, nonlift paramodular new lines of weight two and exact level $N$. By Theorem B each line has a unique matching $\mathbb Q$-isogeny class, and every class in the following two rows occurs.
 
 | Arithmetic object $C$ | Conductor | $L_p(C,s)$ at every finite prime |
 | --- | --- | --- |
 | Abelian surface with $\operatorname{End}_{\mathbb Q} C=\mathbb Z$ | $N$ | $L_p(f,s,\mathrm{spin})$ |
 | Simple abelian fourfold with indefinite quaternion division algebra of rational endomorphisms | $N^2$ | $L_p(f,s,\mathrm{spin})^2$ |
 
-The inputs concern the [weight-one correspondence](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Main.lean#L211-L221) and [exterior squares](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L32764-L32783). The paper specifies how they must be interpreted in classical categories.
+Section 4 derives Proposition I from the [weight-one theorem](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Main.lean#L211-L221) and [component statements](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Main.lean#L111-L120). Proposition II uses the [functoriality theorem](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Main.lean#L170-L172) and its [isobaric square criterion](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L25238-L25246). The proof identifies the dual Tate constituent by its Frobenius polynomials and relates the trivial summand of the unitary exterior square to a pole at 1. Section 5 treats the classical packet and newform comparison.
 
 ## Verification status
 

@@ -56,9 +56,10 @@
 \newtheorem{prop}{Proposition}[section]
 \newtheorem{lemma}[prop]{Lemma}
 \newtheorem{cor}[prop]{Corollary}
-\newtheorem{hyp}{Input}
+\newtheorem{hyp}{Proposition}
+\newcommand{\gline}[3]{\href{https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean\#L#1-L#2}{#3}}
 \renewcommand{\thehyp}{\Roman{hyp}}
-\newenvironment{bibcompact}{\begin{thebibliography}{BPP+}\small\setlength{\itemsep}{3.1pt}\setlength{\parskip}{0pt}}{\end{thebibliography}}
+\newenvironment{bibcompact}{\begin{thebibliography}{BPP+}\small\setlength{\itemsep}{7.5pt}\setlength{\parskip}{0pt}}{\end{thebibliography}}
 \begin{document}
 \thispagestyle{plain}
 \begin{center}
@@ -73,7 +74,7 @@ The Hong Kong Polytechnic University\par
 \end{center}
 \vspace{4pt}
 \begin{abstract}
-A quaternion division algebra over $\Q$ can split or remain division at the real place. This distinction determines whether the four-dimensional Tate constituent of a QM fourfold has the alternating pairing required of a paramodular spin representation. We apply a construction of Boxer, Calegari, Gee and Pilloni to give explicit counterexamples at infinitely many odd levels to the unrestricted reading of Brumer and Kramer's modified conjecture. For the formulation with indefinite multiplication we give a conditional proof in both directions, at every level, from two stated inputs on weight-one systems and exterior squares. For a form admitting a match, we recover the local quaternion classes from its Galois trace and give a finite test for the two branches.
+A quaternion division algebra over $\Q$ can split or remain division at the real place. This distinction determines whether the four-dimensional Tate constituent of a QM fourfold has the alternating pairing required of a paramodular spin representation. We apply a construction of Boxer, Calegari, Gee and Pilloni to give explicit counterexamples at infinitely many odd levels to the unrestricted reading of Brumer and Kramer's modified conjecture. Using the weight-one and functoriality theorems of \gln, we prove the formulation with indefinite multiplication in both directions at every level. For a form admitting a match, we recover the local quaternion classes from its Galois trace and give a finite test for the two branches.
 \end{abstract}
 
 \section{Which fourfolds can occur?}\label{intro}
@@ -101,15 +102,15 @@ No member of $\Bminus$ matches a form in $\PN$, even away from finitely many pri
 \noindent
 Definition 8.1(i) of \cite{BK} requires a nonsplit quaternion algebra over $\Q$. Read literally, it allows both real types. Theorem~\ref{A} therefore rules out Conjecture 8.2 with that definition. The statement concerns the cited fourth arXiv version. In particular, it does not refute the formulation with \emph{indefinite} quaternion multiplication in \cite{Schm,Fl}. The difference is essential even at odd level.
 
-\begin{main}[Indefinite formulation, conditional]\label{B}
-Assume Inputs~\ref{one} and~\ref{two} below. For every positive integer $N$, the matching relation \eqref{match} gives a bijection
+\begin{main}[Indefinite formulation]\label{B}
+For every positive integer $N$, the matching relation \eqref{match} gives a bijection
 \[
                  \PN\ \longleftrightarrow\ \AN\sqcup\Bplus .
 \]
-It is uniquely determined by the factors at almost all primes. For the direction from forms to varieties, Input~\ref{one} alone suffices.
+Factors at almost all primes determine the bijection. Of the two propositions derived from \cite{gln}, only Proposition~\ref{one} is needed to pass from forms to varieties.
 \end{main}
 
-We use the classical packet and newform results specified in Section~\ref{packets}. The two additional inputs are explicit mathematical assertions extracted from the proposed \gln{} correspondence \cite{gln}. Our use of them is conditional on their validity in the usual arithmetic and automorphic categories. Neither the obstruction nor the example uses either input.
+Section~\ref{inputs} derives the two arithmetic propositions from the specific declarations of \cite{gln}. Section~\ref{packets} supplies the classical packet and newform results. The obstruction and the examples in Theorem~\ref{A} are independent of \cite{gln}.
 
 \obs{The wider correspondence}
 Let $I_1=\operatorname{Ind}_{\C^\times}^{W_{\R}}(z\mapsto z/|z|)$. Write $\XN$ for unitary cuspidal representations $\Pi$ of $\GL_4(\A_\Q)$ of finite conductor $N$ with real parameter $I_1\oplus I_1$ and
@@ -133,7 +134,7 @@ Fourfold in $\Bminus$ & 2 & Symmetric & $-$\\
 In particular, an arithmetic square root of a fourfold's Euler product does not by itself imply paramodularity.
 
 \obs{Relation to earlier work}
-Calegari \cite{Cal} and Boxer, Calegari, Gee and Pilloni \cite[\S\S10.3--10.4]{BCGP} identified the quaternionic issue. Their type III example in \S10.4.1 already gives the $Q_8$ construction and its orthogonal sign. Their type II construction in \S10.4.2 explains why a formulation containing only surfaces misses forms. Here we give the sign argument uniformly, compute an explicit odd-level family and isolate the precise extra inputs for the converse. For other treatments of the pairing see \cite[Theorem 2.6]{FP} and \cite[Lemma 3.5]{Mud}. A recent preprint \cite{Hu} announces the surface-to-form direction. We do not use its argument.
+Calegari \cite{Cal} and Boxer, Calegari, Gee and Pilloni \cite[\S\S10.3--10.4]{BCGP} identified the quaternionic issue. Their type III example in \S10.4.1 already gives the $Q_8$ construction and its orthogonal sign. Their type II construction in \S10.4.2 explains why a formulation containing only surfaces misses forms. Here we give the sign argument uniformly, compute an explicit odd-level family and derive the converse using exterior squares. For other treatments of the pairing see \cite[Theorem 2.6]{FP} and \cite[Lemma 3.5]{Mud}. A recent preprint \cite{Hu} announces the surface-to-form direction. We do not use its argument.
 
 \newpage
 \section{The sign of the Tate constituent}\label{sign}
@@ -194,8 +195,8 @@ Over $\F$, left multiplication on $D$ is two copies of the faithful two-dimensio
 Replacing $E$ by its quadratic twist by $m$ as in Theorem~\ref{A} leaves the endomorphism argument unchanged. At each prime dividing $m$, inertia acts on the twisted $U$ by a nontrivial tame scalar character. The conductor exponent of the twist is four. All other exponents are unchanged, giving $N_0m^4$. Infinitely many such $m$ exist, for instance primes $1\bmod4$ outside the excluded set.\hfill$\square$
 
 \newpage
-\section{The two arithmetic inputs}\label{inputs}
-Here we specify exactly what the proof uses from \cite{gln}. All global $\GL_n$ representations denoted by $\Pi$ are unitary. We write $\Psi=\Pi|\det|^{-1/2}$ for the weight-one arithmetic normalization. Its standard factor at $s$ equals that of $\Pi$ at $s-\tfrac12$.
+\section{Weight one and the exterior square}\label{inputs}
+We derive Propositions~\ref{one} and~\ref{two} from \cite{gln}. All global $\GL_n$ representations denoted by $\Pi$ are unitary. We write $\Psi=\Pi|\det|^{-1/2}$ for the weight-one arithmetic normalization. Its standard factor at $s$ equals that of $\Pi$ at $s-\tfrac12$.
 
 \begin{hyp}[Weight one over $\Q$]\label{one}
 Up to isogeny with the chosen embedding, simple abelian varieties $C/\Q$ with an embedding of the center $E$ of $D=\End_\Q^0(C)$ into $\C$ correspond bijectively to unitary cuspidal $\GL_n/\Q$ systems whose infinitesimal weights belong to $\{-\tfrac12,\tfrac12\}$. Systems are identified at almost all primes. For a matching pair let $d^2=[D:E]$.
@@ -213,20 +214,138 @@ where $a$ denotes the conductor exponent. The arithmetic inverse local polynomia
 In (iv) for general $n$ use the dimension-$n$ constituent obtained in the same way. For clarity, (i) means that for each subfield $E'\subset\C$ the cofinite trace condition with values in $E'$ is equivalent to $E\subset E'$. For (iii) the Lie eigenspace is the entire tangent space when the center is rational.
 
 \begin{hyp}[Exterior-square sign in rank four]\label{two}
-For a pair in Input~\ref{one} with $E=\Q$ and $n=4$, the unitary exterior square has a pole at $1$ exactly when $U$ admits a nondegenerate alternating form of multiplier $\chi_\ell$.
+For a pair in Proposition~\ref{one} with $E=\Q$ and $n=4$, the partial unitary exterior-square function has a pole at $1$ exactly when $U$ admits a nondegenerate alternating form of multiplier $\chi_\ell$.
 \end{hyp}
 
-\obs{Normalization of the second input}
-The square operation in \cite{gln} applies to the parameter of $\Psi$ and the cohomological representation $\rho=U^\vee$. For an alternating matrix $J$ on $U$, inversion carries $U(g)^t J U(g)=\chi_\ell(g)J$ to the dual identity with $J^{-1}$ and multiplier $\chi_\ell^{-1}$. In the upstream convention the Tate character of exponent $a$ is $\chi_\ell^{-a}$. Thus one takes $a=1$ and sign $-1$. The norm character $|\cdot|^{-1}$ in $\wedge^2\Psi$ becomes the trivial summand in $\wedge^2\Pi$.
+\obs{Proofs and conventions}
+For Proposition~\ref{one} we use the three clauses \texttt{Correspondence}, \texttt{Forms} and \texttt{EveryPlace} of \href{\ghurl/Challenge.lean\#L37686-L37690}{the weight-one theorem}, together with \href{\ghurl/Challenge.lean\#L37621}{\texttt{Results.words}}. We first give the comparison for a number field $K$, writing $B$ for the abelian variety, and specialize to $K=\Q$ and $B=C$. In rank four Proposition~\ref{two} will follow by applying the square operations to both normalizations.
 
-Equivalently, in the family statement the lift is the twist by $-1$ of a unitary isobaric family whose pole multiset contains $0$, the pole at $s=1$. The unitary exterior square is identified by its unramified parameters and strong multiplicity one. Removing finitely many factors preserves this pole. Each local standard factor of a unitary cuspidal constituent is finite and nonzero at $1$ by the local generic unitary classification, and the archimedean factors here are regular and nonzero there. Section~\ref{formal} records the precise upstream declarations.
+\newpage
+\subsection*{Geometric objects and their realizations}
+We spell out the passage from the statements in \cite{gln} to the objects used here. Line links in this argument point to the definitions in the pinned comparator file. The cited theorems are those of the solution at that revision.
+
+\paragraph{Simple pairs.}
+Let \(K\) be a number field. The datum in \gline{19092}{19133}{\texttt{AbelianVariety}} is a proper geometrically integral group scheme over \(K\). Properness includes finite type. The geometric smooth locus is nonempty and translations cover the geometric group by its translates. Thus the group is smooth, and the complete connected group variety theorem gives an abelian variety \cite{Mil}. The converse is immediate. The symbol \(1\) in the pointwise group of maps is the constant map to the origin. Hence the identity test excludes dimension zero. The test on closed immersions of groups excludes precisely nonzero proper abelian subvarieties defined over \(K\).
+
+Write \(D=\End_K^0(B)\) for a simple variety so obtained. Its integral endomorphisms form a lattice in the division algebra \(D\). Thus \texttt{EndRank} counts \(\dim_{\Q}D\). Clearing denominators shows that the integral center spans \(Z(D)\). The three identities on the label give a unital ring map on this order, hence an embedding of \(Z(D)\) by extension over \(\Q\). Its image is exactly the generated field \(E\). Consequently \texttt{Index} gives \(d^2=[D:E]\). A finite surjective group map is an isogeny. To compare a central element and its conjugate under the rational inverse of this isogeny, multiply both by one integer making both integral. The compatibility test on integral endomorphisms is therefore equivalent to compatibility on the two rational centers.
+
+\paragraph{Tangent multiplicities.}
+At \(\tau:K\hookrightarrow\C\), the \gline{19142}{19149}{dual-number test} with scale zero fixes the base point at the origin. Scaling the nilpotent variable by \(c\) multiplies a tangent vector by \(c\), and pointwise addition differentiates the group law. The remaining test is \(de(y)=\iota(e)y\) for every central integral endomorphism \(e\), with \(\iota\) the label. Thus the specified additive parametrization, equivariant under all scalars, is a linear isomorphism onto the indicated eigenspace.
+
+\paragraph{The covariant module.}
+In \gline{19169}{19183}{\texttt{Tate}}, the kernel and range of the map \(p\) give an equivariant isomorphism
+\[
+ \Q_\ell^r/\Z_\ell^r \ \simeq\ B[\ell^\infty](\overline K).
+\]
+On \(\ell^j\)-torsion it sends \(x\bmod\ell^j\) to \(p(\ell^{-j}x)\). Multiplication by \(\ell\) on the right is reduction on the left. Taking inverse limits recovers \(T_\ell B\) with its actual action. Conversely a basis of this lattice produces the displayed map. Every central endomorphism acts by the matrix obtained on the limit. This lift is unique since a difference with image in \(\Z_\ell^r\) on all of \(\Q_\ell^r\) vanishes. Thus \texttt{Constituent} identifies \(d\) copies of one irreducible with the \emph{whole} labeled central eigenspace, including at primes where \(D\) is nonsplit.
+
+\newpage
+\subsection*{From the cuspidal spectrum to weight systems}
+\paragraph{The space of functions.}
+Embed \(K\) in \(\overline{\Q}\) and transport scalars. In the \gline{634}{696}{adelic model} put \(G=\GL_n(\A_K)\), \(G^1=\ker|\det|\) and \(\Gamma=\GL_n(K)\). The norm uses the square of the complex absolute value. The uniform positive scalar \(a(t)\) at infinity has determinant norm \(\exp(n[K:\Q]t)\), so \(G=G^1\times a(\R)\). The central exponent of a unitary representation is purely imaginary. The relation \texttt{Cen} extends a function uniquely from \(G^1\) with that character.
+
+The \gline{140}{155}{relative closure condition} uses continuous square-integrable functions on \(\Gamma\backslash G^1\) with vanishing constant terms. The block cuts give the unipotent radicals of all standard maximal parabolics. Their rational quotients are compact, so relatively compact fundamental sets of volume one exist after Haar normalization. Iterating constant terms gives all proper parabolics, and rational conjugacy suffices for the others.
+
+Here is why relative closure gives the usual irreducibles. Continuous functions embed faithfully in \(L^2\). Take the Hilbert closure of a subspace in \texttt{CuspRep}. For any nonzero closed invariant subspace of this closure, convolution with smooth compactly supported approximate identities produces a dense set of continuous vectors in the sense of functions on the quotient. Indeed the kernel is locally a finite sum over \(\Gamma\), and Cauchy--Schwarz gives locally uniform convergence after convolution of an \(L^2\)-convergent sequence. Constant terms remain zero by integration over compact quotients. Relative closure therefore puts these functions in the original space. Its intersection with the closed subspace is relatively closed and invariant, hence is the whole space. Conversely, in an irreducible cuspidal Hilbert summand the continuous cuspidal representatives are dense by the same smoothing argument. Any nonzero relatively closed invariant subspace is Hilbert dense and hence equals that space. In both arguments convolution preserves cuspidality by right translation and Fubini. The elementary smoothing argument is needed because closedness in the definition is relative to the continuous functions. These observations give the usual unitary cuspidal spectrum, including the twists by imaginary powers of the norm.
+
+\paragraph{Components.}
+In the restricted tensor product \cite{BJ,Flath}, fix nonzero smooth vectors, compact-finite at infinity, in all other factors, spherical almost everywhere. Varying the smooth vectors at one finite factor embeds it by right translation as in \texttt{IsLoc}. At infinity compose the standard-module quotient with this inclusion. Right translation by the compact group and differentiation give exactly \gline{772}{786}{\texttt{Maps}}. The normalized induction factor is the half modulus, with exponent doubled at complex places. In a real two-dimensional block of index \(k\), the \gline{803}{823}{rotation integrals} remove the modes \(|m|\le k\) in the inducing principal series. With parity \(k+1\) this is the discrete-series block, up to its common twist, of lowest absolute weight \(k+1\) \cite{Kn}. Induction in stages gives the indicated standard module. The uniqueness clauses \gline{2464}{2486}{\texttt{LocalComponentsAdmissible} and \texttt{LocInf}} of \texttt{Results.words} now identify those components with the selected ones.
+
+\newpage
+\subsection*{The matching relation and the finite factors}
+\paragraph{Passing between the two automorphic models.}
+At a spherical place the \gline{4339}{4343}{inducing exponents} \(z_i\) give eigenvalues \(q_v^{-z_i}\), by normalized induction. The \gline{22764}{22772}{component clauses} identify their multiset with the one used in \texttt{satI}. Indeed the Borel case of \gline{521}{523}{\texttt{ParabolicInducedSpace}} is normalized principal series, and the spherical constituent is unique. A singleton here denotes one cuspidal representation. At infinity the character \((z/|z|)^k |z|^{2u}\) gives the two exponents \(u+k/2,u-k/2\) at conjugate embeddings. At a real place restrict the Weil parameter to \(\C^\times\) first, as in \gline{825}{848}{\texttt{Cusp.inf}}.
+
+\paragraph{Normalization and descent.}
+The image under the \gline{708}{709}{absolute-value twist} is unchanged on \(G^1\) and still satisfies the central exponential law. It therefore satisfies the cusp predicate, so the fallback in the definition is never used. A twist by \(s\) multiplies each Satake parameter by \(q_v^{-s}\) and shifts each archimedean exponent by \(s\), by normalized induction. Unitarity is imposed on the initial form only.
+
+The \gline{24493}{24505}{\texttt{Forms} clause} gives both directions. Every weight form has a unique unitary cuspidal representative with the same cofinite Satake data, and every unitary cusp form satisfying the half-weight test arises this way. Rank and the full multisets at infinity agree. Two representatives with equal cofinite data represent the same automorphic class by strong multiplicity one. Conversely the cofinite match of two weight forms is exactly equality in the quotient, since cofinite equality is already an equivalence relation. Consequently the quotient in \gline{19316}{19337}{\texttt{Correspondence}} gives the asserted bijection. Its trace test runs over \emph{all} subfields of \(\C\), and its geometric dimension is Krull dimension, the ordinary dimension here. The index, real divisibility and tangent multiplicities now have the meanings just established.
+
+\paragraph{Frobenius on a constituent.}
+Write \(\pi\) for the representative, \(t\) for the labeled covariant constituent and \(F_v\) for a lift of \(x\mapsto x^{q_v}\). At almost all \(v\) the polynomial in \gline{19072}{19078}{\texttt{HasPolynomial}} for \(t(F_v)\), after compatible scalar extension, is
+\[
+            \prod_{\alpha\in\operatorname{Sat}_v\pi}(X-\sqrt{q_v}\,\alpha).
+\]
+Here \gline{19185}{19188}{\texttt{MatchesSystem}} uses exponent one. At an arbitrary \(v\) choose \(\ell\nmid q_v\). The map \gline{24501}{24502}{\texttt{cohomology}} transports the \emph{dual} through an isomorphism of algebraic closures. Therefore \gline{29297}{29300}{\texttt{HasEulerFactor}} gives
+\[
+       \det\bigl(1-T\,t^\vee(F_v^{-1})\mid(t^\vee)^{I_v}\bigr).
+\]
+At a good place this is \(\det(1-Tt(F_v))\). In general \((t^\vee)^{I_v}\) is the dual of the coinvariants. The choice of lift is immaterial on invariants. The quantifiers \gline{29317}{29327}{\texttt{ForParts} and \texttt{ForTate}} have witnesses for every label by \gline{29373}{29385}{\texttt{Exist}}. The full module is the sum of the labeled spaces after extension of scalars. Determinants therefore multiply over labels with exponent \(d\), even at bad places. The corresponding integral polynomial for one label and the spherical criterion come from \gline{29333}{29339}{\texttt{EulerFactorsAt}}.
+
+\newpage
+\subsection*{Ramification and the conductor}
+We compare the standard factors and conductors directly. The argument in general rank only needs a pair with a character, even at a ramified place.
+
+\paragraph{On the automorphic side.}
+For a local component \(\sigma\) of a cusp form of rank \(n\ge2\), use genericity and pair it with the trivial character of \(\GL_1\). In \gline{963}{969}{the unequal-rank integral} set \(m=1\) and choose an additive character of conductor zero. The quotient integral for \(j=0\) is
+\[
+       \int_{K_v^\times} W(\operatorname{diag}(a,1,\ldots,1))
+                  |a|^{s-(n-1)/2}\,d^\times a .
+\]
+Indeed \gline{929}{949}{the sum} is over valuation shells with unit volume on the units. The self-dual additive measure has unit volume on the integers. The reciprocal polynomial has constant term one. Multiplication by it puts all integrals in the Laurent polynomial ring and a finite linear combination gives one after multiplication. These are precisely the normalized generator and dual functional equation of \cite{JPSS}, with the complementary integral at \(j=n-2\). The sign from the second central character is one. Hence \gline{1565}{1571}{\texttt{IsRec.pair}}, applied to these factors, identifies the standard \(L\)-factor and epsilon factor with those of the selected parameter. Tensoring with the trivial parameter changes nothing. This argument applies also after the unramified twist by \(|\det|^{-1/2}\), which shifts \(s\) by \(-1/2\) and preserves the conductor.
+
+\paragraph{On the Weil side.}
+The \gline{22741}{22756}{local-field and parameter clauses} of \texttt{Results.words} include the \gline{19589}{19593}{normalizations}, \gline{2411}{2416}{uniqueness of constants} and \gline{2418}{2429}{comparison with matrices}. The ordinary Artin map sending a uniformizer to arithmetic Frobenius satisfies \gline{1329}{1337}{the norm tests} by local class field theory, hence is the selected map by \texttt{LocRec}. Indeed, for each test extension the image of the local decomposition subgroup in the abelianization corresponds exactly to the norm subgroup. The inverse in Weil reciprocity sends geometric Frobenius to a uniformizer modulo units. The constants of \cite{Del} satisfy \gline{1359}{1372}{the defining rules} by additivity, induction in degree zero and Tate's character formula. An extension in those rules uses the same place over both fields, with the ordinary trace on completions. Thus uniqueness applies. For \((r,M)\) the nilpotent correction in \gline{1387}{1389}{the determinant quotient} adds \(\dim r^I-\dim(\ker M)^I\) to the exponent of \(q_v^{-s}\). We obtain
+\[
+               a(\sigma)=a(r)+\dim r^I-\dim(\ker M)^I .
+\]
+Here we used the equality of the epsilon exponent and the newvector conductor \cite{Cond}, and the Artin conductor formula for the Weil part. The inverse local factor is the determinant on \((\ker M)^I\), by \gline{1234}{1241}{the same matrix convention}.
+
+In rank one the formula follows directly from \gline{1565}{1566}{the character clause}, Tate's formula and local class field theory. No rank-one comparison is needed over a field with a real place, since \(2d\mid n\).
+
+\newpage
+\subsection*{Reading the conductor identity}
+\paragraph{Finite quotients of inertia.}
+For a finite Galois level in \gline{19613}{19617}{\texttt{IsArtinExponent}}, let \(I_0\) denote the inertia quotient and \(I_i\) its lower ramification groups. The kernel on inertia is open in inertia, so it contains the intersection of inertia with an open normal subgroup of the global Galois group. Its fixed field gives such a level. In \gline{7133}{7143}{the character sum}, a nonidentity \(h\) contributes once for each \(i\ge0\) for which \(h\in I_i\). Indeed the congruence on global integers is equivalent to the congruence on the completed local ring by density. The identity contributes zero since the character difference is zero. Thus the Weil term is
+\[
+ \frac{1}{|I_0|}\sum_{i\ge0}\sum_{h\in I_i}
+      \bigl(\dim V-\operatorname{tr} r(h)\bigr)
+ =\sum_{i\ge0}\frac{|I_i|}{|I_0|}\operatorname{codim} V^{I_i}.
+\]
+The equality follows by averaging the action of each finite group. Adding the kernel correction gives the usual Weil--Deligne conductor, with the wild term included.
+
+\paragraph{The full Tate module.}
+Fix \(\ell\) different from the residue characteristic. Only the first alternative of \gline{9545}{9547}{\texttt{IsWeilDeligne}} is then available. In \gline{1254}{1259}{the attachment formula} the inertia action is \(r(h)\exp(t_\ell(h)M)\), where the continuous additive map \(t_\ell\) is nonzero. Wild inertia maps to zero, and the maximal pro-\(\ell\) tame quotient is \(\Z_\ell(1)\), so the ambiguity is multiplication by a nonzero scalar. On an open subgroup killing \(r|_I\), a fixed vector must be killed by \(M\), since \(\exp(cM)-1\) is \(M\) times an invertible matrix for \(c\ne0\). Full inertia invariants are therefore \((\ker M)^I\). Frobenius semisimplification leaves these dimensions and the wild term unchanged. Dualizing also preserves the conductor, by semisimplicity of the finite inertia action and equality of ranks for transposed nilpotents on the trivial isotypic space.
+
+It follows that \gline{29312}{29324}{the two exponent predicates} measure the newvector conductor on one side and the ordinary conductor of the abelian variety on the other. The \gline{29341}{29348}{conductor clause} now reads
+\[
+                       a_v(B)=d[E:\Q]\,a(\pi_v).
+\]
+For a labeled piece choose \(\C\simeq\overline{\Q}_\ell\) extending the label, as permitted by \texttt{Exist.part}. The \gline{29341}{29343}{local compatibility clause} identifies the attached pair of the dual with a matrix realization of the parameter of \(\pi_v|\det|^{-1/2}\). The \gline{2535}{2539}{shift law} translates the real exponent of each block by \(-1/2\). It changes neither the nilpotent block sizes nor the inertia action.
+
+\paragraph{The real block.}
+For \(K=E=\Q\) the central tangent eigenspace is all of \(\operatorname{Lie} C\). The unitary bound in \gline{22785}{22786}{\texttt{Words}} gives zero real shift in every archimedean block. A real one-dimensional block has purely imaginary infinitesimal exponent and cannot occur here. A two-dimensional block has exponents \(it\pm k/2\), with \(t\in\R\) and \(k\) a positive integer. The half-weight test forces \(t=0,\ k=1\). This proves the description by copies of \(I_1\) and completes Proposition~\ref{one}.
+
+\newpage
+\subsection*{Proof of Proposition~\ref{two}}
+\paragraph{Identifying the Galois representation.}
+Use the isobaric formulation of the \href{\ghurl/Results/Main.lean\#L170-L172}{functoriality theorem}. Its \gline{25079}{25079}{operations and lifts} include \gline{24819}{24826}{\texttt{Existence}}. Fix an isomorphism \(\sigma:\F\to\C\) and an identification of the algebraic closures. For \(A=\{\Psi\}\), the shift by \(-1/2\) gives integral exponents \(0,-1\), so \(A\) passes \gline{19497}{19502}{the algebraicity test}. Existence supplies a rank-four \(\rho\) satisfying \gline{24777}{24783}{\texttt{Corresponds}}. In particular it is continuous and semisimple, and the weak clause says that at almost every prime \(p\) the eigenvalues of \(\rho(F_p^{-1})\) map to \(\sqrt p\,\operatorname{Sat}_p\Pi\). The label is rational, so the same \(\sigma\) works for \(U\). These are the eigenvalues of \(U^\vee(F_p^{-1})\). By Chebotarev and Brauer--Nesbitt,
+\[
+                           \rho\simeq U^\vee .
+\]
+This argument uses existence in the automorphic-to-Galois direction. We transport the two polynomials back by \(\sigma^{-1}\) before applying density to the continuous traces over \(\F\). No continuity of \(\sigma\) is required. The full \texttt{Corresponds} predicate comes from existence, while the weak clause identifies its witness.
+
+\paragraph{The two lifts.}
+The \gline{24590}{24602}{named representations} in \texttt{ExactLifts} give the symmetric and exterior squares in dimensions ten and six. They have degree two on scalars. Apply \gline{24688}{24692}{\texttt{AlgebraicLifts}} to the unitary singleton \(\{\Pi\}\), obtaining unitary isobaric sums \(Z_+,Z_-\). Twisting each summand by \(|\det|^{-1}\) gives the two lifts \(Y_+,Y_-\) required for \(A\), since \(2(-1/2)=-1\). In \gline{25238}{25246}{\texttt{Squares}} take \(a=1\) and sign \(-1\). The operation \gline{21805}{21812}{\texttt{normPower}} twists the trivial rank-one representation. Thus \(|\cdot|^{-1}\) here denotes a summand of the isobaric multiset, with no ambiguity about the shift. The \gline{21827}{21829}{Tate character} is \(\chi_\ell^{-1}\). We get
+\[
+  \mathbf 1\in Z_-
+  \ \Longleftrightarrow\ |\cdot|^{-1}\in Y_-
+  \ \Longleftrightarrow\
+  \exists J\in\GL_4(\F),\quad J^t=-J,\quad
+  \rho(g)^tJ\rho(g)=\chi_\ell(g)^{-1}J\quad(\forall g).
+\]
+In dual bases put \(T=U(g)\). Since \(\rho(g)=T^{-t}\), inversion gives \(T^tJ^{-1}T=\chi_\ell(g)J^{-1}\). Inversion preserves skew-symmetry and is reversible.
+
+\paragraph{The analytic test.}
+Outside a sufficiently large finite set \(S\), the weak lift identity gives eigenvalues \(\alpha_i\alpha_j\), \(i<j\), for \(Z_-\). Thus \(L^S(s,\Pi,\wedge^2)\) is the product of the partial standard functions of its cuspidal summands, first in a right half-plane and then by continuation. At \(1\) a trivial summand contributes a simple pole. For a nontrivial unitary character use the Hecke nonvanishing theorem. In higher rank the partial standard functions of unitary cuspidal summands are holomorphic and nonzero there \cite{GJ,Sh}. Enlarging \(S\) does not affect the test since omitted factors at unramified places are regular and nonzero there by temperedness. Thus the pole order equals the multiplicity of the trivial summand. This proves the equivalence.\hfill\(\square\)
+
 
 \newpage
 \section{The paramodular transfer}\label{packets}
 We state the classical step separately to show exactly where the newness, sign and rationality conditions enter. We use the packet classification and multiplicity formula as in \cite[\S\S1.4.1, 2.7--2.9, 10.3]{BCGP} and \cite{Pack,CAP}. For the status of the trace formula inputs see also \cite[\S1.14]{HD}. We use no conjectural motive construction from \cite[Lemma 10.3.2]{BCGP}.
 
 \begin{prop}\label{transfer}
-Assume Input~\ref{one} for the converse rationality assertion. Spin transfer in unitary normalization identifies $\PN$ with $\XN^+$. At every finite prime the local identity is
+Spin transfer in unitary normalization identifies $\PN$ with $\XN^+$. At every finite prime the local identity is
 \begin{equation}\label{spin}
  L_p(f,s,\mathrm{spin})=L(s-\tfrac12,\Pi_p).
 \end{equation}
@@ -234,34 +353,34 @@ Assume Input~\ref{one} for the converse rationality assertion. Spin transfer in 
 \begin{proof}
 A holomorphic cuspidal paramodular newform of weight two perpendicular to the Gritsenko lifts is of general type. Indeed the paramodular packet restrictions exclude Yoshida type, and the only CAP forms in question are Gritsenko lifts \cite[Lemma 2.5 and Theorem 2.6]{Pack}, \cite[Propositions 5.1--5.2 and Corollary 5.4]{CAP}. See also the discussion after \cite[Lemma 10.3.1]{BCGP}. Its spin transfer is cuspidal on $\GL_4$, with symplectic multiplier one in unitary normalization. Equivalently its partial exterior-square function has a pole at one. The real parameter of the weight-two holomorphic limit is $I_1\oplus I_1$ under spin, with lowest weight $(2,2)$ \cite[\S2]{Wei}. The first coefficient of the arithmetic polynomial at a good prime gives \eqref{rational} up to sign.
 
-Conversely, take $\Pi\in\XN^+$. The pole gives symplectic type with multiplier one and hence trivial central character. Choose the holomorphic member at infinity and the generic member at every finite prime of the corresponding $\GSp_4$ packet. By \cite[Theorem 2.9.3]{BCGP} this choice occurs discretely with multiplicity one. The general-type component group is trivial. The real parameter is tempered, so the cuspidality argument in that theorem applies even though the infinitesimal weights repeat.
+Conversely, take $\Pi\in\XN^+$. The pole gives symplectic type with multiplier one and hence trivial central character. Choose the holomorphic member at infinity and the generic member at every finite prime of the corresponding $\GSp_4$ packet. By \cite[Theorem 2.9.3]{BCGP} this choice occurs discretely with multiplicity one. The general-type component group is trivial. For cuspidality use the last step of its proof. The real parameter here is already bounded, so the real member is tempered. The criterion of Wallach cited there applies directly, without a regularity assumption on the infinitesimal weights.
 
 At each finite prime the generic member is the unique paramodular member and its minimal fixed space is a line \cite[Theorem 1.1 and Lemma 2.5]{Pack}, \cite[Theorem 7.5.1]{RS}. Its minimal level exponent equals the conductor exponent of the spin parameter, including for supercuspidals \cite[Lemma 2.1]{Ch}. The local comparison of \cite[\S2.3 and Proposition 2.12]{Pack} gives \eqref{spin} and exact level $N$. The lowest scalar type at infinity is a line. These facts give existence and uniqueness up to scaling. The resulting newform has general type and is orthogonal to the lifts.
 
-To check rationality in the converse, apply Input~\ref{one}(i) to $\Pi$. Its infinity type gives the required weights and \eqref{rational} gives $E=\Q$. Part (iv) makes all the arithmetic inverse polynomials rational. This implication uses no exterior-square input. At good primes the polynomials determine the spherical character with fixed central character.
+To check rationality in the converse, apply Proposition~\ref{one}(i) to $\Pi$. Its infinity type gives the required weights and \eqref{rational} gives $E=\Q$. Part (iv) makes all the arithmetic inverse polynomials rational. This implication uses no exterior-square criterion. At good primes the polynomials determine the spherical character with fixed central character.
 
 For arbitrary rational Hecke operators, conjugate the finite part by any automorphism of $\C$ fixing $\Q$. By \cite[Proposition 3.13(iii)]{Saha}, applicable with genus and weight both two, it still occurs with the same holomorphic infinity type. Fixed-space dimensions at all levels are preserved, hence so is minimality. The arithmetic good Hecke characters are fixed. By strong multiplicity one for paramodular newforms \cite[Theorem 5.5(ii)]{CAP} the new line is unchanged. Every rational Hecke operator on this line therefore acts by a rational scalar.
 \end{proof}
 
 \newpage
-\section{Proof of the conditional correspondence}\label{proof}
+\section{Proof of the indefinite correspondence}\label{proof}
 
 \obs{From a form to a variety}
 Let $f\in\PN$. Proposition~\ref{transfer} supplies $\Pi\in\XN^+$. Its infinite parameter has infinitesimal weights
-$\{\tfrac12,\tfrac12,-\tfrac12,-\tfrac12\}$. The inverse direction of Input~\ref{one} supplies a pair $(C,E\hookrightarrow\C)$, unique up to compatible isogeny. Applying its trace test to the subfield $\Q$ in \eqref{rational} gives $E=\Q$. Hence there is no remaining choice of embedding. At the real place and by the dimension formula,
+$\{\tfrac12,\tfrac12,-\tfrac12,-\tfrac12\}$. The inverse direction of Proposition~\ref{one} supplies a pair $(C,E\hookrightarrow\C)$, unique up to compatible isogeny. Applying its trace test to the subfield $\Q$ in \eqref{rational} gives $E=\Q$. Hence there is no remaining choice of embedding. At the real place and by the dimension formula,
 \[
            2d\mid 4,\qquad 2\dim C=4d .
 \]
-If $d=1$, then $C$ is a surface with $\End_\Q^0 C=\Q$. Its integral endomorphism ring is an order containing $\Z$, necessarily $\Z$. If $d=2$, the central division algebra has dimension four over $\Q$ and hence is quaternionic, and $C$ is a fourfold. Equations \eqref{loc} and \eqref{spin} give \eqref{match} and $\cond(C)=N^d$. Theorem~\ref{A} excludes the definite case. In particular, this direction does not require Input~\ref{two}.
+If $d=1$, then $C$ is a surface with $\End_\Q^0 C=\Q$. Its integral endomorphism ring is an order containing $\Z$, necessarily $\Z$. If $d=2$, the central division algebra has dimension four over $\Q$ and hence is quaternionic, and $C$ is a fourfold. Equations \eqref{loc} and \eqref{spin} give \eqref{match} and $\cond(C)=N^d$. Theorem~\ref{A} excludes the definite case. In particular, this direction does not require Proposition~\ref{two}.
 
 \obs{From a variety to a form}
-Take $C\in\AN\sqcup\BN$, including for now the definite case. Its center is rational and $\dim C=2d$. The corresponding unitary cusp form under Input~\ref{one} has
+Take $C\in\AN\sqcup\BN$, including for now the definite case. Its center is rational and $\dim C=2d$. The corresponding unitary cusp form under Proposition~\ref{one} has
 \[
  n=\frac{2\dim C}{d}=4,\qquad h_-=\frac{\dim C}{d}=2,\qquad h_+=4-h_-=2 .
 \]
-The trace test gives \eqref{rational}. At infinity the two characters of $\C^\times$ in Input~\ref{one}(iii) are distinct and are exchanged by $W_\R\smallsetminus\C^\times$. Consequently their isotypic spaces form two copies of the induced parameter $I_1$. One can see this by choosing a basis on the first space and adjoining its translates by a lift of complex conjugation. The local conductor identity gives $\cond(\Pi)=N$, so $\Pi\in\XN$.
+The trace test gives \eqref{rational}. At infinity the two characters of $\C^\times$ in Proposition~\ref{one}(iii) are distinct and are exchanged by $W_\R\smallsetminus\C^\times$. Consequently their isotypic spaces form two copies of the induced parameter $I_1$. One can see this by choosing a basis on the first space and adjoining its translates by a lift of complex conjugation. The local conductor identity gives $\cond(\Pi)=N$, so $\Pi\in\XN$.
 
-The preceding two constructions at the $\GL_4$ level identify all of $\XN$ with $\AN\sqcup\BN$. For this assertion one applies the first construction to an arbitrary $\Pi\in\XN$, omitting the exclusion step. There is no potential ambiguity from cofinite identification, by strong multiplicity one on $\GL_4$. Lemma~\ref{sgn} and Input~\ref{two} now give
+The preceding two constructions at the $\GL_4$ level identify all of $\XN$ with $\AN\sqcup\BN$. For this assertion one applies the first construction to an arbitrary $\Pi\in\XN$, omitting the exclusion step. There is no potential ambiguity from cofinite identification, by strong multiplicity one on $\GL_4$. Lemma~\ref{sgn} and Proposition~\ref{two} now give
 \[
          \XN^+\ \longleftrightarrow\ \AN\sqcup\Bplus,
          \qquad
@@ -337,15 +456,15 @@ The test is a termination result. The degree bound makes it impractical. It neit
 
 The \href{\paperrepo}{companion repository} contains the source, the exact-arithmetic check, the Lean files and the build transcript. The pinned upstream revision is \href{\ghurl/Results/Main.lean}{\texttt{constantterm/gln} at \texttt{2e2c0bfdd88e}}. Its comparator challenge is a statement file. We use this interface to check deductions while keeping the upstream assertions identifiable.
 
-\obs{Input~\ref{one}}
+\obs{Proposition~\ref{one}}
 The main declaration is
 \href{\ghurl/Challenge.lean\#L37686-L37690}{\texttt{weights\_zero\_one\_iff\_abelian\_varieties}}.
 The finite correspondence, trace test, dimension formula and real divisibility occur in \href{\ghurl/Challenge.lean\#L19316-L19341}{\texttt{Correspondence}}.
 The comparison of models is in \href{\ghurl/Challenge.lean\#L24493-L24505}{\texttt{AbelianModularity.Forms}} and \href{\ghurl/Challenge.lean\#L33876-L33885}{\texttt{AbelGeometry.Forms}}. The former fixes the twist and the latter the two real weight spaces. For the local data use \href{\ghurl/Challenge.lean\#L29333-L29385}{\texttt{EveryPlace}}, including the conductor and product formula clauses. The Lean real-parameter calculation also uses \href{\ghurl/Challenge.lean\#L37621}{\texttt{Results.words}}. The reference to shtukas enters upstream through the \href{\ghurl/Results/Main.lean\#L211-L221}{proof of the weight-one result}. There is no separate shtuka construction in the argument here.
 
-\obs{Input~\ref{two}}
+\obs{Proposition~\ref{two}}
 We use \href{\ghurl/Challenge.lean\#L37658-L37660}{\texttt{functoriality\_all\_representations}}.
-The final equivalence in \href{\ghurl/Challenge.lean\#L25238-L25246}{\texttt{LGroupGaloisRepresentations.Squares}} expresses the sign by a norm character. The Lean companion uses instead the parameter-family version of \href{\ghurl/Challenge.lean\#L32764-L32783}{\texttt{Lifts} and \texttt{Squares}} and the \href{\ghurl/Challenge.lean\#L32297-L32314}{twist and pole definitions}. Its pole predicate is for a unitary untwist of the same six-dimensional lift. Identifying it with the classical partial exterior-square pole belongs to the mathematical interpretation in Section~\ref{inputs}.
+The final equivalence in \href{\ghurl/Challenge.lean\#L25238-L25246}{\texttt{LGroupGaloisRepresentations.Squares}} expresses the sign by a norm character. The Lean companion uses instead the parameter-family version of \href{\ghurl/Challenge.lean\#L32764-L32783}{\texttt{Lifts} and \texttt{Squares}} and the \href{\ghurl/Challenge.lean\#L32297-L32314}{twist and pole definitions}. Its pole predicate is for a unitary untwist of the same six-dimensional lift. Section~\ref{inputs} uses the isobaric summand criterion directly, without importing the family pole predicate into the classical argument.
 
 \obs{What was checked locally}
 The following files have different logical roles.
@@ -354,7 +473,7 @@ The following files have different logical roles.
 \item \texttt{BKRank}, \texttt{BKInfinity} and \texttt{BKExterior} specialize the challenge declarations. \texttt{BKArithmetic} combines the arithmetic conclusions for one and the same pair. Its two directions concern $\GL_4$ data. The local Langlands data are explicit parameters, whose existence is a clause of \texttt{LocalCorrespondence.LLC} in \texttt{Results.words}.
 \item \texttt{BKAudit} traces the imported placeholder dependencies of selected results. The integrated theorems inherit \texttt{sorryAx} through \texttt{Challenge}. These runs check a reduction relative to those declarations.
 \end{itemize}
-The classical packet results, the Faltings and Rosati applications, the geometric twist, ramification and conductor arguments, and the global algorithms are given as mathematical arguments. The full paramodular correspondence has not been checked end to end in Lean. Independent tests of the upstream solution export \cite{Ver} do not certify its interpretation.
+The classical packet results, the Faltings and Rosati applications, the geometric twist, ramification and conductor arguments, and the global algorithms are given as mathematical arguments. The full paramodular correspondence has not been checked end to end in Lean. The independent comparison \cite{Ver} checks the upstream formal export. The passage to classical mathematics in Section~\ref{inputs} is a written proof.
 
 \obs{Disclosure}
 OpenAI Codex assisted with literature searches, mathematical arguments, drafting and calculations, and wrote and tested the accompanying code. This research draft is open to independent review.
@@ -368,6 +487,10 @@ OpenAI Codex assisted with literature searches, mathematical arguments, drafting
 \bibitem[BCGP]{BCGP} G. Boxer, F. Calegari, T. Gee and V. Pilloni.
 \emph{Abelian surfaces over totally real fields are potentially modular}. \arx{1812.09269}. See Theorem 2.9.3 and \S\S10.3--10.4, especially \href{https://arxiv.org/pdf/1812.09269\#page=276}{\S10.4.1}.
 
+\bibitem[BJ]{BJ} A.~Borel and H.~Jacquet.
+\emph{Automorphic forms and automorphic representations}.
+In \emph{Automorphic Forms, Representations and \(L\)-Functions}, Proc. Sympos. Pure Math. \textbf{33}, Part 1 (1979).
+
 \bibitem[BK]{BK} A. Brumer and K. Kramer.
 \emph{Paramodular abelian varieties of odd conductor}. \arx{1004.4699v4}, 9 April 2018, \href{https://arxiv.org/pdf/1004.4699v4\#page=46}{Definition 8.1 and Conjecture 8.2}, pp.~46--47.
 
@@ -380,14 +503,25 @@ OpenAI Codex assisted with literature searches, mathematical arguments, drafting
 \bibitem[Ch]{Ch} Y. Cheng.
 \emph{Rankin--Selberg integrals for $\mathrm{SO}_{2n+1}\times\GL_r$ attached to newforms and oldforms}. \arx{2106.12267}, Lemma 2.1.
 
+\bibitem[Del]{Del} P.~Deligne.
+\href{https://publications.ias.edu/node/365}{Les constantes des \'equations fonctionnelles des fonctions \(L\)}.
+In \emph{Modular Functions of One Variable II}, Lecture Notes in Math. \textbf{349} (1973), 501--597.
+
 \bibitem[Fal]{Fal} G. Faltings.
 \emph{Endlichkeitss\"atze f\"ur abelsche Variet\"aten \"uber Zahlk\"orpern}. Invent. Math. \textbf{73} (1983), 349--366. Erratum, \textbf{75} (1984), 381.
 
 \bibitem[Fl]{Fl} E. Florit Zacar\'ias.
 \href{https://enricflorit.com/assets/Thesis/EFZ-thesis.pdf\#page=18}{\emph{Abelian Varieties of $\GL_n$-type and Galois Representations}}. PhD thesis, Barcelona, 2025. See Conjecture 0.0.7 and Proposition 5.8.3.
 
+\bibitem[Fla]{Flath} D.~Flath.
+\emph{Decomposition of representations into tensor products}.
+In \emph{Automorphic Forms, Representations and \(L\)-Functions}, Proc. Sympos. Pure Math. \textbf{33}, Part 1 (1979).
+
 \bibitem[FP]{FP} E. Florit and A. Pacetti.
 \emph{$K$-varieties and Galois representations}. \arx{2412.03184v1}, Theorem 2.6.
+
+\bibitem[GJ]{GJ} R.~Godement and H.~Jacquet.
+\href{https://doi.org/10.1007/BFb0070263}{\emph{Zeta Functions of Simple Algebras}}. Lecture Notes in Math. \textbf{260}, Springer, 1972.
 
 \bibitem[GLn]{gln} \texttt{constantterm/gln}.
 \href{\ghurl/Results/Main.lean}{\emph{Lean statements and proofs for $\GL_n$}}. The proof sources and the \href{\ghurl/Challenge.lean}{comparator challenge} are pinned at revision \texttt{2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474}.
@@ -398,11 +532,25 @@ OpenAI Codex assisted with literature searches, mathematical arguments, drafting
 \bibitem[Hu]{Hu} B. Hu.
 \href{https://hexagonmath.org/2612.04892v1}{\emph{Abelian surfaces over $\Q$ and the Clifford--Sen differential}}. Hexagon 2612.04892v1, Corollary 1.2. Preprint.
 
+\newpage
+\bibitem[JPS]{Cond} H.~Jacquet, I.~I.~Piatetski-Shapiro and J.~Shalika.
+\href{https://doi.org/10.1007/BF01450798}{Conducteur des repr\'esentations du groupe lin\'eaire}.
+\emph{Math. Ann.} \textbf{256} (1981), 199--214.
+See also H.~Jacquet, \href{https://doi.org/10.2140/pjm.2012.260.515}{A correction to \emph{Conducteur des repr\'esentations du groupe lin\'eaire}}, \emph{Pacific J. Math.} \textbf{260} (2012), 515--525.
+
+\bibitem[JPSS]{JPSS} H.~Jacquet, I.~I.~Piatetski-Shapiro and J.~A.~Shalika.
+\href{https://doi.org/10.2307/2374264}{Rankin--Selberg convolutions}.
+\emph{Amer. J. Math.} \textbf{105} (1983), 367--464.
+
+\bibitem[Kn]{Kn} A.~W.~Knapp.
+\href{https://www.math.utah.edu/~ptrapa/math-library/knapp/knapp-LLC-gln.pdf}{Local Langlands correspondence: the archimedean case}.
+Proc. Sympos. Pure Math. \textbf{55}, Part 2 (1994).
+
 \bibitem[Mag]{Mag} Computational Algebra Group, University of Sydney.
 \href{https://docs.magma-maths.org/ArithmeticGeometry/LFunctions/builtin.html\#ex-f2ca95}{\emph{Magma Handbook}, Built-in $L$-series}. Example on Dedekind zeta vanishing at the centre.
 
 \bibitem[Mil]{Mil} J. S. Milne.
-\href{https://www.jmilne.org/math/CourseNotes/AV.pdf}{\emph{Abelian Varieties}}. Course notes, I, \S14, and IV, \S1.
+\href{https://www.jmilne.org/math/CourseNotes/AV.pdf}{\emph{Abelian Varieties}}. Course notes, I, \S\S1, 10, 14, and IV, \S1.
 
 \bibitem[MRS]{MRS} B. Mazur, K. Rubin and A. Silverberg.
 \emph{Twisting commutative algebraic groups}. \arx{math/0609066}, Theorems 2.1--2.2.
@@ -416,20 +564,24 @@ OpenAI Codex assisted with literature searches, mathematical arguments, drafting
 \bibitem[RS]{RS} B. Roberts and R. Schmidt.
 \emph{Local Newforms for $\GSp(4)$}. Lecture Notes in Mathematics 1918, Springer, 2007, \S7.5.
 
-\bibitem[Sa]{Saha} A. Saha.
-\emph{On ratios of Petersson norms for Yoshida lifts}. \arx{1303.5246}, Proposition 3.13.
-
-\bibitem[Sc]{Schm} C. Schembri.
-\emph{Examples of genuine QM abelian surfaces which are modular}. \arx{1804.07225}, p.~3.
-
 \bibitem[S1]{Pack} R. Schmidt.
 \href{https://math.ou.edu/~rschmidt/papers/packets_paramodular.pdf}{\emph{Packet structure and paramodular forms}}. See Theorems 1.1 and 2.6 and \S2.3.
 
 \bibitem[S2]{CAP} R. Schmidt.
 \href{https://math.ou.edu/~rschmidt/papers/CAP_paramodular.pdf}{\emph{Paramodular forms in CAP representations of $\GSp(4)$}}. See \S5, particularly Corollary 5.4 and Theorem 5.5.
 
+\bibitem[Sa]{Saha} A. Saha.
+\emph{On ratios of Petersson norms for Yoshida lifts}. \arx{1303.5246}, Proposition 3.13.
+
+\bibitem[Sc]{Schm} C. Schembri.
+\emph{Examples of genuine QM abelian surfaces which are modular}. \arx{1804.07225}, p.~3.
+
+\bibitem[Sh]{Sh} F.~Shahidi.
+\href{https://www.math.purdue.edu/~fshahidi/articles/Shahidi\%20\%5B1980\%2C\%203pp\%5D---On\%20nonvanishing\%20of\%20L-functions.pdf}{On nonvanishing of \(L\)-functions}.
+\emph{Bull. Amer. Math. Soc. (N.S.)} \textbf{2} (1980), 462--464.
+
 \bibitem[Ver]{Ver} A. V. Sutherland.
-\href{https://math.mit.edu/~drew/gln/}{\emph{Verification files for Lean proofs of Langlands reciprocity for $\GL_n$ and related results}}. Report for the revision cited above.
+\href{https://math.mit.edu/~drew/gln/}{\emph{Verification files for Lean proofs of Langlands reciprocity for $\GL_n$ and related results}}. Report of 30 December 2026, 15:24 UTC.
 
 \bibitem[Wei]{Wei} A. Weiss.
 \emph{On the images of Galois representations attached to low weight Siegel modular forms}. \arx{1802.08537}, \S2.

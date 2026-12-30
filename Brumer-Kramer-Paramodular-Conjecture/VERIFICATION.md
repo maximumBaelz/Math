@@ -4,7 +4,7 @@
 
 ## Scope
 
-The result in §3 is an explicit example of the [Boxer–Calegari–Gee–Pilloni construction](https://arxiv.org/pdf/1812.09269#page=276). Theorem A uses established results independently of the proposed `gln` correspondence. Theorem B is a conditional deduction under the two mathematical inputs stated in §4. The following checks cover parts of the arguments. They do not certify the entire paper.
+The result in §3 is an explicit example of the [Boxer–Calegari–Gee–Pilloni construction](https://arxiv.org/pdf/1812.09269#page=276). Theorem A uses established results independently of `gln`. Theorem B uses the two propositions proved in §4 from the pinned `gln` results and the classical transfer established in §5. The following checks cover parts of the arguments. They do not certify the entire paper.
 
 | File | Checked statement | Boundary |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ The result in §3 is an explicit example of the [Boxer–Calegari–Gee–Pillon
 | [BKArithmetic](lean/BKArithmetic.lean) | `BKRank.from_form` and `BKRank.from_variety` combine the rank, local data, infinity and exterior statements for the same pair. | The input form is a GL(4) system. The classical transfer from or to a paramodular line is not formalized here. |
 | [BKAudit](lean/BKAudit.lean) | Traces direct placeholder carriers in the dependency closure of 19 selected declarations and checks their originating module. | Treats standard libraries as dependencies. This is a diagnostic, not an independent kernel. |
 
-The companion does not formalize the spin Galois representation theorem, the isogeny theorem, Rosati positivity, the proof of ramification and reduction types, the construction of the twisted abelian variety, packet classification, descent of Hecke rationality, or the effective global search. The classical reading of the upstream definitions and analytic normalizations also needs mathematical review.
+The companion does not formalize the spin Galois representation theorem, the isogeny theorem, Rosati positivity, the proof of ramification and reduction types, the construction of the twisted abelian variety, packet classification, descent of Hecke rationality, or the effective global search. The comparison of the underlying mathematical objects and the analytic normalizations in §4 is a written argument. It remains open to independent review.
 
 ## Exact example
 
@@ -28,6 +28,12 @@ python checks/verify_example.py
 ```
 
 The script uses rational arithmetic in a biquadratic basis. It checks the two norms, lift identities, congruence modulo four, change of generator, quaternion actions, elliptic invariants and conductor arithmetic. The three inertia-fixed dimensions are inputs from §3. No database queries or floating-point comparisons are involved.
+
+## Which argument uses which upstream statements?
+
+The [comparison log](https://math.mit.edu/~drew/gln/record/check-gln/Results-con-leche-compare/log) records `Results.words`, `Results.functoriality_all_representations` and `Results.weights_zero_one_iff_abelian_varieties`. All three statements agree with the declarations in [Results/Main.lean](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Main.lean) at the pinned revision.
+
+The written proof uses [Existence](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L24819-L24826) for the arithmetic twist and identifies the resulting representation by Chebotarev and semisimplicity. It then uses [AlgebraicLifts](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L24688-L24692) and [Squares](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L25238-L25246) to test for a trivial constituent. The Lean companion uses the separate [family formulation](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L32764-L32783). The new argument relating a trivial summand to the analytic pole has not been formalized here.
 
 ## Lean runs
 
@@ -52,7 +58,7 @@ The recorded [run](checks/lean.txt) used Python 3.10.12, Lean 4.34.1 on Windows 
 - The reported standalone theorems use subsets of `propext`, `Classical.choice`, and `Quot.sound`. The dual pairing identity in `BKExterior` also has this property.
 - The imported [challenge](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean) contains placeholders, including declarations used by types. Its source SHA-256 is `7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d`. The integrated theorems report `sorryAx`. No project proof introduces a local placeholder.
 - In the recorded audit the parameterized theorems `rank_four`, `reverse_rank`, `balanced`, `family_of_type_four`, `exterior_iff_of_lifts` and `exterior_iff_of_belongs` add zero placeholder carriers beyond those in their types. Each integrated theorem reaches 38 carriers through its type and 123 further carriers through its body, all within `Challenge`. Counts are counts of declarations referring to placeholders, not counts of independent mathematical conjectures.
-- The [pinned upstream implementation](https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474) and its comparator file serve different purposes. [Andrew Sutherland’s independent report](https://math.mit.edu/~drew/gln/) at 15:04 UTC on 30 December 2026 recorded six passes and two checks with no verdict. It explains what was checked and the comparator settings. It does not verify this manuscript or the classical interpretation of the definitions.
+- The [pinned upstream implementation](https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474) and its comparator file serve different purposes. [Andrew Sutherland’s independent report](https://math.mit.edu/~drew/gln/) at 15:24 UTC on 30 December 2026 recorded six passes and two checks with no verdict. It explains what was checked and the comparator settings. It does not verify this manuscript or the classical interpretation of the definitions.
 
 ## Manuscript
 

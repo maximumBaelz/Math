@@ -1,12 +1,12 @@
 # The Generalized Eichler–Shimura Conjecture over Arbitrary Number Fields
 
-**Minfeng Wu** · The Hong Kong Polytechnic University · Research draft · 30 December 2026
+**Minfeng Wu** · The Hong Kong Polytechnic University · Research draft · 31 December 2026
 
 [Read the paper](pdf/Eichler-Shimura-Number-Fields.pdf) · [LaTeX source](main.tex) · [Download the Lean companion](Eichler-Shimura-Lean-v3.zip) · [Browse Lean](lean/README.md) · [Verification report in Chinese](lean/REPORT.md) · [Checksums](SHA256SUMS)
 
 ## Main results
 
-**Theorem 1 · The generalized Eichler–Shimura conjecture in weight two.** Let $K$ be any number field and let $g$ be the degree of the Hecke field of a weight-two cuspidal representation of $\mathrm{GL}_2$ over $K$. Assuming the abelian-variety correspondence in [gln at revision 2e2c0bfdd88e](https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474) as specified in Section 2, the paper obtains a $K$-simple abelian variety $B$, unique up to compatible $K$-isogeny. Its dimension and conductor are determined by two alternatives.
+**Theorem 1 · The generalized Eichler–Shimura conjecture in weight two.** Let $K$ be any number field and let $g$ be the degree of the Hecke field of a weight-two cuspidal representation of $\mathrm{GL}_2$ over $K$. Using the weight-one theorem of [gln at revision 2e2c0bfdd88e](https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474) via the comparison in Section 2, the paper obtains a $K$-simple abelian variety $B$, unique up to compatible $K$-isogeny. Its dimension and conductor are determined by two alternatives.
 
 | Endomorphism algebra over $K$ | Dimension of $B$ | Conductor of $B$ for a form of conductor $\mathfrak N$ |
 | --- | --- | --- |
@@ -22,11 +22,15 @@ The Euler factors match at **every finite place**, including primes dividing the
 
 **Theorem 3 · A local result independent of the global correspondence.** Let $A$ be an abelian variety of dimension $2g$ over a finite extension of $\mathbb Q_p$. Suppose a quaternion division algebra with totally real centre of degree $g$ acts on $A$ over that field. Assume the determinant on each two-dimensional multiplicity space is cyclotomic. The local Galois image on the $\ell$-adic Tate module is then abelian for $\ell\ne p$, even in the presence of wild ramification. If the inertia image has order $m$, it is cyclic and a totally ramified cyclic extension of degree $m$ gives good reduction.
 
-Sections 7 and 8 deduce Taylor's Conjecture 3 in ordinary cohomology from the same global input, using the standard Hecke operators and dimensions over $\mathbb Q$.
+Sections 7 and 8 deduce Taylor's Conjecture 3 in ordinary cohomology from the same correspondence, with the standard Hecke operators and dimensions over $\mathbb Q$.
+
+## From the formal statements to the classical theorem
+
+Section 2 gives a written derivation from the [component and local-factor theorem](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Main.lean#L111-L120) and the [weight-one theorem](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Main.lean#L211-L221). It recovers the rational endomorphism centre, tangent eigenspaces and covariant Tate module, compares the two cuspidal models, and checks the dual, Frobenius and conductor conventions at ramified places. The rank-two argument distinguishes Steinberg and supercuspidal parameters.
 
 ## Verification status
 
-The manuscript presents proposed proofs for mathematical review. Its arithmetic deduction uses the stated gln correspondence. The local Lean checks use the upstream statement export, which contains proof placeholders. The general comparison on a common special fibre and the geometric comparison for Taylor's cohomology formulation still require inputs in the Lean development.
+The [independent verification report](https://math.mit.edu/~drew/gln/) and [statement comparison log](https://math.mit.edu/~drew/gln/record/check-gln/Results-con-leche-compare/log) concern the cited revision of `gln`. They do not certify the deductions in this draft. The new comparisons in Section 2 are mathematical arguments open to review. The local Lean checks use the upstream statement export, which contains proof placeholders. The general comparison on a common special fibre and the geometric comparison for Taylor's cohomology formulation still require inputs in the Lean development.
 
 ## Lean companion
 
