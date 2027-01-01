@@ -20,6 +20,14 @@ The paper treats **arbitrary number fields** and coefficient fields of any degre
 
 For the **indefinite formulation**, the paper proves both directions at every level using the weight-one and functoriality theorems of [gln](https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474). Section 4 relates the Galois pairing to the pole of the partial exterior-square function. The proof compares the conductor and every finite Euler factor. Given a match, a finite test distinguishes the surface and fourfold branches.
 
+## [Stable Periodic Navier–Stokes Blowup from One Fourier Annulus](Navier-Stokes-Blowup-from-One-Fourier-Annulus/)
+
+**Minfeng Wu** · The Hong Kong Polytechnic University · Research draft · 1 January 2027
+
+[**Read the paper (PDF)**](Navier-Stokes-Blowup-from-One-Fourier-Annulus/pdf/Stable-Fourier-Blowup.pdf) · [LaTeX source](Navier-Stokes-Blowup-from-One-Fourier-Annulus/main.tex) · [Verification status](Navier-Stokes-Blowup-from-One-Fourier-Annulus/README.md#verification-status)
+
+**Can a finite set of Fourier modes trigger blowup in arbitrarily short time?** The paper applies [OpenAI’s periodic drift criterion](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NavierStokes/Periodization/Launch.lean#L23-L58) to the unforced three-dimensional Navier–Stokes equations on the unit torus. It constructs initial data supported in a single Fourier annulus and proves that the lifespan bounds persist under two classes of perturbations.
+
 ## Other papers
 
 ### [Selberg surfaces of every prime genus](Selberg-Surfaces-of-Every-Prime-Genus/)

@@ -1,0 +1,341 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,hmargin=30mm,top=28mm,bottom=29mm,footskip=13mm]{geometry}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{20,61,87}
+\newcommand{\paperAuthor}{Minfeng Wu}
+\newcommand{\paperAffiliation}{The Hong Kong Polytechnic University}
+\author{\paperAuthor}
+\usepackage[colorlinks=true,allcolors=ink,
+ pdfauthor={\paperAuthor},
+ pdftitle={Stable Periodic Navier--Stokes Blowup from One Fourier Annulus},
+ pdfsubject={Finite Fourier initial data, finite-time blowup and stability on the three-torus}]{hyperref}
+\usepackage{bookmark}
+
+\hypersetup{pdfinfo={Affiliation={\paperAffiliation}}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\T}{\mathbb T}
+\newcommand{\R}{\mathbf R}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\Pj}{\mathbb P}
+\newcommand{\wk}{L^{3,\infty}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\curl}{\operatorname{curl}}
+\newcommand{\dvg}{\operatorname{div}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\revision}{a2bbc6fd79ca59f967fa6599169d1e688ca75185}
+\newcommand{\tree}{https://github.com/openai/math/blob/\revision/lean/OAI}
+\newcommand{\src}[2]{\href{\tree/MathematicalPhysics/NavierStokes/#1}{#2}}
+\newcommand{\file}[1]{\texttt{\small #1}}
+
+\setlength{\parindent}{1.3em}
+\setlength{\emergencystretch}{1.5em}
+\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+\raggedbottom
+\linespread{1.085}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Stable Periodic Navier--Stokes Blowup\\[4pt] from One Fourier Annulus\par}
+\vspace{12pt}
+{\large \paperAuthor\par}
+\vspace{2pt}
+{\normalsize \paperAffiliation\par}
+\vspace{4pt}
+{\small Research draft \enspace\textperiodcentered\enspace 1 January 2027\par}
+\end{center}
+\begin{abstract}
+We prove that, for every positive viscosity, the unforced three-dimensional Navier--Stokes equations on the unit torus admit divergence-free trigonometric polynomial initial data leading to finite-time blowup. The blowup time can be arbitrarily short. We apply OpenAI's periodic drift criterion~\cite{OAI} by evolving the discarded Fourier modes under the heat equation. For every sufficiently large $N$, we also construct a polynomial with frequencies in $[N,KN]$ and kinetic energy $O_\nu(N^{-1})$. Its lifespan remains comparable to $(\nu N^2)^{-1}$ under simultaneous perturbations of size $c\nu N$ in $L^\infty$ and $c\nu$ in weak $L^3$.
+\end{abstract}
+
+\section{Main results}
+Write $\T_L^3=\R^3/(L\Z^3)$ and $\T^3=\T_1^3$. For a smooth solenoidal velocity $f$, let $T_\nu(f)$ denote the maximal classical lifespan for the periodic problem
+\begin{equation}\label{ns}
+  \partial_t u-\nu\Delta u+\dvg(u\otimes u)+\nabla p=0,\qquad
+  \dvg u=0,\qquad u(0)=f .
+\end{equation}
+We take the pressure periodic and use Lebesgue measure on a period cell. Frequencies refer to $e^{2\pi i n\cdot x}$ on $\T^3$, with $|n|$ Euclidean. Write
+$\|h\|_{\wk}=\sup_{\lambda>0}\lambda\,|\{|h|>\lambda\}|^{1/3}$.
+
+\begin{theorem}[Finite Fourier data]\label{finite}
+For every $\nu>0$ and $\delta>0$ there is a real divergence-free trigonometric polynomial $f$ on $\T^3$ with $0<T_\nu(f)<\delta$. The unique classical velocity satisfies $\|u(t)\|_\infty\to\infty$ as $t\uparrow T_\nu(f)$.
+\end{theorem}
+
+\begin{theorem}[Stability in one Fourier annulus]\label{main}
+There exist $K>1$ and $c,C>0$ such that for each $\nu>0$ and every sufficiently large integer $N$, a real, mean-zero, divergence-free trigonometric polynomial $P_N$ on $\T^3$ satisfies
+\begin{equation}\label{ann}
+ \supp\widehat P_N\subset\{n\in\Z^3:N\le |n|\le KN\},\quad
+ |\widehat P_N(n)|\le C\nu N^{-2},\quad \|P_N\|_2\le C\nu N^{-1/2}.
+\end{equation}
+Its sine and cosine coefficients lie in $N^{-4}\Z^3$. For all smooth solenoidal $g,h$ with
+\[
+ \|g\|_\infty\le c\nu N,\qquad \|h\|_{\wk}\le c\nu ,
+\]
+the same $P_N$ satisfies
+\begin{equation}\label{deadline}
+ \frac{c}{\nu N^2}\le T_\nu(P_N+g+h)\le\frac{C}{\nu N^2}.
+\end{equation}
+\end{theorem}
+
+\noindent Only the initial velocity has prescribed Fourier support. The rounding step may require larger $N$ for smaller $\nu$. The proof gives no explicit cutoff, coefficient list or singular time. An annulus of fixed ratio can contain on the order of $N^3$ lattice frequencies.
+
+\paragraph{Relation to earlier work.}
+The finite-spectrum question appears in~\cite{MO}. Goel~\cite[Thm.~1.1(b)]{Goel} obtains polynomial data with arbitrarily short lifespan under a profile hypothesis of Alp\"oge and Buckmaster~\cite{AB}. Chen~\cite{Chen} obtains a single annulus under a related hypothesis, as reported in~\cite[p.~4]{Goel}. Our focus is the uniformity in $g,h$ for a single $P_N$ at each scale. We make no priority claim.
+
+\section{The drift criterion and finite Fourier data}\label{input}
+Write $H_t=e^{\mu t\Delta}$ and $K_t=H_t\Pj\dvg$, where $\Pj$ denotes the Leray projection. For the Fr\'echet derivatives in the multilinear operator norm, set
+\[
+ J_k(f)=\sup_x\sum_{j=0}^{k}\frac{\|D^j f(x)\|}{j!}.
+\]
+We use the periodic case of OpenAI's \file{launches} theorem~\cite{OAI}. Section~\ref{audit} gives the precise specialization.
+
+\paragraph{Periodic drift criterion.}
+There are $\mu,\sigma,D>0$, an integer $k\ge0$, and a real solenoidal field $b\in C^\infty_c(\R^3)$ with the following property. For $L\ge D$ write
+\[
+ b_L(x)=\sum_{m\in\Z^3} b(x-Lm).
+\]
+Consider smooth solenoidal fields $v,w$ on $[0,S)\times\T_L^3$, $0<S\le\infty$, with $v(0)=b_L$, $J_k(w(t))\le\sigma$, and $J_k(v(t))$ bounded on each compact time interval. Put $u=v+w$. Require, for $0\le s<t<S$,
+\begin{align}
+ v(t)&=H_{t-s}v(s)-\int_s^t K_{t-a}(u\otimes u)(a)\dd a,\label{balance}\\
+ (\partial_t-\mu\Delta)\curl v&=(\curl u\cdot\nabla)u-(u\cdot\nabla)\curl u .\label{vort}
+\end{align}
+If $S<\infty$, require also $\sup_{t<S}\|v(t)\|_\infty=\infty$. The conclusion is $S\le3$.
+
+\begin{lemma}[Heat correction]\label{correction}
+For every $L\ge D$, if $e$ is smooth, periodic and solenoidal with $J_k(e)\le\sigma$, then $T_\mu(b_L+e)\le3$.
+\end{lemma}
+\begin{proof}
+Let $u$ be the maximal smooth unforced solution from $b_L+e$ and set
+\begin{equation}\label{heat}
+ S=T_\mu(b_L+e),\qquad w(t)=H_te,\qquad v(t)=u(t)-w(t).
+\end{equation}
+The heat kernel averages translates, so $J_k(w(t))\le J_k(e)$. We have $v(0)=b_L$. Subtracting $w(t)=H_{t-s}w(s)$ from the mild equation yields~\eqref{balance} with stress $u\otimes u$. Taking the curl and using the heat equation for $w$ gives~\eqref{vort}. Smoothness gives the required bounds on compact time intervals.
+
+If $S<\infty$ and $v$ remains bounded, then so does $u$, contradicting the continuation estimate below. The drift criterion therefore applies on the maximal interval and gives $S\le3$.
+\end{proof}
+
+\paragraph{Continuation estimate.}
+The Gaussian representation in Section~\ref{short} gives $\|K_t\|_1\le C(\mu t)^{-1/2}$, also after periodization. On a time interval of length $d$ the mild bilinear map thus has norm at most $C\sqrt{d/\mu}$ in the space-time supremum norm. Contraction on the ball of radius $2\|f\|_\infty$ gives a lifespan of at least $c_0\mu/\|f\|_\infty^2$ for $f\ne0$. Estimate~\eqref{bx} at each order gives smoothing. Restarting at $t<S$ yields
+$\|u(t)\|_\infty\ge\sqrt{c_0\mu/(S-t)}$ if $S<\infty$.
+
+\begin{proof}[Proof of Theorem~\ref{finite}]
+Set $r=\nu/\mu$ and choose $L\ge D$ with $3/(rL^2)<\delta$. Rectangular Fourier truncation commutes with divergence and preserves reality. Since $b_L$ is smooth, its partial sums converge to it in $C^k$. Choose one, $P$, with $J_k(P-b_L)\le\sigma$. Lemma~\ref{correction} gives $0<T_\mu(P)\le3$. The invertible rescaling in Section~\ref{build} gives $f(x)=rL P(Lx)$ on $\T^3$ with $T_\nu(f)=T_\mu(P)/(rL^2)<\delta$. The classical velocity is unique, and the continuation estimate forces its supremum norm to diverge.
+\end{proof}
+
+\section{A perturbation bound independent of the period}\label{short}
+Theorem~\ref{main} allows perturbations without derivative bounds. We first evolve for a fixed short time. For $L\ge1$ sufficiently large the translates of $b$ have disjoint supports, so all $C^j$ bounds on $b_L$ are uniform in $L$.
+
+\begin{lemma}\label{restart}
+There are $\tau,\eta>0$ independent of all sufficiently large $L$ such that
+\[
+ \tau\le T_\mu(b_L+g+h)\le 3+\tau
+ \quad\text{if}\quad \|g\|_\infty\le\eta,\quad\|h\|_{\wk}\le\eta
+\]
+for smooth periodic solenoidal $g,h$.
+\end{lemma}
+\begin{proof}
+For $0<t\le1$, $j\ge0$ and $1\le p\le q\le\infty$ we use
+\begin{equation}\label{kernel}
+ \|D^j H_t\|_{p\to q}+\sqrt t\,\|D^j K_t\|_{p\to q}
+ \ \le\ C_j\,t^{-j/2-(3/2)(1/p-1/q)} .
+\end{equation}
+Constants may depend on $\mu$. If $G_a$ is the whole-space Gaussian for $e^{a\Delta}$, each component of the Stokes kernel is
+\[
+ \delta_{ij}\partial_\ell G_{\mu t}+
+ \int_{\mu t}^{\infty}\partial_i\partial_j\partial_\ell G_a\dd a .
+\]
+The $j'$-th spatial derivatives of this expression are bounded by
+$C_{j'}(\sqrt t+|x|)^{-4-j'}$ by Gaussian scaling and integration in $a$. Their periodizations have $L^1$ and $L^\infty$ norms bounded by $C_{j'}t^{-(1+j')/2}$ and $C_{j'}t^{-(4+j')/2}$, respectively. For the latter, in a centered cell the translates outside the nearest cells contribute a convergent sum bounded independently of $L$. The Gaussian has the corresponding bounds with one fewer power of $t^{-1/2}$. Young's inequality gives~\eqref{kernel}.
+
+On $0<t\le d\le1$ put $a_p=\tfrac12-\tfrac{3}{2p}$ and use the norms
+\[
+ \|A\|_X=\max_{0\le j\le k}\sup_t t^{j/2}\|D^j A(t)\|_\infty,\qquad
+ \|Z\|_Y=\max_{\substack{0\le j\le k\\p=6,\infty}}\sup_t
+      t^{j/2+a_p}\|D^j Z(t)\|_p .
+\]
+Then $\|H_\cdot g\|_X\le C\|g\|_\infty$ and $\|H_\cdot h\|_Y\le C\|h\|_{\wk}$.
+Indeed for $A=\|h\|_{\wk}>0$ split at $|h|=A/\sqrt t$. Integrating the distribution bound $|\{|h|>\lambda\}|\le(A/\lambda)^3$ gives $L^6$ norm at most $CA t^{-1/4}$ below the split and $L^2$ norm at most $CA t^{1/4}$ above it. Apply~\eqref{kernel} to each part.
+
+Write $\mathcal B(U,V)(t)=\int_0^t K_{t-s}(U\otimes V)(s)\dd s$. We claim
+\begin{align}
+ \|\mathcal B(U,V)\|_X &\le C\sqrt d\,\|U\|_X\|V\|_X, \label{bx}\\
+ \|\mathcal B(U,Z)\|_Y+\|\mathcal B(Z,U)\|_Y
+     &\le C\sqrt d\,\|U\|_X\|Z\|_Y, \label{bxy}\\
+ \|\mathcal B(Z,W)\|_Y &\le C\|Z\|_Y\|W\|_Y .\label{by}
+\end{align}
+For $s<t/2$ place all $j$ derivatives on the kernel. For~\eqref{by} use $L^6\cdot L^6\subset L^3$. Omitting the input norms, the resulting bound is
+\[
+ C t^{-j/2-1/2-(3/2)(1/3-1/p)}
+ \int_0^{t/2}s^{-1/2}\dd s\le C t^{-j/2-a_p}.
+\]
+
+For~\eqref{bxy} use $L^\infty\cdot L^p\subset L^p$ and integrate $s^{-a_p}$, giving $Ct^{1/2-j/2-a_p}$. For~\eqref{bx} use two $L^\infty$ factors, giving $Ct^{1/2-j/2}$. On $t/2\le s<t$ place the derivatives on the product and use the $L^1$ kernel bound. By Leibniz's rule, the three products in~\eqref{bx}--\eqref{by} after differentiation have respective bounds, up to input norms and constants,
+\[
+ t^{-j/2},\qquad t^{-j/2-a_p},\qquad t^{-j/2-a_p-1/2}
+\]
+in $L^\infty,L^p,L^p$. For the last one, take one factor in $L^\infty$ and one in $L^p$. Integrating $(t-s)^{-1/2}$ supplies $\sqrt t$. This proves all three estimates.
+
+Let $B$ denote the solution from $b_L$. Uniform $C^{k+2}$ bounds initially give the same bounds up to a short common time, by the mild inequality in $C^{k+2}$ with kernel $Ct^{-1/2}$. Also $J_k(B(t)-b_L)\le C(t+\sqrt t)$ by the linear heat increment and the mild integral. Fix $\tau\in(0,1)$ so small that
+\[
+ J_k(B(\tau)-b_L)<\sigma/3 .
+\]
+We can decrease $\tau$ further to absorb terms with factor $C\sqrt\tau(1+\|B\|_X)$ below.
+
+Let $U$ start at $b_L+g$ and $u$ at $b_L+g+h$. Put $V=U-B$, $Z=u-U$. On common intervals up to $\tau$, expanding the mild equations gives
+\begin{align*}
+ \|V\|_X&\le C\eta+C\sqrt\tau(2\|B\|_X+\|V\|_X)\|V\|_X,\\
+ \|Z\|_Y&\le C\eta+C\sqrt\tau\,\|U\|_X\|Z\|_Y+C\|Z\|_Y^2 .
+\end{align*}
+First bound $\|V\|_X\le 2C\eta$, then $\|Z\|_Y\le 2C\eta$, taking the linear coefficients at most $1/4$ and $\eta$ small. These follow by continuity in the interval endpoint. The initial limits are at most $\eta$ for $V$ and zero for $Z$ by smoothness. The bounds prevent any earlier positive terminal time by the continuation estimate. At $\tau$ they give $J_k(u(\tau)-B(\tau))\le C_\tau\eta$. Choose $\eta$ so that this is below $\sigma/3$. Now $u(\tau)$ is in the neighborhood of Lemma~\ref{correction}, so restarting gives the claimed upper bound.
+\end{proof}
+
+\section{Construction of the polynomial}\label{build}
+Use $\widehat b(\xi)=\int_{\R^3} b(x)e^{-2\pi i x\cdot\xi}\dd x$. The periodization has the series
+\[
+ b_L(x)=L^{-3}\sum_{n\in\Z^3}\widehat b(n/L)e^{2\pi i n\cdot x/L}.
+\]
+Choose $0<\alpha<\beta$ so that
+\[
+ \int_{\{|\xi|<\alpha\}\cup\{|\xi|>\beta\}}
+ |\widehat b(\xi)|\sum_{j=0}^k(2\pi|\xi|)^j/j!\dd\xi
+ <\tfrac18\min(\eta,\sigma).
+\]
+This is possible since $\widehat b$ is Schwartz. The same weighted tail in the Riemann sum is below $\min(\eta,\sigma)/4$ for all sufficiently large $L$. Indeed on bounded regions the two boundary spheres are null, while the part beyond radius $R\ge1$ is bounded uniformly by $C/R$ using decay of order four of the weighted integrand and a dyadic shell count.
+
+Let $Q_L$ retain exactly the summands with $\alpha\le |n|/L\le\beta$. Conjugate symmetry and $n\cdot\widehat b(n/L)=0$ give a real, mean-zero solenoidal polynomial. The preceding estimate gives
+\begin{equation}\label{tail}
+ J_k(Q_L-b_L)<\tfrac14\min(\eta,\sigma).
+\end{equation}
+In particular Lemma~\ref{correction} already proves $T_\mu(Q_L)\le3$. This argument for existence does not use the stronger perturbation estimates in Section~\ref{short}.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+For an integer $N$ put $L=N/\alpha$, $K=\beta/\alpha$ and $r=\nu/\mu$. If $u$ is a viscosity-$\mu$ solution on $\T_L^3$, the velocity and pressure
+\[
+ U(t,x)=rL\,u(r L^2t,Lx),\qquad
+ \Pi(t,x)=r^2 L^2 p(r L^2t,Lx)
+\]
+solve~\eqref{ns} on $\T^3$ with viscosity $\nu$. The change is invertible, so maximal times are divided by $rL^2$.
+Set $\widetilde P_N(x)=rLQ_L(Lx)$. Its Fourier coefficients in the annulus are
+$rL^{-2}\widehat b(n/L)$, hence bounded by $C\nu N^{-2}$. There are at most $C_K N^3$ of them, which gives the $L^2$ bound by Parseval.
+
+To round without breaking incompressibility, use one representative of each pair $\{n,-n\}$ in the real expansion. Each sine or cosine vector $a$ is perpendicular to $n$. Write
+\[
+ d=-\frac{n\times a}{|n|^2},\qquad a=n\times d .
+\]
+Round the three components of $d$ to the nearest multiples of $N^{-4}$, giving $d'$, and use $a'=n\times d'$. Then $a'\in N^{-4}\Z^3\cap n^\perp$ and
+$|a'-a|\le\sqrt{3}K N^{-3}/2$.
+The resulting $P_N$ satisfies $\|P_N-\widetilde P_N\|_\infty\le C_K$ by summation. For fixed $\nu$ and sufficiently large $N$ the coefficient estimate and Parseval bound persist, after enlarging $C$.
+
+Return $P_N+g+h$ to the large torus by dividing the velocity by $rL$ and the spatial argument by $L$. The initial field becomes $b_L+g_L+h_L$, where
+\[
+ g_L=Q_L-b_L+\frac{(P_N-\widetilde P_N+g)(\,\cdot\,/L)}{rL},
+ \qquad h_L=\frac{h(\,\cdot\,/L)}{rL}.
+\]
+By~\eqref{tail} and the distribution function scaling,
+\[
+ \|g_L\|_\infty\le\eta/4+\frac{C_K}{rL}+c\mu\alpha,
+ \qquad \|h_L\|_{\wk}=r^{-1}\|h\|_{\wk}\le c\mu .
+\]
+Choose $c$ small, then $N$ large so that both are at most $\eta$. Lemma~\ref{restart} gives
+\[
+ \frac{\mu\alpha^2\tau}{\nu N^2}
+ \le T_\nu(P_N+g+h)\le
+ \frac{\mu\alpha^2(3+\tau)}{\nu N^2},
+\]
+as required after adjusting $c,C$.
+\end{proof}
+
+\paragraph{Coefficient stability.}
+One may vary \emph{all} Fourier coefficients in the annulus by at most $c_1\nu N^{-2}$ each, subject to reality and solenoidality. Indeed the total uniform change is at most $C_Kc_1\nu N$. Taking $c_1$ small gives~\eqref{deadline}. The admissible perturbation size per mode has the same power of $N$ as the upper bound in~\eqref{ann}.
+
+\paragraph{Integer coefficients.}
+Fix one such $P_N$ and let $m$ be a positive multiple of $N^4$. Then $mP_N(mx)$ has integer sine and cosine coefficients. Its solution is the covering rescaling $mU(m^2t,mx)$, with $U$ the solution from $P_N$. It blows up at exactly $T_\nu(P_N)/m^2$, since the covering map is onto and the speed diverges. This observation keeps the number of active modes fixed as the time decreases. It makes no small-energy assertion for these integer data.
+
+\newpage
+\section{Consequences}\label{consequences}
+\begin{corollary}[Preserving low modes]\label{density}
+Fix $\nu>0$. For any smooth solenoidal background $f$ on $\T^3$, the velocities $f+P_N$ blow up within time $C/(\nu N^2)$ for all sufficiently large $N$. All modes with $|n|<N$ agree with those of $f$. Moreover,
+\[
+ \|P_N\|_{H^s}\le C_s\nu N^{s-1/2}\quad(s\in\R),\qquad
+ \|P_N\|_p\longrightarrow0 \quad(1\le p<3).
+\]
+Blowup polynomials are dense among solenoidal fields in $H^s$ for $s<1/2$ and in $L^p$ for $1\le p<3$. One may keep any prescribed finite set of Fourier coefficients of the field being approximated.
+\end{corollary}
+\begin{proof}
+Use $g=f$, $h=0$ in Theorem~\ref{main} once $\|f\|_\infty\le c\nu N$. The support and $L^2$ bound give the Sobolev estimate. For $p\le2$ use unit volume. For $2<p<3$, interpolation with $\|P_N\|_\infty\le C\nu N$ gives $\|P_N\|_p\le C_p\nu N^{1-3/p}$. For density, first approximate by a solenoidal polynomial. This follows by smooth periodic convolution and then Fourier truncation. Correct the finitely many specified modes and their conjugates exactly, at vanishing cost by continuity of each coefficient. Then take $N$ beyond the degree of the approximant and add $P_N$.
+\end{proof}
+
+\noindent Jaswal~\cite{Jaswal} established related density results from a profile assumption. Here a single sequence of perturbations works for every fixed smooth background once $N$ is sufficiently large for that background.
+
+\begin{corollary}[Stable data in critical Besov neighborhoods]\label{besov}
+Assume Goel's steering theorem~\cite[Thm.~1.2]{Goel}. Let $2<q\le\infty$, let $f$ be smooth, mean-zero and solenoidal on $\T^3$, and fix $\eps,d>0$ and a finite set $F\subset\Z^3$. There is a mean-zero solenoidal polynomial $p$ such that
+\[
+ \|p-f\|_{\dot B^{-1}_{\infty,q}}<\eps,\qquad
+ \widehat p|_F=\widehat f|_F,\qquad T_\nu(p)<d .
+\]
+Every smooth solenoidal datum in some weak-$L^3$ neighborhood of $p$ also has lifespan below $d$.
+\end{corollary}
+\begin{proof}
+At viscosity one, choose $N$ so that $C/N^2<d/2$. Theorem~\ref{main} gives a common remaining lifespan bound $C/N^2$ on the $L^3$ ball of radius $c$ about $P_N$, since $\|\cdot\|_{\wk}\le\|\cdot\|_3$. Apply the polynomial alternative of \cite[Thm.~1.2]{Goel} with target $P_N$, time budget $d/2$, the specified $F$ and Besov tolerance $\eps$ in the norm of \cite[Sec.~1.1]{Goel}. By $H^1\hookrightarrow L^3$ choose the steering accuracy so that at a time $0<s<d/2$ the solution from $p$ lies within $c/2$ of $P_N$ in $L^3$. Restart there.
+
+This entry into the radius-$c$ ball persists under small smooth perturbations of $p$ measured in weak $L^3$. Indeed apply~\eqref{bxy}--\eqref{by} with $k=0$, $L=\mu=1$ and $U$ the smooth solution from $p$ on a short interval $[0,s_0]$, $0<s_0<s$. The difference at $s_0$ tends to zero in $L^\infty$ by the same $Y$ estimate. The supremum-norm contraction on finitely many intervals along $U$ gives existence and convergence in $L^\infty$ through $s$, hence convergence in $L^3$.
+
+For general $\nu$, use $f/\nu$, tolerance $\eps/\nu$ and deadline $\nu d$ at viscosity one. Multiply the polynomial by $\nu$ and use $T_\nu(\nu p_1)=T_1(p_1)/\nu$.
+\end{proof}
+
+\noindent The Besov norm measures approximation. This argument uses a specific stable family. It leaves open the abstract reduction from a single arbitrary singular solution asked for in \cite[Question~5.1]{Goel}.
+
+\section{Sources and scope of the Lean verification}\label{audit}
+Theorems~\ref{finite} and~\ref{main} use the periodic drift criterion from OpenAI~\cite{OAI}. Stability on $\R^3$ alone would not justify the use of periodic data. We give the precise source of the criterion and describe the checks performed in Lean.
+
+\begin{enumerate}
+\setlength{\itemsep}{4pt}\setlength{\parskip}{0pt}
+\item \src{Periodization/PhysicalCriterion.lean\#L27-L38}{\file{PhysicalTest} and \file{PeriodicLaunches}}.
+Set the requested viscosity to one and the moment order to zero. This gives $\mu,r>0$ with $\mu r=1$ and $b=a/r$, where \src{Periodization/Statement.lean\#L30-L38}{\file{WholeSpaceCenter}} gives a smooth, compactly supported \href{\tree/Analysis/VectorCalculus/Solenoidal.lean\#L129-L130}{solenoidal} $a$. The lattice $L\Z^3$ is \src{Periodization/SeparatedData.lean\#L30-L44}{separated} at scale $L$. In the rescaling for viscosity $\nu$ we use $r=\nu/\mu$.
+\item The theorem \src{Periodization/Launch.lean\#L23-L58}{\file{launches}} uses a \file{StableCascade.Construction} instance. The \src{Singularities/Assembly/Solo.lean\#L392-L394}{\file{Solo} module} supplies it via \src{Singularities/Assembly/Assemble.lean\#L228-L255}{\file{realize\_goal}}. We use \file{launches} before the \src{Periodization/Transfer.lean\#L57-L66}{zero-drift specialization} in \src{Periodization/LargeTori.lean\#L1-L26}{\file{LargeTori.lean}}, so the heat correction is admissible.
+\item \src{StableCascade/PhysicalRecoveryDefinition.lean\#L45-L78}{\file{DriftRegular}} requires the mild identity on each slab, spatial derivative bounds, the left time derivative of the curl and continuation for bounded speed. Smoothness and the endpoint condition in Section~\ref{input} give these properties. The \href{\tree/Analysis/Calculus/JetBounds/Definition.lean\#L26-L51}{jet weights} at $(1,1)$ are $1/j!$. The \src{BoundedMild/DuhamelBalance.lean\#L23-L32}{mild identity} uses \href{\tree/Analysis/HeatKernel/Definition.lean\#L29-L57}{whole-space kernels}. Periodization is valid by absolute convergence since the integrand in~\eqref{balance} is bounded by $C[\mu(t-a)]^{-1/2}\sup_{s\le r\le t}\|u(r)\|_\infty^2$. At $\xi=2\pi n/L\ne0$ the Stokes multiplier is
+\[
+ e^{-\mu t|\xi|^2}\,i\xi_\ell
+ \big(\delta_{ij}-\xi_i\xi_j/|\xi|^2\big).
+\]
+It vanishes at zero. Thus the periodic pressure causes no extra term. The repository also \src{StableCascade/Jump/CancellingJumpsWithHeatFlows.lean\#L10-L24}{subtracts heat responses} when treating velocity jumps.
+\end{enumerate}
+
+\paragraph{Lean verification.}
+Paperlane independently \href{https://github.com/pragyaangaur/paperlane/actions/runs/53102671610/job/164439460134}{built the upstream modules}, including \file{Solo} and \file{Periodization.Launch}, at revision \file{a2bbc6fd79ca}. Its \href{https://github.com/pragyaangaur/paperlane/blob/139bad6a7f3bc85f8fb07d00cd3bac105122c90e/data/lab-checks.json\#L722-L851}{axiom report} lists only the three standard axioms for all ten Navier--Stokes targets. Using Lean~4.34.1, we separately compiled the nine modules deriving Theorem~\ref{finite} and replayed them with \file{leanchecker}. Our checked theorem \file{NSFourier.from\_construction} takes the construction instance above. The final file that imports both \file{Solo} and our proof has not been run. Theorem~\ref{main} and the corollaries have proofs on paper only.
+
+\paragraph{Scope.}
+The argument uses no numerical certificate from~\cite{AB}. The examples extend to $\T^m$ for $m>3$ by appending zero components and suppressing dependence on the extra variables. Smooth uniqueness preserves this extension up to breakdown. The Euler question remains separate.
+
+{\small
+\phantomsection
+\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{OAI}
+\setlength{\itemsep}{8pt plus 1pt}
+\bibitem[AB]{AB}
+L. Alp\"oge and T. Buckmaster. \href{https://github.com/tristanbuckmaster/navier-stokes/blob/04d6f97e4a3092e2ab0f210a319eb97b551068ee/paper/finite-time-blow-up-navier-stokes.pdf}{\emph{Finite-time blow-up for the Navier--Stokes equations}}. 31 December 2026 revision. Goel cites the \href{https://github.com/tristanbuckmaster/navier-stokes/tree/ad53419de079eb8f95f60313473374624a348546}{20 November version}.
+
+\bibitem[Ch]{Chen}
+J. Chen. \href{https://doi.org/10.5281/zenodo.25443670}{\emph{Matching velocity and pressure at finitely many times in unforced Navier--Stokes flow}}. Zenodo, 2026.
+
+\bibitem[Go]{Goel}
+D. Goel. \href{https://hexagonmath.org/pdf/2612.05115v2}{\emph{Tiny critical Besov changes steer 3D Navier--Stokes flows almost anywhere, almost instantly}}. Hexagon 2612.05115v2, 2026.
+
+\bibitem[Ja]{Jaswal}
+M. Jaswal. \href{https://hexagonmath.org/pdf/2611.00874v1}{\emph{A remark on the density of blow-up data for the Navier--Stokes equations}}. Hexagon 2611.00874v1, 2026.
+
+\bibitem[OAI]{OAI}
+OpenAI. \href{https://github.com/openai/math/blob/\revision/lean/docs/388.md}{\emph{Robust blowup in unforced 3D Navier--Stokes}}, family 388. Lean sources, \href{https://github.com/openai/math/tree/\revision}{\file{openai/math} at \file{a2bbc6fd79ca}}. Individual source links above.
+
+\bibitem[MO]{MO}
+Rajesh D. \href{https://mathoverflow.net/questions/372492}{\emph{Band limited initial data: regularity for Navier--Stokes equation defined on a torus $\T^m$}}. MathOverflow 372492, 24 September 2020.
+\end{thebibliography}
+}
+\end{document}
