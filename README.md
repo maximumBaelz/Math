@@ -28,6 +28,14 @@ For the **indefinite formulation**, the paper proves both directions at every le
 
 **Can a finite set of Fourier modes trigger blowup in arbitrarily short time?** The paper applies [OpenAI’s periodic drift criterion](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NavierStokes/Periodization/Launch.lean#L23-L58) to the unforced three-dimensional Navier–Stokes equations on the unit torus. It constructs initial data supported in a single Fourier annulus and proves that the lifespan bounds persist under two classes of perturbations.
 
+## [Seven Colours in the Plane without the Axiom of Choice](Hadwiger-Nelson-without-the-Axiom-of-Choice/)
+
+**Minfeng Wu** · The Hong Kong Polytechnic University · Research draft · 1 January 2027
+
+[**Read the paper (PDF)**](Hadwiger-Nelson-without-the-Axiom-of-Choice/pdf/Plane-ZF.pdf) · [LaTeX source](Hadwiger-Nelson-without-the-Axiom-of-Choice/main.tex) · [Verification status](Hadwiger-Nelson-without-the-Axiom-of-Choice/README.md#verification-status)
+
+**Does the Hadwiger–Nelson problem have the same answer without the axiom of choice?** The paper proves in ZF that the plane requires exactly seven colours. It applies [OpenAI’s lower bound](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/paper.pdf) inside Gödel’s constructible universe to obtain a finite seven-chromatic unit-distance graph with real algebraic coordinates.
+
 ## Other papers
 
 ### [Selberg surfaces of every prime genus](Selberg-Surfaces-of-Every-Prime-Genus/)

@@ -1,0 +1,156 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,hmargin=30mm,top=28mm,bottom=29mm,footskip=13mm]{geometry}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{20,61,87}
+\newcommand{\paperAuthor}{Minfeng Wu}
+\newcommand{\paperAffiliation}{The Hong Kong Polytechnic University}
+\author{\paperAuthor}
+\usepackage[colorlinks=true,allcolors=ink,
+ pdfauthor={\paperAuthor},pdftitle={Seven Colours in the Plane without the Axiom of Choice},pdfsubject={Research draft}]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdfinfo={Affiliation={\paperAffiliation}}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\R}{\mathbf R}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\F}{\mathbf F}
+\newcommand{\A}{\mathbf A}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cV}{\mathcal V}
+\newcommand{\fm}{\mathfrak m}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Frob}{\operatorname{Frob}}
+\newcommand{\revision}{a2bbc6fd79ca59f967fa6599169d1e688ca75185}
+\newcommand{\upstream}{https://github.com/openai/math/blob/\revision}
+\newcommand{\preprint}{\upstream/preprints/The-arithmetic-tensor-curve-December-30-2026}
+\newcommand{\paperlink}[2]{\href{\preprint/#1/paper.tex\#L#2}{source, line #2}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\setlength{\parindent}{1.3em}
+\setlength{\emergencystretch}{1.5em}
+\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+\raggedbottom
+\linespread{1.085}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Seven Colours in the Plane\\[4pt] without the Axiom of Choice\par}
+\vspace{12pt}
+{\large \paperAuthor\par}
+\vspace{2pt}
+{\normalsize \paperAffiliation\par}
+\vspace{4pt}
+{\small Research draft \enspace\textperiodcentered\enspace 1 January 2027\par}
+\end{center}
+
+\begin{abstract}
+We prove in ZF that the unit-distance graph of the Euclidean plane has chromatic number seven. We apply the ZFC lower bound of OpenAI~\cite[Theorem~1.1]{seven} inside the constructible universe to obtain a finite seven-chromatic unit-distance graph with real algebraic coordinates. We also prove that every dense subset of the plane has chromatic number seven when the forbidden distances form an interval $[a,b]$ with $0<a<b\leq a\sqrt 7/2$.
+\end{abstract}
+
+\section{The seven-colour theorem in ZF}
+
+For $D\subseteq\R^2$ and $I\subseteq(0,\infty)$ let $G(D,I)$ join distinct points whose Euclidean distance lies in $I$. Write $\chi(D,I)$ for the least number of colours when a finite colouring exists. The \href{https://mathdb.com/p/we30daf8f216/hadwiger-nelson-problem}{Hadwiger--Nelson problem} asks for $\chi(\R^2,\{1\})$. We study the extra question of whether omitting choice changes that integer.
+
+OpenAI~\cite[Theorem~1.1]{seven} proves in ZFC that every six-colouring of the plane has a monochromatic unit pair, with no measurability restriction. We use this result inside G\"odel's constructible universe $L$. The key is to transfer a finite obstruction from $L$ to the ambient universe. The upper bound follows from an explicit colouring in ZF.
+
+\begin{theorem}\label{main}
+In ZF we have
+\[
+  \chi(\R_{\rm alg}^{\,2},\{1\})
+   =\chi(\R^2,\{1\})=7,\qquad
+   \R_{\rm alg}=\overline{\Q}\cap\R .
+\]
+In fact there is a finite subgraph of the first graph of chromatic number seven. The upper bound on the whole plane is Borel.
+\end{theorem}
+
+\begin{lemma}[A finite obstruction in ZF]\label{fin}
+If ZFC proves that no $k$-colouring of the unit-distance graph in dimension $d$ exists, for fixed positive integers $k,d$, then ZF proves the existence of a finite set of real algebraic points in dimension $d$ whose unit-distance graph has no $k$-colouring.
+\end{lemma}
+
+\begin{proof}
+Work in ZF. Relativize the given derivation to G\"odel's constructible universe $L$, which satisfies ZFC \cite{jech}. Inside $L$ impose the constraint $c(x)\ne c(y)$ for each unit pair on the product of copies of the discrete space $\{1,\ldots,k\}$ indexed by the points of its own $\R^d$. These are closed sets with empty total intersection. Compactness in $L$ gives finitely many constraints with empty intersection. Any colouring of their endpoints would extend to a function by using colour one elsewhere. Thus the finite graph of constraints has no $k$-colouring. This is the finite-obstruction argument of \cite{dbe}.
+
+Number the vertices $1,\ldots,N$ and write $E$ for the finite edge list. In $L$ the following finite system has a real solution:
+\[
+ \sum_{h=1}^d(x_{ih}-x_{jh})^2=1\quad(ij\in E),\qquad
+ \sum_{h=1}^d(x_{ih}-x_{jh})^2>0\quad(i<j).
+\]
+Quantifier elimination for real closed fields \cite{tarski}, applied inside $L$, gives a solution in its real algebraic numbers. Additional edges cannot restore colourability.
+
+The natural numbers of $L$ are the ambient natural numbers. The graph, the finite list of algebraic coordinates coded by integer polynomials and rational isolating intervals, and the finite check over $k^N$ assignments are therefore absolute. The same coordinates, interpreted in the ambient reals, satisfy the displayed system. This last step makes no assertion about the absoluteness of an infinite colouring.
+\end{proof}
+
+\section{An upper bound with both endpoints included}
+
+For completeness we give the ZF details of the hexagonal construction in \cite[Proposition~3.1]{seven}. The endpoint issue concerns points with several nearest centres.
+
+\begin{lemma}\label{hex}
+In ZF there is a Borel seven-colouring avoiding all distances in $[1,\sqrt 7/2]$.
+\end{lemma}
+\begin{proof}
+Set $s=\sqrt3/2$, $u=(1,0)$, $v=(1/2,\sqrt3/2)$, and use centres
+$z_{m,n}=s(mu+nv)$ for $(m,n)\in\Z^2$. Assign $x$ to its nearest centre, breaking ties by lexicographic order on the pairs $(m,n)$. Only finitely many centres lie within distance $\|x\|$ of $x$, and zero is one of them. This rule is Borel by countably many explicit comparisons. Give $x$ the colour $m+3n\bmod 7$ of its centre.
+
+The closed Voronoi hexagon $H$ at zero has vertices
+\[
+ (0,\pm 1/2),\qquad (\pm\sqrt3/4,\pm1/4)
+\]
+with independent signs in the second pair. These follow by bisecting the six nearest displacements. Every other centre is at distance at least $s\sqrt3>1$ from zero and imposes no additional cut. All assigned offsets belong to the same subset $H^*\subset H$ by translation invariance. No two opposite boundary points belong to $H^*$: a tie with a displacement $w$ becomes a tie with $-w$ at the opposite point, and exactly one of $w,-w$ precedes zero. As $H$ has radius $1/2$, offsets in $H^*$ differ by strictly less than one.
+
+For distinct centres of the same colour the displacement satisfies
+$m+3n\equiv0\bmod 7$ and
+\[
+ \|z_{m,n}\|^2=s^2(m^2+mn+n^2),\qquad
+ m^2+mn+n^2\equiv0\pmod 7 .
+\]
+If this quadratic form is at least $14$, the distance between the cells is at least $s\sqrt{14}-1>\sqrt7/2$. At value $7$ the six permissible displacements are rotations by multiples of $60^\circ$ of $w=z_{1,2}=(\sqrt3,3/2)$. Indeed $|n|\le3$, and the possible pairs are $\pm(1,2),\pm(-2,3),\pm(-3,1)$.
+
+For $P=(\sqrt3/2,1/2)$ the linear functional $y\mapsto (w-P)\cdot y$ on $H-H=2H$ has its unique maximum at $P$, by evaluation on the six vertices. Thus $\|w-y\|\ge\|w-P\|=\sqrt7/2$, with equality only at $P$. Writing $P$ as a difference of offsets forces the two opposite vertices $P/2,-P/2$. The tie rule excludes this pair and likewise the five rotated pairs. This proves the strict separation at the upper endpoint.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Apply Lemma~\ref{fin} to the unrestricted lower bound in \cite[Theorem~1.1]{seven} with $d=2$ and $k=6$. The resulting finite graph requires at least seven colours. Lemma~\ref{hex} supplies seven colours for the entire plane and hence for both subgraphs.
+\end{proof}
+
+\newpage
+\section{Dense subsets and the scope of the conclusion}
+
+\begin{corollary}\label{dense}
+In ZF, if $D\subseteq\R^2$ is dense and $0<a<b\le a\sqrt7/2$, then $\chi(D,[a,b])=7$. In particular $D$ may be $\Q^2$.
+\end{corollary}
+\begin{proof}
+Scale the finite witness by $(a+b)/2$. Move each vertex to a point of $D$ at distance less than a common $\delta>0$, chosen below both $(b-a)/4$ and half the minimum separation of the scaled vertices. There are only finitely many decisions, so induction suffices in ZF. Each required edge changes length by less than $2\delta$ and ends in $(a,b)$. For the upper bound rescale Lemma~\ref{hex} by $a$ and restrict to $D$.
+\end{proof}
+
+\begin{proposition}
+In contrast, $\chi(\Q^2,\{1\})=2$ in ZF, independently of the lower bound in \cite{seven}.
+\end{proposition}
+\begin{proof}
+Write $B=\Z_{(2)}$ for the rationals with odd denominator. Each rational unit displacement has the form $(u/w,v/w)$ with $u^2+v^2=w^2$ and $\gcd(u,v,w)=1$. Reduction modulo four shows that $w$ is odd and exactly one of $u,v$ is odd. Thus each edge stays within a coset of $B^2$ and its displacement has coordinate sum one modulo two.
+
+Fix an explicit enumeration of $\Q^2$, for instance by increasing sum of absolute numerators and positive denominators in lowest terms, resolving ties lexicographically. In each coset subtract its first point in this enumeration and use the sum of the two resulting coordinates modulo two. This gives a two-colouring, and an edge exists.
+\end{proof}
+
+The strict inequality $a<b$ in Corollary~\ref{dense} is therefore essential for arbitrary dense sets. For $\Q^2$ the number of colours jumps from two to seven as soon as the single distance $1$ is replaced by $[1,1+\delta]$ with $0<\delta\le\sqrt7/2-1$.
+
+The proof does not produce numerical coordinates or a size bound for the finite obstruction. In principle one can enumerate finite lists of real algebraic points, test unit distances exactly, and check all six-colour assignments. Lemma~\ref{fin} proves termination without making it practical.
+
+\begin{thebibliography}{9}
+\bibitem{seven} OpenAI. \emph{The chromatic number of the Euclidean plane is seven}. Preprint, 9 December 2026. Theorem~1.1, Proposition~3.1 and Corollary~4.1. \href{\upstream/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/paper.pdf}{Manuscript} and \href{\upstream/lean/docs/158.md}{formalization scope}, revision \texttt{a2bbc6fd79ca}.
+\bibitem{dbe} N.~G. de Bruijn and P.~Erd\H{o}s. A colour problem for infinite graphs and a problem in the theory of relations. \emph{Indagationes Mathematicae} \textbf{13} (1951), 369--373.
+\bibitem{jech} T.~Jech. \emph{Set Theory}. Third Millennium Edition, Springer, 2003, Chapter~13.
+\bibitem{tarski} A.~Tarski. \emph{A Decision Method for Elementary Algebra and Geometry}. Second edition, University of California Press, 1951.
+\end{thebibliography}
+\end{document}
